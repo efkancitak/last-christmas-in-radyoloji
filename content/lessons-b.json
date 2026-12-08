@@ -1,0 +1,1848 @@
+[
+  {
+    "id": "modalities",
+    "title": "Görüntüleme yöntemleri",
+    "group": "Temeller",
+    "intro": "Görüntünün hangi fiziksel veriden oluştuğunu bul. Beyazın ve siyahın anlamını ancak bundan sonra yorumla.",
+    "concepts": [
+      {
+        "id": "projeksiyon",
+        "title": "Röntgende projeksiyon",
+        "hook": "Röntgende beyaz, dedektöre az X-ışını ulaştığını gösterir.",
+        "logic": [
+          {
+            "label": "Ölç",
+            "text": "Dokular X-ışınını farklı oranlarda zayıflatır."
+          },
+          {
+            "label": "Yansıt",
+            "text": "Işının geçtiği yol iki boyutlu görüntüye kaydolur."
+          },
+          {
+            "label": "Yorumla",
+            "text": "Kalınlık ve üst üste binme, görünen opasiteyi değiştirir."
+          }
+        ],
+        "summary": "Röntgen tek bir düzleme yansıyan zayıflama farklarını gösterir. Kemik ve metal genellikle açık, hava koyu görünür.",
+        "detail": "Aynı çizgi üzerinde arka arkaya gelen yapılar tek piksele katkıda bulunur. İkinci bir projeksiyon, ilk grafide üst üste düşen yapıları birbirinden ayırmaya yardım eder.",
+        "example": "Ön grafide yuvarlak bir opasite gördün. Yan grafide bunun toraksın önünde mi arkasında mı yerleştiğini ararsın.",
+        "trap": "Beyaz bir alanı tek başına hastalık adıyla eşleştirme. Önce anatomik yerleşim ve çekim yönünü kontrol et.",
+        "contrast": [
+          {
+            "term": "Radyografi",
+            "clue": "Bir yön boyunca biriken zayıflamanın iki boyutlu izdüşümü."
+          },
+          {
+            "term": "Floroskopi",
+            "clue": "X-ışınıyla hareketi zamana yayarak izleme."
+          }
+        ],
+        "recall": [
+          {
+            "q": "Kemik röntgende neden beyaz görünür?",
+            "a": "Işını çevre dokulardan daha çok zayıflatır. Dedektöre o bölgede daha az ışın ulaşır."
+          },
+          {
+            "q": "İkinci projeksiyon hangi sorunu azaltır?",
+            "a": "İlk açıda üst üste görünen yapıların konumlarını ayırmaya yardım eder."
+          }
+        ],
+        "check": {
+          "stem": "Bir opasite PA grafide seçiliyor. Tek görüntünün temel geometrik sınırı ne?",
+          "choices": [
+            "Yalnız bir kesit kalınlığındaki yapıları kaydeder.",
+            "Işın yolu üzerindeki yapılar üst üste düşebilir.",
+            "Birbirine yakın HU değerlerini dar pencerede gösterir.",
+            "Doku tonunu proton yoğunluğundan hesaplar."
+          ],
+          "answer": 1,
+          "explanation": "PA grafi projeksiyondur. Işın yolu boyunca farklı derinliklerdeki yapılar aynı noktaya düşebilir."
+        },
+        "source": [
+          {
+            "file": "13",
+            "page": 3,
+            "note": "Röntgende iki boyutlu görüntü ve dokuların üst üste düşmesi."
+          },
+          {
+            "file": "13",
+            "page": 8,
+            "note": "Kemik, metal ve kalsifikasyonların opak görünümü."
+          },
+          {
+            "file": "13",
+            "page": 12,
+            "note": "Floroskopi ile hareketin izlenmesi."
+          }
+        ]
+      },
+      {
+        "id": "bt-hu",
+        "title": "BT, Hounsfield birimi ve pencere",
+        "hook": "BT sayıyı ölçer, pencere sayının hangi gri tona dönüştüğünü belirler.",
+        "logic": [
+          {
+            "label": "Topla",
+            "text": "X-ışını ölçümleri farklı açılardan alınır."
+          },
+          {
+            "label": "Hesapla",
+            "text": "Her vokselin zayıflatma değeri suya göre HU ile ifade edilir."
+          },
+          {
+            "label": "Göster",
+            "text": "Pencere, incelenecek dokuların tonlarını ayıracak şekilde ayarlanır."
+          }
+        ],
+        "summary": "BT kesitsel X-ışını görüntüsüdür. Su 0 HU referansıdır, hava yaklaşık −1000 HU’dur.",
+        "detail": "Voksel hacim elemanıdır ve kesit kalınlığını içerir. Aynı ölçümler akciğer, kemik veya yumuşak doku pencerelerinde farklı tonlarla gösterilebilir.",
+        "example": "Aynı toraks BT’sinde akciğer penceresinde parankimi, yumuşak doku penceresinde mediasteni incele.",
+        "trap": "Pencereyi değiştirince dokunun HU değeri değişmez. Sadece ekrandaki tonlamanın aralığı değişir.",
+        "contrast": [
+          {
+            "term": "HU",
+            "clue": "Vokselle ilişkili zayıflatma ölçümü."
+          },
+          {
+            "term": "Pencere",
+            "clue": "HU aralığının gri tonlarda gösterim ayarı."
+          }
+        ],
+        "recall": [
+          {
+            "q": "Neden hava suda ölçülen 0 HU’dan daha düşük HU alır?",
+            "a": "Hava X-ışınını sudan çok daha az zayıflatır."
+          },
+          {
+            "q": "Kemik penceresine geçince aynı vokselde ne değişir?",
+            "a": "Görüntüdeki gri tonu değişebilir. Hesaplanan HU değeri aynı kalır."
+          }
+        ],
+        "check": {
+          "stem": "Aynı BT kesiti kemik ve yumuşak doku penceresinde açılıyor. Hangi değer aynıdır?",
+          "choices": [
+            "Ekrandaki beyaz alanların oranı",
+            "Kemik kenarının algılanan kontrastı",
+            "Kullanılan pencere genişliği",
+            "Aynı voksel için hesaplanan HU"
+          ],
+          "answer": 3,
+          "explanation": "BT’nin ölçtüğü HU korunur. Pencere ayarı görünümü değiştirir."
+        },
+        "source": [
+          {
+            "file": "13",
+            "page": 27,
+            "note": "Farklı açılardan BT ölçümlerinin alınması."
+          },
+          {
+            "file": "13",
+            "page": 31,
+            "note": "Su referansı ve Hounsfield birimi."
+          },
+          {
+            "file": "19",
+            "page": 1,
+            "note": "Pratikte beyin ve kemik pencerelerinin ayrılması."
+          }
+        ]
+      },
+      {
+        "id": "mr-sekans",
+        "title": "MR’da sekans ve sinyal",
+        "hook": "MR’da gri tonun anlamını öğrenmek için önce sekansı adlandır.",
+        "logic": [
+          {
+            "label": "Uyar",
+            "text": "Manyetik alandaki protonlara radyo frekans darbesi uygulanır."
+          },
+          {
+            "label": "Dinle",
+            "text": "Protonların başlangıç durumuna dönerken oluşturduğu sinyal kaydedilir."
+          },
+          {
+            "label": "Ayır",
+            "text": "Sekansın zamanlaması ve baskılama teknikleri, dokuların tonunu değiştirir."
+          }
+        ],
+        "summary": "Standart T1 ağırlıklı görüntüde beyin omurilik sıvısı (BOS) koyu, standart T2’de parlaktır. MR iyonizan radyasyon kullanmaz.",
+        "detail": "MR kontrastı doku özelliklerinin ve çekim ağırlığının birleşimidir. T1 ve T2 için BOS iyi bir başlangıç referansıdır. Sıvı baskılamalı sekanslarda bu referansın değişebileceğini hesaba kat.",
+        "example": "Kontrastsız bir beyin MR’ında ventriküller uzun TR ve TE ile alınan görüntüde parlak. Bulguyu standart T2 ağırlığı ile eşleştir.",
+        "trap": "Hiperintens, bir sinyal tarifidir. Sekans bilinmeden tek başına spesifik patoloji göstermez.",
+        "contrast": [
+          {
+            "term": "Standart T1",
+            "clue": "BOS düşük sinyalli. Yağ çoğu kez parlak."
+          },
+          {
+            "term": "Standart T2",
+            "clue": "BOS yüksek sinyalli. Yağ baskılaması varsa yağ koyulaşır."
+          }
+        ],
+        "recall": [
+          {
+            "q": "Standart T1 ve T2’de BOS nasıl görünür?",
+            "a": "T1’de koyu, T2’de parlak."
+          },
+          {
+            "q": "BT’nin dansitesi ile MR’ın sinyal intensitesi neden aynı terim değildir?",
+            "a": "BT, X-ışını zayıflamasını ölçer. MR, sekansla şekillenen proton sinyalini kaydeder."
+          }
+        ],
+        "check": {
+          "stem": "Kontrastsız standart bir beyin MR sekansında BOS parlak. Hangi ağırlık daha olası?",
+          "choices": [
+            "T2",
+            "T1",
+            "BT kemik penceresi",
+            "Röntgen projeksiyonu"
+          ],
+          "answer": 0,
+          "explanation": "Standart T2’de su ve BOS tipik olarak yüksek sinyal verir."
+        },
+        "source": [
+          {
+            "file": "13",
+            "page": 36,
+            "note": "Manyetik alan, RF ve hidrojen çekirdeği."
+          },
+          {
+            "file": "13",
+            "page": 47,
+            "note": "Uyarı sonrası proton sinyalinin toplanması."
+          },
+          {
+            "file": "13",
+            "page": 48,
+            "note": "T1 ve T2’de BOS sinyali."
+          }
+        ]
+      },
+      {
+        "id": "us-eko",
+        "title": "Ultrasonografide eko ve Doppler",
+        "hook": "Yüksek frekans ayrıntıyı artırır, düşük frekans derine ulaşır.",
+        "logic": [
+          {
+            "label": "Gönder",
+            "text": "Prob yüksek frekanslı ses darbeleri üretir."
+          },
+          {
+            "label": "Dinle",
+            "text": "Doku sınırlarından dönen ekolarla görüntü oluşur."
+          },
+          {
+            "label": "Ölç",
+            "text": "Hareketli saçılımcılardan gelen frekans değişimi, akım hakkında bilgi verir."
+          }
+        ],
+        "summary": "Gri ölçekli US anatomi için, Doppler akımın yönü ve hızı için kullanılır. Prob frekansı hedef derinliğine uymalıdır.",
+        "detail": "Yüksek frekans daha iyi uzaysal çözünürlük sağlar fakat daha hızlı sönümlenir. Derin hedef için daha düşük frekans kullanılması görüntünün erişebildiği derinliği artırır.",
+        "example": "Yüzeyel tiroid için yüksek frekanslı lineer prob, derin abdominal organ için daha düşük frekanslı konveks prob düşün.",
+        "trap": "Renkli Doppler’de kırmızı ya da mavi tek başına arter ya da ven anlamına gelmez. Renk skalası ve proba göre akım yönü okunur.",
+        "contrast": [
+          {
+            "term": "B-mod",
+            "clue": "Ekonun şiddetine göre yapısal gri ölçek görüntü."
+          },
+          {
+            "term": "Spektral Doppler",
+            "clue": "Örneklenen alandaki akım hızının zaman içindeki değişimi."
+          }
+        ],
+        "recall": [
+          {
+            "q": "Derin organ için frekansı neden düşürürsün?",
+            "a": "Düşük frekans daha az sönümlenir ve derindeki hedefe ulaşır."
+          },
+          {
+            "q": "Doppler akımı hangi fiziksel değişimden çıkarır?",
+            "a": "Hareketli yansıtıcılardan dönen sesteki frekans kaymasından."
+          }
+        ],
+        "check": {
+          "stem": "Derin karaciğer segmenti yüksek frekanslı lineer probla seçilemiyor. Hangi değişiklik hedefe ulaşmayı kolaylaştırır?",
+          "choices": [
+            "Frekansı artırmak",
+            "BT kemik penceresi açmak",
+            "Daha düşük frekanslı konveks prob kullanmak",
+            "Renk skalasını ters çevirmek"
+          ],
+          "answer": 2,
+          "explanation": "Daha düşük frekansta sesin penetrasyonu artar. Prob ve frekans, hedef derinliğine göre seçilir."
+        },
+        "source": [
+          {
+            "file": "13",
+            "page": 51,
+            "note": "Eko ve Doppler ilkesi."
+          },
+          {
+            "file": "13",
+            "page": 56,
+            "note": "Lineer ve konveks problarda frekans ile derinlik ilişkisi."
+          },
+          {
+            "file": "13",
+            "page": 58,
+            "note": "Renkli ve spektral Doppler."
+          }
+        ]
+      },
+      {
+        "id": "radyasyon-guvenligi",
+        "title": "Radyasyon etkileri ve korunma",
+        "hook": "Stokastik etkide doz olasılığı, doku reaksiyonunda eşik üstü doz şiddeti değiştirir.",
+        "logic": [
+          {
+            "label": "Gerekçelendir",
+            "text": "İyonizan radyasyonlu inceleme klinik soruya yararlı bilgi sağlamalıdır."
+          },
+          {
+            "label": "Optimize et",
+            "text": "Gerekli görüntü kalitesini sağlayacak dozu amaçla."
+          },
+          {
+            "label": "Koru",
+            "text": "Maruziyet süresini azalt, mesafeyi artır ve uygun zırhlama kullan."
+          }
+        ],
+        "summary": "Stokastik etkide, örneğin kanserde, dozla görülme olasılığı artar. Doku reaksiyonlarında etkiye özgü eşik ve eşik sonrası doz-şiddet ilişkisi beklenir.",
+        "detail": "Bir görüntüleme yöntemi seçilirken önce tanı sorusuna yanıt verip veremeyeceği düşünülür. Aynı soruyu yanıtlayan yöntemler arasında maruziyet ve tetkike özgü sınırlamalar dikkate alınır.",
+        "example": "Floroskopi sırasında klinik gereksinim dışında ışınlama süresini kısaltmak personel ve hasta maruziyetini azaltır.",
+        "trap": "Radyasyonsuz bir yöntem her görüntüleme sorusunun eşdeğer cevabı değildir. Uygunluk ve doz ayrı ayrı düşünülür.",
+        "contrast": [
+          {
+            "term": "Stokastik",
+            "clue": "Dozla artan görülme olasılığı, örneğin radyasyona bağlı kanser riski."
+          },
+          {
+            "term": "Doku reaksiyonu",
+            "clue": "Belirli bir eşikten sonra ortaya çıkabilen ve dozla ağırlaşabilen etki."
+          }
+        ],
+        "recall": [
+          {
+            "q": "Stokastik etkide doz artışına bağlı ne artar?",
+            "a": "Etkinin ortaya çıkma olasılığı."
+          },
+          {
+            "q": "Personel için üç klasik fiziksel korunma yolu ne?",
+            "a": "Süreyi azaltmak, mesafeyi artırmak ve uygun zırhlama."
+          }
+        ],
+        "check": {
+          "stem": "Dozla kanser riskinin artması hangi etki sınıfına girer?",
+          "choices": [
+            "Doku reaksiyonu",
+            "Stokastik etki",
+            "Sekans baskılama",
+            "Doppler kayması"
+          ],
+          "answer": 1,
+          "explanation": "Kanser riski, dozla görülme olasılığının değiştiği stokastik etkidir."
+        },
+        "source": [
+          {
+            "file": "13",
+            "page": 61,
+            "note": "Stokastik etkide olasılık ve şiddet ayrımı."
+          },
+          {
+            "file": "13",
+            "page": 62,
+            "note": "Deterministik etkiler."
+          },
+          {
+            "file": "13",
+            "page": 69,
+            "note": "Zaman, mesafe ve zırhlama."
+          },
+          {
+            "file": "13",
+            "page": 71,
+            "note": "Işınlamanın gerekçelendirilmesi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "contrast",
+    "title": "Kontrast maddeler",
+    "group": "Temeller",
+    "intro": "Kontrastın hangi görüntü özelliğini değiştirdiğini ve bir yan etkinin hangi mekanizmaya uyduğunu ayırt et.",
+    "concepts": [
+      {
+        "id": "kontrast-mekanizma",
+        "title": "İyot, baryum ve gadolinyum",
+        "hook": "İyot ve baryum X-ışınını, gadolinyum MR sinyalinin oluşumunu etkiler.",
+        "logic": [
+          {
+            "label": "Hedefle",
+            "text": "Komşu dokular arasında ayrım gerekiyorsa kontrastın ulaşacağı bölgeyi belirle."
+          },
+          {
+            "label": "Değiştir",
+            "text": "İyot ve baryum X-ışını zayıflamasını artırır. Gadolinyumlu ajanlar gevşeme sürelerini değiştirir."
+          },
+          {
+            "label": "Karşılaştır",
+            "text": "Kontrast öncesi ve sonrası görüntüleri yöntem ve sekansa göre karşılaştır."
+          }
+        ],
+        "summary": "İyotlu ajan opasiteyi artırabilir. Gadolinyumlu ajan T1 süresini kısaltarak uygun T1 ağırlıklı görüntülerde sinyal artışı oluşturur.",
+        "detail": "Baryum sülfat sindirim kanalının lümenini opaklaştırır. Perforasyon şüphesinde lümen dışına sızma riski enterik ajan seçimini değiştirir.",
+        "example": "Bir lezyonun kontrast sonrası T1 ağırlıklı görüntüde parlaklaşması MR kontrastlanmasıyla uyumludur.",
+        "trap": "Kontrastlı MR’da parlaklaşmayı HU artışı diye tarif etme. HU, BT ölçümüdür.",
+        "contrast": [
+          {
+            "term": "İyotlu kontrast",
+            "clue": "BT ve floroskopide X-ışını zayıflamasını artırır."
+          },
+          {
+            "term": "Gadolinyumlu kontrast",
+            "clue": "MR’da gevşeme süreleri ve sinyal intensitesi üzerinde etkilidir."
+          }
+        ],
+        "recall": [
+          {
+            "q": "BT’de iyot tutan damar neden daha parlak görünür?",
+            "a": "İyot X-ışınlarını daha fazla zayıflatır."
+          },
+          {
+            "q": "Gadolinyum tipik T1 ağırlıklı görüntüde sinyali nasıl artırır?",
+            "a": "Dokunun T1 gevşeme süresini kısaltarak."
+          }
+        ],
+        "check": {
+          "stem": "T1 ağırlıklı MR’da gadolinyuma bağlı sinyal artışının temel açıklaması ne?",
+          "choices": [
+            "HU artışı",
+            "Doppler kayması",
+            "T1 gevşeme süresinin kısalması",
+            "X-ışını saçılımının azalması"
+          ],
+          "answer": 2,
+          "explanation": "Gadolinyumlu ajan su protonlarının gevşeme sürelerini etkiler. T1 kısalması uygun sekanslarda sinyali artırır."
+        },
+        "source": [
+          {
+            "file": "20",
+            "page": 5,
+            "note": "Baryum sülfatın enterik özellikleri."
+          },
+          {
+            "file": "20",
+            "page": 9,
+            "note": "Perforasyon olasılığı ve baryum kullanımı."
+          },
+          {
+            "file": "20",
+            "page": 17,
+            "note": "İyot ile X-ışını zayıflaması."
+          },
+          {
+            "file": "20",
+            "page": 54,
+            "note": "T1 kısalması ve sinyal artışı."
+          }
+        ]
+      },
+      {
+        "id": "kontrast-reaksiyon",
+        "title": "Akut kontrast reaksiyonları",
+        "hook": "Belirtiyi zamanıyla kaydet. Yaygın ürtiker ile yalnızca geçici sıcaklık hissi farklı anlam taşır.",
+        "logic": [
+          {
+            "label": "Tanı",
+            "text": "Enjeksiyonla zaman ilişkisini ve baskın belirtileri tanımla."
+          },
+          {
+            "label": "Ayır",
+            "text": "Ürtiker ve bronkospazm alerji benzeri olabilir. Geçici sıcaklık ve sınırlı bulantı fizyolojik olabilir."
+          },
+          {
+            "label": "Önceliklendir",
+            "text": "Havayolu ve dolaşım bulguları şiddet değerlendirmesinde öne çıkar."
+          }
+        ],
+        "summary": "Akut reaksiyonları alerji benzeri ve fizyolojik olarak düşün. Havayolu, oksijenlenme ve dolaşım bulguları acil önceliği belirler.",
+        "detail": "Geçmiş bir kontrast reaksiyonunda ajanı, belirtileri ve şiddeti ayrı kaydetmek sonraki değerlendirmeyi kolaylaştırır. Aynı semptomlar her olayda aynı mekanizmayı kanıtlamaz.",
+        "example": "Enjeksiyon sonrası yaygın ürtiker ve hırıltı, yalnız bulantıya göre alerji benzeri reaksiyonu daha çok destekler.",
+        "trap": "Her bulantıyı kontrast alerjisi olarak etiketlemek sonraki risk değerlendirmesini bozar.",
+        "contrast": [
+          {
+            "term": "Alerji benzeri",
+            "clue": "Ürtiker, kaşıntı, yüz veya larenks ödemi, bronkospazm."
+          },
+          {
+            "term": "Fizyolojik",
+            "clue": "Örneğin geçici sıcaklık hissi veya izole hafif bulantı."
+          }
+        ],
+        "recall": [
+          {
+            "q": "Stridor ve anjiyoödem hangi ayrımı düşündürür?",
+            "a": "Havayolunu tehdit edebilen alerji benzeri akut reaksiyon."
+          },
+          {
+            "q": "Geçici izole sıcaklık hissi hangi gruba daha uygundur?",
+            "a": "Fizyolojik reaksiyon."
+          }
+        ],
+        "check": {
+          "stem": "Hangisi alerji benzeri akut reaksiyonu daha güçlü destekler?",
+          "choices": [
+            "İzole hafif bulantı",
+            "Geçici sıcaklık hissi",
+            "Metal tadı",
+            "Yaygın ürtiker ve bronkospazm"
+          ],
+          "answer": 3,
+          "explanation": "Ürtiker ve bronkospazm, alerji benzeri reaksiyonun tipik bulgularıdır."
+        },
+        "source": [
+          {
+            "file": "20",
+            "page": 38,
+            "note": "Akut reaksiyon mekanizmalarının ders sınıflaması."
+          },
+          {
+            "file": "20",
+            "page": 47,
+            "note": "Ürtiker, anjiyoödem ve bronkospazm örnekleri."
+          },
+          {
+            "file": "20",
+            "page": 49,
+            "note": "Önceki kontrast reaksiyonunun öyküdeki önemi."
+          }
+        ]
+      },
+      {
+        "id": "kontrast-risk",
+        "title": "Ekstravazasyon ve böbrek riski",
+        "hook": "Riskin yerini bul. Damar dışına kaçış enjeksiyon bölgesinde, böbrek ve NSF riski sistemik değerlendirmede ele alınır.",
+        "logic": [
+          {
+            "label": "Yerini bul",
+            "text": "Enjeksiyon yerinde yeni şişlik ve ağrı, damar dışına kaçışı düşündürür."
+          },
+          {
+            "label": "Ayır",
+            "text": "İyotlu kontrast sonrası akut böbrek hasarı değerlendirmesi ile gadolinyumla ilişkili NSF farklı konulardır."
+          },
+          {
+            "label": "Bağlama koy",
+            "text": "Ajanın türü ve böbrek fonksiyonu birlikte değerlendirilir."
+          }
+        ],
+        "summary": "Ekstravazasyon, enjeksiyonun damar dışına sızmasıdır. Nefrojenik sistemik fibrozis (NSF) ise belirli gadolinyumlu ajanlarla ve özellikle ağır böbrek işlev bozukluğuyla ilişkili farklı bir risktir.",
+        "detail": "Yerel hasarın ciddiyetini değerlendirirken ağrı, şişliğin ilerlemesi, perfüzyon ve duyu bulguları önemlidir. Böbrek fonksiyonundaki değişimin zaman ilişkisi tek başına neden-sonuç kurdurmaz.",
+        "example": "Enjeksiyon bölgesinde aniden gelişen lokal şişlik ve yanma öncelikle ekstravazasyonla uyumludur.",
+        "trap": "Gadolinyumlu ajanların NSF riski aynı değildir. İleri böbrek hastalığı tek başına bütün ajanlar için aynı risk sınıfını oluşturmaz.",
+        "contrast": [
+          {
+            "term": "Ekstravazasyon",
+            "clue": "Enjeksiyon bölgesindeki yerel damar dışı kaçış."
+          },
+          {
+            "term": "NSF",
+            "clue": "Belirli gadolinyumlu ajanlara ve böbrek işlevine bağlı sistemik fibrozis riski."
+          }
+        ],
+        "recall": [
+          {
+            "q": "Ekstravazasyonun ilk yerel ipucu ne olabilir?",
+            "a": "Enjeksiyon bölgesinde şişlik, gerginlik, yanma veya ağrı."
+          },
+          {
+            "q": "NSF riskini düşünürken birlikte hangi iki bilgiye bakarsın?",
+            "a": "Böbrek işlevi ve kullanılan gadolinyumlu ajanın risk grubu."
+          }
+        ],
+        "check": {
+          "stem": "Otomatik enjeksiyonda kateter çevresinde hızlı şişlik ve yanma gelişiyor. En uygun terim hangisi?",
+          "choices": [
+            "Ekstravazasyon",
+            "NSF",
+            "Kemik sintigrafisinde sıcak odak",
+            "İyotlu kontrasta bağlı akut böbrek hasarı"
+          ],
+          "answer": 0,
+          "explanation": "Enjeksiyonla eş zamanlı yerel şişlik kontrastın damar dışına sızmasına uyar."
+        },
+        "source": [
+          {
+            "file": "20",
+            "page": 31,
+            "note": "Kontrast kullanımıyla ilişkili ayrı risk grupları."
+          },
+          {
+            "file": "20",
+            "page": 36,
+            "note": "Ekstravazasyonun tanımı."
+          },
+          {
+            "file": "20",
+            "page": 66,
+            "note": "NSF’nin sistemik bulguları."
+          },
+          {
+            "file": "20",
+            "page": 67,
+            "note": "Ağır böbrek işlev bozukluğunun NSF ile ilişkisi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oncology",
+    "title": "Onkolojide nükleer tıp",
+    "group": "Organ sistemleri",
+    "intro": "Tutulumun anlamı ajana bağlıdır. Her bulguda radyofarmasötiğin hangi biyolojik süreci gösterdiğini söyle.",
+    "concepts": [
+      {
+        "id": "fonksiyonel-tutulum",
+        "title": "Sintigrafide sıcak ve soğuk odak",
+        "hook": "Sıcak ve soğuk, ajanın çevreye göre tutulumunu tarif eder.",
+        "logic": [
+          {
+            "label": "Ajanı tanı",
+            "text": "Önce ajanın normalde hangi hücre veya doku işlevine bağlandığını bul."
+          },
+          {
+            "label": "Kıyasla",
+            "text": "Odağın tutulumunu beklenen normal dağılımla karşılaştır."
+          },
+          {
+            "label": "Çıkarım yap",
+            "text": "Az tutulum işlev kaybını, artmış tutulum ajana özgü bir aktiviteyi düşündürebilir."
+          }
+        ],
+        "summary": "Hipoaktif odak çevreden az, hiperaktif odak çevreden çok tutulum gösterir. Bir tümörün görünümü kullanılan ajana ve dokunun işlevine göre değişebilir.",
+        "detail": "Normal hücre işlevini izleyen ajanla işlevsiz alan soğuk görünebilir. Kemik sintigrafisinde ise bir odaktaki osteoblastik yanıt ve kan akımı artışı tutulum artışına katkı sağlar.",
+        "example": "Kemik sintigrafisinde fokal tutulum, radyografide belirgin yapısal değişiklik görülmeden önce saptanabilir.",
+        "trap": "Kemiğin sıcak odağı tek başına metastazı kanıtlamaz. İyileşen kırık gibi başka osteoblastik süreçler de tutulum oluşturabilir.",
+        "contrast": [
+          {
+            "term": "Radyografi",
+            "clue": "Yapısal mineral yoğunluğu ve X-ışını zayıflaması."
+          },
+          {
+            "term": "Kemik sintigrafisi",
+            "clue": "Ajanın dağılımı üzerinden kemik dönüşümü ve kanlanma bilgisi."
+          }
+        ],
+        "recall": [
+          {
+            "q": "Soğuk odak fiziksel olarak neyi tarif eder?",
+            "a": "Çevredeki referans dokuya göre düşük radyofarmasötik tutulumu."
+          },
+          {
+            "q": "Kemik sintigrafisi bazı odakları neden grafiden önce gösterebilir?",
+            "a": "Belirgin yapısal değişimden önce osteoblastik yanıtı ve kanlanma değişimini gösterebilir."
+          }
+        ],
+        "check": {
+          "stem": "Kemik sintigrafisinde bir odak belirgin, grafide mineral yoğunluğu henüz değişmemiş. En iyi açıklama hangisi?",
+          "choices": [
+            "Grafi aslında glukoz metabolizmasını ölçer.",
+            "Sintigrafi erken osteoblastik aktivite ve kan akımı değişimini yansıtabilir.",
+            "Soğuk bir odak her zaman metastazdır.",
+            "Sintigrafi ve grafi aynı değişkeni ölçer."
+          ],
+          "answer": 1,
+          "explanation": "Sintigrafi işlevsel kemik yanıtını, grafi yapısal X-ışını zayıflama farkını gösterir."
+        },
+        "source": [
+          {
+            "file": "01",
+            "page": 6,
+            "note": "Hipoaktif ve hiperaktif tutulum yolları."
+          },
+          {
+            "file": "01",
+            "page": 12,
+            "note": "Kemik sintigrafisinde osteoblastik aktivite ve kan akımı."
+          }
+        ]
+      },
+      {
+        "id": "fdg-metabolizma",
+        "title": "FDG PET ve metabolik tuzak",
+        "hook": "FDG glukoz gibi girer, fosforillenince hücrede birikir.",
+        "logic": [
+          {
+            "label": "Taşın",
+            "text": "Glukoz analoğu FDG, taşıyıcılar üzerinden hücreye girer."
+          },
+          {
+            "label": "Tutul",
+            "text": "Hekzokinaz FDG’yi fosforiller. Ürün sonraki metabolik basamaklara sınırlı katılır."
+          },
+          {
+            "label": "Sorgula",
+            "text": "Artmış glukoz kullanımı tümörde ve aktif enflamasyonda görülebilir."
+          }
+        ],
+        "summary": "FDG PET glukoz kullanımıyla ilişkili işlevsel bilgi verir. Enfeksiyon ve inflamasyon da artmış FDG tutulumu gösterebilir.",
+        "detail": "Tutulumu kitle yerleşimi, yapısal karşılık ve klinik bağlamla birlikte değerlendir. Yüksek plazma glukozu FDG tutulumunu etkileyebilir.",
+        "example": "Enfeksiyon öyküsü bulunan bir olguda FDG-avid lenf nodu için inflamatuar açıklama da düşünülür.",
+        "trap": "FDG parlaklığına dayanarak tek başına malignite kararı verme.",
+        "contrast": [
+          {
+            "term": "FDG PET",
+            "clue": "Radyofarmasötik üzerinden metabolik aktivite."
+          },
+          {
+            "term": "BT",
+            "clue": "Kesitsel anatomi ve X-ışını zayıflaması."
+          }
+        ],
+        "recall": [
+          {
+            "q": "FDG’nin hücrede kalmasına hangi basamak katkı sağlar?",
+            "a": "Hekzokinazla fosforillenmesi ve ürünün ileri metabolik basamaklara sınırlı girişi."
+          },
+          {
+            "q": "FDG’nin kanser için özgül olmamasının bir örneği ne?",
+            "a": "Aktif enfeksiyon veya inflamasyon da yüksek FDG tutulumu yapabilir."
+          }
+        ],
+        "check": {
+          "stem": "Ateş ve enfeksiyon bulguları olan olguda FDG-avid bir lenf nodu var. En doğru yorum ne?",
+          "choices": [
+            "FDG tutulmuşsa nod mutlaka maligndir.",
+            "Bir lenf nodundaki FDG tutulumunun nedeni her zaman reaktif değişikliktir.",
+            "İnflamasyon olasıdır. Tutulum klinik ve anatomik bulgularla değerlendirilir.",
+            "Nod küçükse yüksek tutulum ölçümü yorumu tek başına kesinleştirir."
+          ],
+          "answer": 2,
+          "explanation": "FDG malign hücrelerin yanı sıra aktif inflamatuar hücrelerde de birikebilir."
+        },
+        "source": [
+          {
+            "file": "01",
+            "page": 34,
+            "note": "PET ile metabolik aktivitenin görüntülenmesi."
+          },
+          {
+            "file": "01",
+            "page": 42,
+            "note": "FDG’nin hücreye girişi ve fosforillenmesi."
+          },
+          {
+            "file": "01",
+            "page": 43,
+            "note": "Enfeksiyon ve inflamasyonda FDG tutulumu."
+          },
+          {
+            "file": "01",
+            "page": 44,
+            "note": "Gliseminin FDG tutulumuna etkisi."
+          }
+        ]
+      },
+      {
+        "id": "hedefli-ajan",
+        "title": "Hedefe göre ajan seçimi",
+        "hook": "Ajanı hastalık adıyla ezberlemeden önce, dokunun ajana neden tutulum göstereceğini anlat.",
+        "logic": [
+          {
+            "label": "Biyolojiyi bul",
+            "text": "Tümörün korunmuş bir taşıma veya depolama mekanizması olabilir."
+          },
+          {
+            "label": "Ajanla eşleştir",
+            "text": "MIBG katekolamin yolunu, radyoiyot iyot tutan folliküler hücreleri izler."
+          },
+          {
+            "label": "Amacı ayır",
+            "text": "Aynı izotopun emisyon türü görüntüleme ve tedavi rollerini ayırabilir."
+          }
+        ],
+        "summary": "MIBG, noradrenalin benzeri davranır ve katekolamin depolama veziküllerinde birikebilir. İyot-131’in gama emisyonu görüntülemede, beta emisyonu tedavide kullanılır.",
+        "detail": "Ajan seçimi hedef biyolojisine bağlıdır. Radyoiyot tutulumunu tüm tiroid malignitelerine genelleme. Ders, örnek olarak iyot tutan diferansiye folliküler kökenli dokuyu ele alır.",
+        "example": "Nöroblastomada MIBG tutulumu, katekolamin ilişkili depolama mekanizmasıyla açıklanabilir.",
+        "trap": "Tüm tiroid kanserlerinden aynı radyoiyot tutulumunu beklemek hücre kökenini gözden kaçırır.",
+        "contrast": [
+          {
+            "term": "MIBG",
+            "clue": "Noradrenalin analoğu ve katekolamin depolanması."
+          },
+          {
+            "term": "İyot-131",
+            "clue": "İyot tutabilen tiroid dokusu. Beta tedavi, gama görüntüleme."
+          }
+        ],
+        "recall": [
+          {
+            "q": "MIBG yapıca hangi nörotransmittere benzer?",
+            "a": "Noradrenaline."
+          },
+          {
+            "q": "İyot-131’in hangi yayılımı sintigrafide ölçülür?",
+            "a": "Gama emisyonu. Beta emisyonu tedavi etkisine katkı sağlar."
+          }
+        ],
+        "check": {
+          "stem": "Katekolamin depolama veziküllerinin görüntülenmesini hedefleyen ajan hangisi?",
+          "choices": [
+            "FDG",
+            "İyot-131",
+            "Baryum sülfat",
+            "MIBG"
+          ],
+          "answer": 3,
+          "explanation": "MIBG noradrenalin benzeri davranarak katekolamin depo veziküllerinde birikebilir."
+        },
+        "source": [
+          {
+            "file": "01",
+            "page": 20,
+            "note": "MIBG’nin noradrenalin benzeri davranışı."
+          },
+          {
+            "file": "01",
+            "page": 21,
+            "note": "MIBG için feokromasitoma ve nöroblastoma örnekleri."
+          },
+          {
+            "file": "01",
+            "page": 32,
+            "note": "İyot-131 beta ve gama rolleri."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "intervention",
+    "title": "Girişimsel radyoloji",
+    "group": "Klinik uygulama",
+    "intro": "Hedefi ve amacı söyle. Doku örneği almak, sıvıyı boşaltmak, damarı açmak ve akımı kesmek farklı soruları çözer.",
+    "concepts": [
+      {
+        "id": "girisim-hedefi",
+        "title": "Vasküler ve nonvasküler işlemler",
+        "hook": "Vasküler ayrımı yol ve hedefle, tanı-tedavi ayrımı amaçla yap.",
+        "logic": [
+          {
+            "label": "Hedefi bul",
+            "text": "Damar, doku veya sıvı koleksiyonu olduğunu belirle."
+          },
+          {
+            "label": "Amacı söyle",
+            "text": "Örnekleme ve anatomiyi gösterme tanısal. Drenaj ve akımı değiştirme tedavi amaçlı olabilir."
+          },
+          {
+            "label": "Kılavuzu seç",
+            "text": "Hedef ve güvenli yolun hangi görüntüleme yöntemiyle izlenebileceğini düşün."
+          }
+        ],
+        "summary": "Girişimsel radyoloji görüntüleme kılavuzluğunda invaziv tanı veya tedavidir. Vasküler ve nonvasküler işlemler iki amaçla da yapılabilir.",
+        "detail": "US veya BT kılavuzlu biyopsi, lezyonun tanısal örneklenmesidir. Perkütan apse drenajı ise koleksiyonu boşaltmaya odaklanır.",
+        "example": "Perkütan karaciğer kitle biyopsisi tanısal nonvasküler işlem, tanısal DSA vasküler işlemdir.",
+        "trap": "Kılavuz cihazın adı işlemin amacını belirlemez. Aynı modalite farklı amaçlara kılavuzluk edebilir.",
+        "contrast": [
+          {
+            "term": "Biyopsi",
+            "clue": "Doku örneği alarak tanıya katkı verir."
+          },
+          {
+            "term": "Drenaj",
+            "clue": "Bir koleksiyonu boşaltmayı amaçlar."
+          }
+        ],
+        "recall": [
+          {
+            "q": "Girişimsel radyolojiyi tanımlayan ortak özellik ne?",
+            "a": "İnvaziv tanı veya tedavinin görüntüleme kılavuzluğuyla yapılması."
+          },
+          {
+            "q": "Perkütan apse drenajı hangi sınıfa girer?",
+            "a": "Tedavi amaçlı nonvasküler girişim."
+          }
+        ],
+        "check": {
+          "stem": "BT eşliğinde karaciğer kitlesinden doku örneği alınıyor. Hangi sınıfa girer?",
+          "choices": [
+            "Tanısal vasküler",
+            "Tanısal nonvasküler",
+            "Tedavi amaçlı vasküler",
+            "Tedavi amaçlı nonvasküler"
+          ],
+          "answer": 1,
+          "explanation": "Doku örneği almak tanısal amaçtır ve hedef damar değildir."
+        },
+        "source": [
+          {
+            "file": "03",
+            "page": 2,
+            "note": "Girişimsel radyolojinin tanımı."
+          },
+          {
+            "file": "03",
+            "page": 6,
+            "note": "US ve BT kılavuzlu tanısal biyopsiler."
+          },
+          {
+            "file": "03",
+            "page": 8,
+            "note": "Perkütan apse drenajı ve diğer nonvasküler tedaviler."
+          }
+        ]
+      },
+      {
+        "id": "akis-ac-kapat",
+        "title": "Anjiyoplasti, stent ve embolizasyon",
+        "hook": "Anjiyoplastide akımı aç, embolizasyonda seçili akımı kes.",
+        "logic": [
+          {
+            "label": "Haritala",
+            "text": "Damar lümenini ve hedef dalı belirle."
+          },
+          {
+            "label": "Amacı eşleştir",
+            "text": "Darlıkta lümeni genişletmek, kanamada besleyen dalı kapatmak gerekebilir."
+          },
+          {
+            "label": "Kontrol et",
+            "text": "Son görüntüde hedeflenen akım değişikliğini değerlendir."
+          }
+        ],
+        "summary": "Anjiyoplasti ve stentleme darlıkta lümeni açmaya yarar. Embolizasyon seçili damar akımını azaltır veya durdurur.",
+        "detail": "TAKE transarteriyel kemoembolizasyon, TARE transarteriyel radyoembolizasyondur. İkisi de damar içinden hedef dokuya yönelir ve taşıdıkları tedavi farklıdır.",
+        "example": "Kanayan bir hedef dalı kapatmak embolizasyonun, darlık sonrası lümeni açık tutmak stentin amacına örnektir.",
+        "trap": "Tanısal DSA’nın damar haritası vermesi, o anda akımı değiştiren tedavi yapıldığı anlamına gelmez.",
+        "contrast": [
+          {
+            "term": "Anjiyoplasti ve stent",
+            "clue": "Lümeni genişletme ve açık tutma."
+          },
+          {
+            "term": "Embolizasyon",
+            "clue": "Hedef damarı kontrollü biçimde kapatma veya akımı azaltma."
+          }
+        ],
+        "recall": [
+          {
+            "q": "Anjiyoplasti ve embolizasyonun akım hedefleri nasıl ayrılır?",
+            "a": "Anjiyoplasti darlıkta akımı iyileştirmeyi, embolizasyon hedeflenen akımı azaltmayı amaçlar."
+          },
+          {
+            "q": "TAKE ile TARE’yi ayıran temel kelime nedir?",
+            "a": "TAKE kemoembolizasyon, TARE radyoembolizasyon."
+          }
+        ],
+        "check": {
+          "stem": "Anjiyografide gastrointestinal kanamanın çıktığı dal belirleniyor. O dalın akımını seçici olarak kesen yöntem hangisi?",
+          "choices": [
+            "Stentle lümeni genişletme",
+            "Doku biyopsisi",
+            "Embolizasyon",
+            "Nefrostomi"
+          ],
+          "answer": 2,
+          "explanation": "Embolizasyon hedef damar akımını azaltarak ya da durdurarak kanamayı kontrol etmeyi amaçlar."
+        },
+        "source": [
+          {
+            "file": "03",
+            "page": 10,
+            "note": "Anjiyoplasti ve stentleme örnekleri."
+          },
+          {
+            "file": "03",
+            "page": 11,
+            "note": "TAKE, TARE ve diğer vasküler tedaviler."
+          },
+          {
+            "file": "03",
+            "page": 63,
+            "note": "Gastrointestinal kanama embolizasyonu."
+          }
+        ]
+      },
+      {
+        "id": "girisim-hazirlik",
+        "title": "Girişim öncesi değerlendirme",
+        "hook": "İğneyi düşünmeden önce endikasyonu, güvenli yolu ve hastaya özgü riski düşün.",
+        "logic": [
+          {
+            "label": "Sorgula",
+            "text": "İşlemin amacı, zamanlaması ve alternatifleri netleşsin."
+          },
+          {
+            "label": "Değerlendir",
+            "text": "Görüntüleri, ilaçları, alerji öyküsünü ve ilgili laboratuvarı birlikte gözden geçir."
+          },
+          {
+            "label": "Planla",
+            "text": "Kılavuz yöntem, erişim yolu, destek gereksinimi ve aydınlatılmış onamı düzenle."
+          }
+        ],
+        "summary": "Girişim öncesi değerlendirme hastaya ve işleme özgüdür. Görüntüde ulaşılabilir hedef görmek, tek başına işlemi güvenli kılmaz.",
+        "detail": "Önceki görüntülere bakarak giriş yolunda damar veya hassas organ olup olmadığını düşün. Kanama ve kontrast riskini planlanan işleme göre değerlendir.",
+        "example": "Antikoagülan kullanan ve perkütan biyopsi planlanan bir kişide ilaç öyküsü ve işleme özgü kanama riski birlikte ele alınır.",
+        "trap": "İlaç kesme veya açlık süresini bütün girişimlere aynı şekilde uygulama. Ayrıntılar işlem ve anestezi planına göre değişir.",
+        "contrast": [
+          {
+            "term": "Endikasyon",
+            "clue": "İşlemin hangi tanısal veya tedavi edici sorunu çözmesi beklenir?"
+          },
+          {
+            "term": "Risk değerlendirmesi",
+            "clue": "Giriş yolu ve hastaya özgü etkenler işlemin riskini nasıl değiştirir?"
+          }
+        ],
+        "recall": [
+          {
+            "q": "Endikasyon değerlendirirken hangi iki alternatifi sorgularsın?",
+            "a": "Aynı hedefe daha uygun bir yöntem olup olmadığını ve işlemin acil mi elektif mi olduğunu."
+          },
+          {
+            "q": "Biyopsi planında görüntülere neden tekrar bakılır?",
+            "a": "Hedefi ve çevre yapılardan kaçınan güvenli erişim yolunu belirlemek için."
+          }
+        ],
+        "check": {
+          "stem": "Görüntüde erişilebilir bir lezyon var. İşlemden önce hangi değerlendirme hâlâ gerekli?",
+          "choices": [
+            "İlaçlar, kanama riski, güvenli yol ve onam",
+            "Hedefin çapı ve görüntüleme düzlemi",
+            "Tetkik kalitesi ve lezyonun kontrastlanması",
+            "En kısa anatomik yol ve iğne boyutu"
+          ],
+          "answer": 0,
+          "explanation": "Hedefe ulaşabilmek işlemin yalnızca bir parçasıdır. Hastaya ve işleme özgü riskleri ve onamı da değerlendir."
+        },
+        "source": [
+          {
+            "file": "03",
+            "page": 14,
+            "note": "Öykü, ilaç, görüntüler ve onam."
+          },
+          {
+            "file": "03",
+            "page": 15,
+            "note": "Endikasyon, alternatifler ve destek gereksinimi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "practical",
+    "title": "Pratik görüntü okuma",
+    "group": "Klinik uygulama",
+    "intro": "Her örnekte önce yöntem ve düzlem, sonra yer ve bulgu, en son olası anlam. Bulguyu tanıdan ayrı bir cümleyle söyle.",
+    "concepts": [
+      {
+        "id": "toraks-bulgu",
+        "title": "Akciğer grafisinde hava ve opasite",
+        "hook": "Plevral çizgi dışındaki damar izi kaybı ile opak akciğer içindeki hava bronkogramı farklı yerleri gösterir.",
+        "logic": [
+          {
+            "label": "Kontrol et",
+            "text": "Projeksiyonu, inspirasyonu ve rotasyonu değerlendir."
+          },
+          {
+            "label": "Tara",
+            "text": "Mediasten, plevral kenar, kostofrenik sinüsler ve parankime sırayla bak."
+          },
+          {
+            "label": "Yerleştir",
+            "text": "Havayı plevral boşlukta mı, açık bronş içinde mi gördüğünü söyle."
+          }
+        ],
+        "summary": "Pnömotoraksta plevral çizginin periferinde akciğer damar izleri beklenmez. Hava bronkogramında açık bronşlar çevredeki opak parankim içinde seçilir.",
+        "detail": "Hava bronkogramı, alveolleri dolduran süreçlerin bir bulgusu olabilir. Enfeksiyon yorumu, grafi ile klinik bulgular uyumlu olduğunda güçlenir.",
+        "example": "Sağ alt zonda opasite içinde hava bronkogramı görüldüğünde önce konsolidasyon bulgusunu tarif et.",
+        "trap": "Her beyaz alan pnömoni değildir. Opasitenin yeri, hacim değişikliği ve klinik bağlamı kontrol et.",
+        "contrast": [
+          {
+            "term": "Pnömotoraks",
+            "clue": "Plevral boşlukta hava ve visseral plevral çizginin dışında damar izi kaybı."
+          },
+          {
+            "term": "Konsolidasyon",
+            "clue": "Alveoler opasite. Bronş açık kalırsa hava bronkogramı seçilebilir."
+          }
+        ],
+        "recall": [
+          {
+            "q": "Hava bronkogramında siyah dallanan yapılar nedir?",
+            "a": "Opak parankimle çevrelenmiş, hava ile dolu açık bronşlar."
+          },
+          {
+            "q": "Pnömotoraksta plevral çizginin dışında ne kaybolur?",
+            "a": "Normal periferik bronkovasküler izler."
+          }
+        ],
+        "check": {
+          "stem": "Periferde ince visseral plevral çizgi ve çizginin dışında damar izi kaybı var. En uygun yorum?",
+          "choices": [
+            "Konsolidasyon",
+            "Pnömotoraks",
+            "Plevral sıvı",
+            "Hava bronkogramı"
+          ],
+          "answer": 1,
+          "explanation": "Plevral boşluktaki hava nedeniyle visseral plevral çizgi görülür ve dışında damar izleri izlenmez."
+        },
+        "source": [
+          {
+            "file": "05",
+            "page": 5,
+            "note": "Sağ alt zon konsolidasyonu ve hava bronkogramı örneği."
+          },
+          {
+            "file": "05",
+            "page": 12,
+            "note": "Sol pnömotoraks örneği."
+          },
+          {
+            "file": "19",
+            "page": 5,
+            "note": "Akciğer grafisi tarama sırası ve konsolidasyonun klinikle yorumu."
+          }
+        ]
+      },
+      {
+        "id": "batin-serbest-hava",
+        "title": "Batında serbest hava ve düzey",
+        "hook": "Havayı gördüğünde önce yerini belirle. Bağırsak içindeki düzey ile diyafram altındaki serbest hava farklı bulgulardır.",
+        "logic": [
+          {
+            "label": "Yerini bul",
+            "text": "Siyah alanın bağırsak lümeniyle sınırlı olup olmadığını incele."
+          },
+          {
+            "label": "İlişki kur",
+            "text": "Dilate anslar ve hava-sıvı seviyeleri pasaj bozukluğunu düşündürebilir."
+          },
+          {
+            "label": "Doğrula",
+            "text": "Bağırsak dışı gaz ve pasaj bozukluğunun nedenini anatomik bulgularla değerlendir."
+          }
+        ],
+        "summary": "Ayakta grafide diyafram altında serbest gaz pnömoperitoneumu düşündürür. Dilate bağırsak ansları içindeki çoklu hava-sıvı seviyeleri ayrı bir örüntüdür.",
+        "detail": "Ayakta pozisyon, gaz ile sıvının birbirinden ayrılmasını ve serbest gazın yükselmesini kolaylaştırır. BT, gaz dağılımını ve olası nedeni daha ayrıntılı gösterebilir.",
+        "example": "Sağ diyafram altında karaciğerle diyafram arasında hilal biçimli saydamlık, lümen dışı hava lehine bir ipucudur.",
+        "trap": "Normal mide gazını her durumda serbest hava diye adlandırma. Gazın organla ilişkisini ve yerleşimini kontrol et.",
+        "contrast": [
+          {
+            "term": "Pnömoperitoneum",
+            "clue": "Karın boşluğunda bağırsak dışı serbest gaz."
+          },
+          {
+            "term": "Hava-sıvı seviyesi",
+            "clue": "Gaz ve sıvının bağırsak lümeninde ayrışmasıyla oluşan yatay seviye."
+          }
+        ],
+        "recall": [
+          {
+            "q": "Ayakta grafi serbest gazı nerede belirginleştirebilir?",
+            "a": "Diyafram altında, özellikle karaciğer üzerinde."
+          },
+          {
+            "q": "Dilate ans içinde birden çok hava-sıvı seviyesi hangi süreci düşündürür?",
+            "a": "Bağırsak pasaj bozukluğu. Mekanizmayı tek başına kesinleştirmez."
+          }
+        ],
+        "check": {
+          "stem": "Ayakta grafide karaciğer ile sağ diyafram arasında ince hava hilali var. Hangi bulguyu tarif edersin?",
+          "choices": [
+            "Damar içi kontrast",
+            "Plevral efüzyon",
+            "Pozitif hava bronkogramı",
+            "Pnömoperitoneum lehine diyafram altı serbest hava"
+          ],
+          "answer": 3,
+          "explanation": "Diyafram ile karaciğer arasındaki serbest gaz, bağırsak içi seviyeden farklı olarak lümen dışındadır."
+        },
+        "source": [
+          {
+            "file": "05",
+            "page": 1,
+            "note": "Diyafram altı serbest hava örneği."
+          },
+          {
+            "file": "05",
+            "page": 6,
+            "note": "Dilate bağırsak ansları ve hava-sıvı seviyeleri."
+          },
+          {
+            "file": "19",
+            "page": 8,
+            "note": "Perforasyon ve ileusta direkt grafi ile BT’nin rolleri."
+          }
+        ]
+      },
+      {
+        "id": "kraniyal-pratik",
+        "title": "Kafa BT’sinde kompartıman ve şekil",
+        "hook": "Kanı gördüğünde yalnız tonuna bakma. Hilal mi, mercek mi, sulkusları mı izliyor?",
+        "logic": [
+          {
+            "label": "Tanı",
+            "text": "Yöntemi ve pencereyi adlandır."
+          },
+          {
+            "label": "Yerleştir",
+            "text": "Koleksiyonun beyin dokusuna, kafatasına ve sulkuslara göre konumunu bul."
+          },
+          {
+            "label": "Etkisini söyle",
+            "text": "Orta hat itilmesi ve komşu yapıların basısı gibi kitle etkisini ara."
+          }
+        ],
+        "summary": "Kontrastsız kafa BT’sinde akut kan sıklıkla hiperdens görünür. Subdural koleksiyonun tipik şekli hilaldir ve orta hat itilmesi eşlik edebilir.",
+        "detail": "Kafa travmasında kemik penceresi kırık için, beyin penceresi kanama ve parankim için ek bilgi sağlar. Kanamanın lokalizasyonu yoğunluğundan daha ayırt edicidir.",
+        "example": "Konveksite boyunca uzanan hilal şeklinde hiperdens ekstraaksiyel koleksiyon subdural hematomu düşündürür.",
+        "trap": "Kemik penceresinde kırık seçilmemesi beyin penceresindeki kanamayı dışlamaz.",
+        "contrast": [
+          {
+            "term": "Subdural hematom",
+            "clue": "Konveksiteyi izleyen hilal biçimli ekstraaksiyel koleksiyon."
+          },
+          {
+            "term": "Epidural hematom",
+            "clue": "Tipik olarak bikonveks, mercek biçimli ekstraaksiyel koleksiyon."
+          }
+        ],
+        "recall": [
+          {
+            "q": "Akut subdural hematomun tipik şekli nasıldır?",
+            "a": "Kafatasının iç yüzünü izleyen hilal biçimi."
+          },
+          {
+            "q": "Orta hat itilmesi neyin işaretidir?",
+            "a": "Koleksiyon veya ödemin oluşturduğu kitle etkisinin."
+          }
+        ],
+        "check": {
+          "stem": "Kafa BT’de konveksiteyi izleyen hilal biçimli ekstraaksiyel hiperdens koleksiyon görülüyor. En uygun eşleşme?",
+          "choices": [
+            "Subdural hematom",
+            "Epidural hematom",
+            "Subaraknoid kanama",
+            "İntraparenkimal hematom"
+          ],
+          "answer": 0,
+          "explanation": "Tipik hilal şekli ve ekstraaksiyel yerleşim subdural hematomla uyumludur."
+        },
+        "source": [
+          {
+            "file": "05",
+            "page": 3,
+            "note": "Hilal biçimli subdural hematom ve orta hat kayması örneği."
+          },
+          {
+            "file": "19",
+            "page": 1,
+            "note": "Kafa travmasında farklı BT pencereleri ve ekstraaksiyel hematomlar."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vascular",
+    "title": "Kalp ve damar görüntüleme",
+    "group": "Organ sistemleri",
+    "intro": "Dolaşım görüntülerinde önce klinik soruyu adlandır. Silüet, doku, perfüzyon, akım ve lümen farklı bilgiler verir.",
+    "concepts": [
+      {
+        "id": "kalp-kto",
+        "title": "Kalp konturu ve kardiyotorasik oran",
+        "hook": "Önce PA mı AP mi diye sor. Sonra kalp genişliğini ölç.",
+        "logic": [
+          {
+            "label": "Tekniği doğrula",
+            "text": "Ayakta PA projeksiyon, rotasyon ve inspirasyonu değerlendir."
+          },
+          {
+            "label": "Ölç",
+            "text": "Kalbin orta hattan sağa ve sola en geniş iki mesafesini topla. Toraks iç genişliğine böl."
+          },
+          {
+            "label": "Yorumla",
+            "text": "Geniş silüet varsa konturları ve olası perikardiyal nedenleri de düşün."
+          }
+        ],
+        "summary": "KTO, kalbin en geniş transvers boyutunun toraksın en geniş iç transvers boyutuna oranıdır. Ders eşiği ayakta PA grafi için 0,50’dir.",
+        "detail": "AP taşınabilir grafide kalp dedektörden daha uzakta kalabilir ve büyütülmüş görünebilir. Teknik uygun değilse aynı eşikten güvenilir kardiyomegali çıkarımı yapılmaz.",
+        "example": "Ayakta PA grafide kalp genişliği 14 cm ve toraks iç genişliği 30 cm. Oran 14 ÷ 30 ≈ 0,47.",
+        "trap": "Büyük kalp silüeti tek başına odaların büyüdüğünü kanıtlamaz. Perikardiyal efüzyon da silüeti genişletebilir.",
+        "contrast": [
+          {
+            "term": "PA grafi",
+            "clue": "Uygun teknikle KTO değerlendirilebilir."
+          },
+          {
+            "term": "AP grafi",
+            "clue": "Projeksiyon büyütmesi kalp silüetini olduğundan geniş gösterebilir."
+          }
+        ],
+        "recall": [
+          {
+            "q": "KTO’nun payı ve paydası nedir?",
+            "a": "Kalbin transvers genişliği ve toraksın en geniş iç transvers çapı."
+          },
+          {
+            "q": "AP grafide KTO 0,55 neden kesin kardiyomegali anlamına gelmez?",
+            "a": "AP projeksiyon kalbin görünür çapını büyütebilir."
+          }
+        ],
+        "check": {
+          "stem": "Ayakta PA grafide sağ kalp mesafesi 6 cm, sol kalp mesafesi 9 cm ve toraks çapı 32 cm. KTO yaklaşık kaçtır?",
+          "choices": [
+            "0,32",
+            "0,47",
+            "0,53",
+            "2,13"
+          ],
+          "answer": 1,
+          "explanation": "(6 + 9) ÷ 32 = 0,46875. Sonuç yaklaşık 0,47’dir."
+        },
+        "source": [
+          {
+            "file": "26",
+            "page": 8,
+            "note": "Grafi tekniği ve projeksiyon kontrolü."
+          },
+          {
+            "file": "26",
+            "page": 11,
+            "note": "KTO ölçümü ve yorum sınırı."
+          },
+          {
+            "file": "26",
+            "page": 28,
+            "note": "AP grafide büyütme örneği."
+          }
+        ]
+      },
+      {
+        "id": "akciger-odemi",
+        "title": "Kardiyojenik pulmoner ödem",
+        "hook": "Basınç artınca önce damar dağılımı, sonra interstisyum, sonra alveoller değişebilir.",
+        "logic": [
+          {
+            "label": "Damarları incele",
+            "text": "Üst lob damar belirginliği sefalizasyonu düşündürebilir."
+          },
+          {
+            "label": "Septalara bak",
+            "text": "Septal sıvı kısa periferik Kerley B çizgilerine katkı verir."
+          },
+          {
+            "label": "Alveolleri değerlendir",
+            "text": "Alveollere sıvı taşınca perihiler opasiteler belirginleşebilir."
+          }
+        ],
+        "summary": "Üst lob damar belirginliği vasküler yeniden dağılım, Kerley B çizgileri interstisyel ödem, perihiler yarasa kanadı örüntüsü alveoler ödem ile uyumlu olabilir.",
+        "detail": "Grafide damarlar, interstisyum ve alveolleri ayrı incele. Kardiyomegali ve plevral efüzyon eşlik edebilir. Bulguların birlikte ele alınması tek bulgudan daha açıklayıcıdır.",
+        "example": "Dispne, üst lob damar belirginliği ve periferik kısa septal çizgiler birlikteyse interstisyel ödem akla gelir.",
+        "trap": "Ödemin her zaman tam simetrik olduğunu varsayma. Konumu ve eşlik eden bulguları kontrol et.",
+        "contrast": [
+          {
+            "term": "İnterstisyel ödem",
+            "clue": "Septal kalınlaşma ve Kerley B çizgileri."
+          },
+          {
+            "term": "Alveoler ödem",
+            "clue": "Hava boşluklarına sıvı geçişi ve örneğin perihiler opasiteler."
+          }
+        ],
+        "recall": [
+          {
+            "q": "Kerley B çizgileri hangi yapının kalınlaşmasını temsil eder?",
+            "a": "Periferik interlobüler septaların kalınlaşmasını."
+          },
+          {
+            "q": "Alveoler ödemde perihiler opasite nasıl oluşur?",
+            "a": "Sıvı alveoler hava boşluklarına geçer ve akciğer grafisinde opasite artar."
+          }
+        ],
+        "check": {
+          "stem": "Kerley B çizgileri seçiliyor. Öncelikle hangi kompartımandaki değişimi gösterir?",
+          "choices": [
+            "Pulmoner arter lümeni",
+            "Plevral aralık",
+            "Akciğer interstisyumu",
+            "Alveoler hava boşlukları"
+          ],
+          "answer": 2,
+          "explanation": "Kerley B çizgileri kalınlaşmış interlobüler septaları, yani interstisyel değişimi gösterir."
+        },
+        "source": [
+          {
+            "file": "26",
+            "page": 21,
+            "note": "Pulmoner venöz basınç artışında üç radyografik görünüm."
+          },
+          {
+            "file": "26",
+            "page": 23,
+            "note": "Akciğer ödemi için ABCDE kontrolü."
+          },
+          {
+            "file": "26",
+            "page": 24,
+            "note": "Asimetrik ödem örnekleri."
+          }
+        ]
+      },
+      {
+        "id": "aort-diseksiyon",
+        "title": "Aort diseksiyonunda flep ve sınıf",
+        "hook": "Stanford sınıfı için çıkan aortaya bak. Tutuluyorsa tip A.",
+        "logic": [
+          {
+            "label": "Mekanizmayı kur",
+            "text": "İntimal yırtıktan giren kan aort duvarında yalancı lümen oluşturabilir."
+          },
+          {
+            "label": "Flebi bul",
+            "text": "Kesitsel görüntüde gerçek ve yalancı lümeni ayıran flebi ara."
+          },
+          {
+            "label": "Tutulumu tanımla",
+            "text": "Çıkan aort tutulmuşsa tip A. Çıkan aort tutulmamışsa tip B."
+          }
+        ],
+        "summary": "Diseksiyonda damar duvarı içinde yalancı lümen gelişebilir. Stanford sınıflaması çıkan aorta tutulumuna göre yapılır.",
+        "detail": "Bir flebin başladığı ve uzandığı yerleri ayrı tarif et. Çıkan aorta tutulumu sınıflamayı ve yönetim aciliyetini etkiler.",
+        "example": "Flep çıkan aortadan inen torakal aortaya uzanıyor. Çıkan segment tutulduğu için tip A olarak sınıflanır.",
+        "trap": "Normal akciğer grafisi diseksiyonu dışlamaz. Klinik soruya uygun vasküler görüntüleme gerekebilir.",
+        "contrast": [
+          {
+            "term": "Stanford A",
+            "clue": "Çıkan aorta tutulmuş."
+          },
+          {
+            "term": "Stanford B",
+            "clue": "Çıkan aorta tutulmamış."
+          }
+        ],
+        "recall": [
+          {
+            "q": "Gerçek ve yalancı lümeni ayıran görünüm nedir?",
+            "a": "İntimal flep."
+          },
+          {
+            "q": "Flep hem çıkan hem inen aortadaysa hangi sınıf?",
+            "a": "Stanford A, çünkü çıkan aorta tutulmuş."
+          }
+        ],
+        "check": {
+          "stem": "Flep yalnız inen torakal aortada, çıkan aorta normal. Stanford sınıfı?",
+          "choices": [
+            "A",
+            "Her zaman A ve B birlikte",
+            "Sınıf yalnız çapla belirlenir",
+            "B"
+          ],
+          "answer": 3,
+          "explanation": "Sınıflandırmayı çıkan aorta tutulumu belirler. Çıkan aorta korunmuşsa tip B deriz."
+        },
+        "source": [
+          {
+            "file": "26",
+            "page": 43,
+            "note": "İntimal yırtık, gerçek lümen ve yalancı lümen."
+          },
+          {
+            "file": "26",
+            "page": 44,
+            "note": "Stanford A ve B ayrımı."
+          },
+          {
+            "file": "26",
+            "page": 45,
+            "note": "Normal grafiyle diseksiyonun dışlanamaması."
+          }
+        ]
+      },
+      {
+        "id": "venoz-tromboemboli",
+        "title": "DVT ve pulmoner emboli",
+        "hook": "Bacak veninde kompresyonu, pulmoner arterde kontrast dolumunu sorgula.",
+        "logic": [
+          {
+            "label": "Yeri tanımla",
+            "text": "Derin ven ve pulmoner arter tromboembolizmin farklı görüntüleme hedefleridir."
+          },
+          {
+            "label": "İşareti ara",
+            "text": "Prob basısıyla kapanmayan ven DVT, kontrastla çevrelenen intraluminal defekt emboli lehine bulgudur."
+          },
+          {
+            "label": "Bağlam kur",
+            "text": "Pulmoner embolide görüntüleme kararı klinik olasılık değerlendirmesiyle ilişkilidir."
+          }
+        ],
+        "summary": "DVT’nin temel US bulgusu kompresyonla kapanmayan vendir. Pulmoner BT anjiyografide akut emboli, damar lümeninde kontrast dolum defekti oluşturabilir.",
+        "detail": "Akciğer grafisi pulmoner embolide normal olabilir. BT pulmoner anjiyografide klinik soruya uygun pulmoner arter kontrastlanması önem taşır.",
+        "example": "Kontrastla dolu pulmoner arterin içinde daha koyu bir alan görülüyor. Önce intraluminal dolum defekti olarak tarif et.",
+        "trap": "Renkli Doppler’de tek başına renk görülmemesi DVT tanısı koydurmaz. Kompresyon ve morfolojiyle birlikte değerlendir.",
+        "contrast": [
+          {
+            "term": "DVT",
+            "clue": "Ven kompresyonla kapanmaz."
+          },
+          {
+            "term": "Pulmoner emboli",
+            "clue": "Kontrastlanan pulmoner arter lümeninde dolum defekti."
+          }
+        ],
+        "recall": [
+          {
+            "q": "Kompresyon US’de normal derin ven nasıl davranır?",
+            "a": "Probla uygun bası altında tamamen kapanır."
+          },
+          {
+            "q": "Pulmoner BT anjiyografide embolinin doğrudan bulgusu nedir?",
+            "a": "Pulmoner arter lümeninde intraluminal dolum defekti."
+          }
+        ],
+        "check": {
+          "stem": "Şüpheli bir derin vende DVT lehine en doğrudan US bulgusu hangisi?",
+          "choices": [
+            "Prob basısıyla venin tam kapanmaması",
+            "Arterin probla kapanmaması",
+            "Venin tamamen kapanması",
+            "Kostofrenik sinüs kapanması"
+          ],
+          "answer": 0,
+          "explanation": "Normal ven kompresyonla kapanır. Trombüslü segmentin kapanmaması DVT lehine temel bulgudur."
+        },
+        "source": [
+          {
+            "file": "26",
+            "page": 46,
+            "note": "Ven kompresyonu ve trombüsün US bulguları."
+          },
+          {
+            "file": "26",
+            "page": 47,
+            "note": "DVT ile pulmoner emboli arasındaki anatomik yol."
+          },
+          {
+            "file": "26",
+            "page": 48,
+            "note": "BTPA dolum defekti ve normal akciğer grafisi tuzağı."
+          },
+          {
+            "file": "19",
+            "page": 7,
+            "note": "Pratikte pulmoner anjiyografi ve dolum defekti."
+          }
+        ]
+      },
+      {
+        "id": "kardiyak-perfuzyon",
+        "title": "Kardiyak perfüzyon ve doku",
+        "hook": "Perfüzyon kan akımını, geç gadolinyum tutulumu miyokard dokusundaki dağılımı sorgular.",
+        "logic": [
+          {
+            "label": "Soruyu seç",
+            "text": "Koroner lümen, miyokard perfüzyonu ve doku özellikleri ayrı hedeflerdir."
+          },
+          {
+            "label": "Yöntemle eşleştir",
+            "text": "Sintigrafi radyofarmasötik dağılımı, kardiyak MR sinyal ve geç kontrastlanma paternini verir."
+          },
+          {
+            "label": "Dağılımı oku",
+            "text": "Geç gadolinyum tutulumu koroner arter alanına uyuyor mu, duvarın hangi tabakasında?"
+          }
+        ],
+        "summary": "Miyokard perfüzyon sintigrafisi akım dağılımını değerlendirir. Kardiyak MR’da koroner alanla uyumlu subendokardiyal veya transmural geç gadolinyum tutulumu iskemik hasarı düşündürür.",
+        "detail": "Tl-201 kullanılan örneklerde erken dağılım perfüzyonu yansıtır ve geç görüntüler canlılık hakkında bilgi verebilir. Kardiyak MR’da ise geç gadolinyum tutulumu (LGE) için dağılımın tabakası ile koroner sınırlar birlikte okunur.",
+        "example": "İnferolateral subepikardiyal tutulum ve koroner arter alanına uymayan dağılım, tipik iskemik skar örüntüsünden farklıdır.",
+        "trap": "Perfüzyon defektini tek başına nekrozla eş anlamlı kullanma. Çekim koşulları, dinlenme veya geç görüntü ve artefakt olasılığı yorumu etkiler.",
+        "contrast": [
+          {
+            "term": "Perfüzyon sintigrafisi",
+            "clue": "Radyofarmasötik dağılımı üzerinden bölgesel perfüzyon."
+          },
+          {
+            "term": "Kardiyak MR’da LGE",
+            "clue": "Tutulumun tabaka ve alan dağılımıyla doku karakterizasyonu."
+          }
+        ],
+        "recall": [
+          {
+            "q": "Tek bir erken Tl-201 görüntüsünde az tutulum neyi gösterebilir?",
+            "a": "O bölgeye kan akımının azalmasını. Tek başına nekrozu kanıtlamaz."
+          },
+          {
+            "q": "İskemik LGE sıklıkla hangi duvar tabakasından başlar?",
+            "a": "Subendokardiyal tabakadan ve koroner arter dağılımını izleyebilir."
+          }
+        ],
+        "check": {
+          "stem": "Koroner arter alanında subendokardiyumdan tam duvar kalınlığına uzanan LGE paterni var. En uygun yorum ne?",
+          "choices": [
+            "Miyokarditle tipik subepikardiyal dağılım",
+            "İskemik miyokard hasarı lehine dağılım",
+            "Dilate kardiyomiyopatinin çizgisel septal paterni",
+            "Amiloidoza uyan yaygın, koroner dışı dağılım"
+          ],
+          "answer": 1,
+          "explanation": "İskemik hasarda subendokardiyal tutulum koroner arter alanına uyar ve transmüral olabilir."
+        },
+        "source": [
+          {
+            "file": "22",
+            "page": 3,
+            "note": "Nükleer kardiyolojide perfüzyon, fonksiyon ve metabolizma başlıkları."
+          },
+          {
+            "file": "22",
+            "page": 6,
+            "note": "Tl-201 erken ve geç görüntülerinin farklı bilgileri."
+          },
+          {
+            "file": "26",
+            "page": 34,
+            "note": "Geç gadolinyum tutulumunda iskemik ve iskemik olmayan paternler."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "neuro",
+    "title": "Girişimsel nöroradyoloji",
+    "group": "Klinik uygulama",
+    "intro": "Aynı nörolojik bulgu farklı mekanizmalardan gelebilir. Kanı, doku hasarını ve damar kaynağını ayrı görüntüleme soruları olarak düşün.",
+    "concepts": [
+      {
+        "id": "inme-bt-dwi",
+        "title": "İnmede kontrastsız BT ve difüzyon",
+        "hook": "BT’de önce kanı ara. Difüzyonda parlak odağı ADC ile birlikte oku.",
+        "logic": [
+          {
+            "label": "Ayır",
+            "text": "Akut nörolojik defisitte kontrastsız BT kanama açısından hızlı bilgi verir."
+          },
+          {
+            "label": "Eşleştir",
+            "text": "Difüzyon ağırlıklı parlaklığı aynı bölgedeki ADC haritasıyla karşılaştır."
+          },
+          {
+            "label": "Yerleştir",
+            "text": "Kısıtlanmanın klinik bulguyla ve damar alanıyla uyumuna bak."
+          }
+        ],
+        "summary": "Akut iskemik hasar DWI’da parlak ve ADC’de düşük sinyalle görülebilir. Kontrastsız BT, akut kanama sorusuna hızlı yanıt verir.",
+        "detail": "İskemide hücresel ödem su hareketini kısıtlar. DWI parlaklığının ADC’de düşüşle eşleşmesi gerçek difüzyon kısıtlanmasını destekler. Başka patolojiler de kısıtlanma oluşturabilir.",
+        "example": "Ani afazide ve klinikle uyumlu damar alanında DWI parlaklığı ile düşük ADC akut iskemik hasarı destekler.",
+        "trap": "DWI parlaklığı tek başına akut iskemiyi kanıtlamaz. ADC ve klinik örüntüyü kontrol et.",
+        "contrast": [
+          {
+            "term": "Kontrastsız kafa BT",
+            "clue": "Akut kanı hızla değerlendirmek."
+          },
+          {
+            "term": "DWI ve ADC",
+            "clue": "Su hareketindeki kısıtlanmayı birlikte değerlendirmek."
+          }
+        ],
+        "recall": [
+          {
+            "q": "Gerçek kısıtlanma için DWI ve ADC hangi yönde değişir?",
+            "a": "DWI sinyali artar ve ADC düşer."
+          },
+          {
+            "q": "Erken normal kafa BT akut iskemiyi kesin dışlar mı?",
+            "a": "Hayır. Erken iskemik değişiklikler BT’de belirsiz olabilir."
+          }
+        ],
+        "check": {
+          "stem": "Akut nörolojik defisitle uyumlu alanda DWI parlak. Hangi ek bulgu gerçek kısıtlanmayı destekler?",
+          "choices": [
+            "ADC’de aynı alanın parlak olması",
+            "ADC’nin karşı hemisferle aynı olması",
+            "ADC’nin aynı alanda düşük olması",
+            "Sadece T2 ağırlıklı görüntüde aynı alanın parlak olması"
+          ],
+          "answer": 2,
+          "explanation": "DWI artışı ve aynı bölgede ADC düşüklüğü gerçek kısıtlanmanın tipik eşleşmesidir."
+        },
+        "source": [
+          {
+            "file": "23",
+            "page": 1,
+            "note": "Akut nörolojik kayıpta iskemi ve kanama ayrımı."
+          },
+          {
+            "file": "19",
+            "page": 1,
+            "note": "Kafa BT ve difüzyon MR’ın tamamlayıcı rolleri."
+          },
+          {
+            "file": "19",
+            "page": 2,
+            "note": "Difüzyon kısıtlanması için DWI ve ADC karşılaştırması."
+          }
+        ]
+      },
+      {
+        "id": "sah-kaynak",
+        "title": "Subaraknoid kan ve damar kaynağı",
+        "hook": "Subaraknoid boşlukta kanı bulmak ile kanayan damarı bulmak iki ayrı iştir.",
+        "logic": [
+          {
+            "label": "Fark et",
+            "text": "Ani şiddetli baş ağrısı, bilinç değişikliği veya ense sertliği klinik şüpheyi artırabilir."
+          },
+          {
+            "label": "Lokalize et",
+            "text": "Kontrastsız BT’de sulkus ve sisternalardaki hiperdens kanı ara."
+          },
+          {
+            "label": "Kaynağı sorgula",
+            "text": "Vasküler görüntüleme kanamaya neden olabilecek anevrizmayı veya başka damar lezyonunu değerlendirebilir."
+          }
+        ],
+        "summary": "Subaraknoid kanama BT’de sisternaları ve sulkusları izleyebilir. BTA veya DSA gibi damar görüntülemeleri kaynağın araştırılmasına katkı verir.",
+        "detail": "Bir kanama görüntüsünde önce anatomik kompartımanı tarif et. Sonra kaynak için damar görüntülemesinin nasıl yeni bilgi sağlayacağını açıkla.",
+        "example": "Ani en şiddetli baş ağrısını takiben bazal sisternalarda hiperdensite saptanıyor. Önce kanın yerini söyle, sonra olası anevrizma kaynağını sorgula.",
+        "trap": "Baş ağrısının şiddeti görüntülemenin yerini tutmaz. Tek örnek üzerinden bütün tetkik sıralarını aynı kabul etme.",
+        "contrast": [
+          {
+            "term": "Kontrastsız BT",
+            "clue": "Kanı ve dağılımını gösterir."
+          },
+          {
+            "term": "BTA veya DSA",
+            "clue": "Damar lümeni ve olası kanama kaynağını değerlendirir."
+          }
+        ],
+        "recall": [
+          {
+            "q": "Subaraknoid kanın BT’de takip ettiği iki anatomik alan nedir?",
+            "a": "Sulkuslar ve subaraknoid sisternalar."
+          },
+          {
+            "q": "Kanı gösterdikten sonra damar görüntülemesi hangi soruya yanıt arar?",
+            "a": "Kanayan anevrizma veya başka damar anomalisinin varlığı ve yerleşimi."
+          }
+        ],
+        "check": {
+          "stem": "Kontrastsız kafa BT’sinde bazal sisternalar boyunca hiperdens kan var. Hangi kompartıman?",
+          "choices": [
+            "Subdural",
+            "Epidural",
+            "İntraparankimal",
+            "Subaraknoid"
+          ],
+          "answer": 3,
+          "explanation": "Bazal sisternalar subaraknoid boşluğun parçalarıdır. Burada yayılan kan subaraknoid kanamaya uyar."
+        },
+        "source": [
+          {
+            "file": "23",
+            "page": 6,
+            "note": "Anevrizmal subaraknoid kanamada klinik bulgular."
+          },
+          {
+            "file": "23",
+            "page": 7,
+            "note": "Kanama ve damar kaynağı araştırmasında görüntüleme yöntemleri."
+          },
+          {
+            "file": "23",
+            "page": 11,
+            "note": "Subaraknoid kanın hiperdens BT örneği."
+          }
+        ]
+      },
+      {
+        "id": "avm-nidus",
+        "title": "Anevrizma ve arteriyovenöz malformasyon",
+        "hook": "Anevrizmada damar duvarındaki çıkıntıyı, AVM’de besleyen arteri, nidusu ve boşaltan veni ara.",
+        "logic": [
+          {
+            "label": "Anatomiyi çöz",
+            "text": "Damarla ilişkili odağın şekline ve komşu damarlarla bağlantısına bak."
+          },
+          {
+            "label": "Akımı izle",
+            "text": "AVM’de arteriyel beslenme, nidus ve venöz drenajı ayrı ayrı tarif et."
+          },
+          {
+            "label": "Hedefi anla",
+            "text": "Anevrizma kesesini dolaşımdan ayırma ve AVM nidusunu hedefleme farklı anatomik amaçlardır."
+          }
+        ],
+        "summary": "Anevrizma damardan gelişen odaksal genişlemedir. Beyin AVM’sinde arterlerle venler arasında anormal damar ağı bulunur.",
+        "detail": "Nidus arter ve ven arasındaki anormal damar ağıdır. Damar görüntülemesi, besleyici dalları ve drenaj yolunu birlikte okumayı sağlar.",
+        "example": "Besleyici arterden damar yumağına geçen kanın erken boşaltıcı vene ulaşması AVM lehine anatomik ipucudur.",
+        "trap": "Boşaltan veni nidus olarak adlandırma. Nidus, besleyici arterlerle drenaj veni arasındaki damar ağıdır.",
+        "contrast": [
+          {
+            "term": "Anevrizma",
+            "clue": "Odaksal damar genişlemesi veya kese."
+          },
+          {
+            "term": "AVM",
+            "clue": "Besleyici arterler, anormal damar ağı ve drenaj venleri."
+          }
+        ],
+        "recall": [
+          {
+            "q": "AVM’nin üç ana anatomik bileşeni nedir?",
+            "a": "Besleyen arterler, nidus ve boşaltan venler."
+          },
+          {
+            "q": "Nidus ile drenaj veni arasındaki fark nedir?",
+            "a": "Nidus anormal damar ağıdır. Drenaj veni bu ağdan çıkan kanı taşır."
+          }
+        ],
+        "check": {
+          "stem": "DSA’da besleyici arter, damar yumağı ve erken drene olan ven görülüyor. En uygun eşleşme?",
+          "choices": [
+            "Arteriyovenöz malformasyon",
+            "İzole sakküler anevrizma",
+            "İzole karotis darlığı",
+            "Yalnız bir venöz genişleme"
+          ],
+          "answer": 0,
+          "explanation": "Besleyici arter, nidus ve erken venöz drenaj AVM’nin temel damar mimarisini tanımlar."
+        },
+        "source": [
+          {
+            "file": "23",
+            "page": 15,
+            "note": "DSA’da orta serebral arter anevrizması örneği."
+          },
+          {
+            "file": "23",
+            "page": 23,
+            "note": "Serebral AVM’nin olası klinik görünümleri."
+          },
+          {
+            "file": "23",
+            "page": 24,
+            "note": "AVM’de nidusun tedavi hedefi olması."
+          },
+          {
+            "file": "23",
+            "page": 26,
+            "note": "Nidus ve ana boşaltıcı venin ayrılması."
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "id": "./",
+  "name": "Last Christmas in Radyoloji",
+  "short_name": "Radyoloji",
+  "lang": "tr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0e1b17",
+  "theme_color": "#0e1b17",
+  "icons": [{"src":"./assets/mark.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}

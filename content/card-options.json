@@ -1,0 +1,652 @@
+{
+ "projeksiyon-1": [
+  "Işını çevre dokulardan daha az zayıflatır. Dedektöre o bölgede daha çok ışın ulaşır.",
+  "Işını geri yansıtır. Dedektöre dönen yansıma parlak sinyal olarak kaydedilir.",
+  "Kalsiyum ışınla uyarılınca ışık yayar. Dedektör bu ışımayı beyaz olarak kaydeder."
+ ],
+ "projeksiyon-2": [
+  "Hastanın aldığı toplam radyasyon dozunu yarıya indirir.",
+  "Gri tonların kontrastını artırarak yumuşak dokuları birbirinden ayırır.",
+  "Hareket artefaktını gidererek yapı kenarlarını keskinleştirir."
+ ],
+ "bt-hu-1": [
+  "Hava X-ışınını sudan çok daha fazla zayıflatır.",
+  "Havanın proton yoğunluğu sudan düşüktür.",
+  "Hava ses dalgasını sudan daha fazla yansıtır."
+ ],
+ "bt-hu-2": [
+  "Hesaplanan HU değeri artar. Gri ton aynı kalır.",
+  "Hem gri ton hem hesaplanan HU değeri değişir.",
+  "Voksel boyutu küçülür ve uzaysal çözünürlük artar."
+ ],
+ "mr-sekans-1": [
+  "T1’de parlak, T2’de koyu.",
+  "T1’de parlak, T2’de parlak.",
+  "T1’de koyu, T2’de koyu."
+ ],
+ "mr-sekans-2": [
+  "BT, proton sinyalini ölçer. MR, X-ışını zayıflamasını kaydeder.",
+  "İkisi de X-ışını zayıflamasını ölçer, yalnız birimleri farklıdır.",
+  "BT, yansıyan ses dalgalarını ölçer. MR, gama emisyonunu kaydeder."
+ ],
+ "us-eko-1": [
+  "Düşük frekans daha fazla sönümlenir ve yüzeyel ayrıntıyı artırır.",
+  "Düşük frekans uzaysal çözünürlüğü artırır ve küçük lezyonları ayırır.",
+  "Düşük frekans Doppler kaymasını ortadan kaldırır ve akım artefaktını azaltır."
+ ],
+ "us-eko-2": [
+  "Durağan dokulardan dönen sesin genlik artışından.",
+  "Kan içindeki iyotlu kontrastın oluşturduğu zayıflamadan.",
+  "Dönen sesin geliş süresindeki gecikmeden."
+ ],
+ "radyasyon-guvenligi-1": [
+  "Etkinin şiddeti.",
+  "Etkinin ortaya çıkması için gereken eşik doz.",
+  "Etkinin ortaya çıkma hızı."
+ ],
+ "radyasyon-guvenligi-2": [
+  "Süreyi artırmak, mesafeyi azaltmak ve uygun zırhlama.",
+  "Süreyi azaltmak, mesafeyi azaltmak ve kontrast dozunu düşürmek.",
+  "Dozimetre takmak, kontrast kullanmamak ve çekimi tekrarlamak."
+ ],
+ "kontrast-mekanizma-1": [
+  "İyot X-ışınlarını daha az zayıflatır.",
+  "İyot dokunun T1 gevşeme süresini kısaltır.",
+  "İyot damar duvarındaki proton yoğunluğunu artırır."
+ ],
+ "kontrast-mekanizma-2": [
+  "Dokunun T1 gevşeme süresini uzatarak.",
+  "Dokunun T2 gevşeme süresini uzatarak.",
+  "Dokunun T2 gevşeme süresini kısaltarak."
+ ],
+ "kontrast-reaksiyon-1": [
+  "Kendiliğinden geçen hafif fizyolojik reaksiyon.",
+  "Günler sonra ortaya çıkan gecikmiş deri reaksiyonu.",
+  "Kontrast maddenin damar dışına kaçtığı ekstravazasyon."
+ ],
+ "kontrast-reaksiyon-2": [
+  "Alerji benzeri ağır reaksiyon.",
+  "Kontrast nefropatisi.",
+  "Gecikmiş tip deri reaksiyonu."
+ ],
+ "kontrast-risk-1": [
+  "Uzak bölgelerde yaygın ürtiker ve kaşıntı.",
+  "Ağızda metalik tat ve tüm vücutta sıcaklık hissi.",
+  "Birkaç gün sonra serum kreatininde yükselme."
+ ],
+ "kontrast-risk-2": [
+  "Tiroid işlevi ve kullanılan iyotlu ajanın ozmolalitesi.",
+  "Karaciğer işlevi ve çekimin T1 mi T2 mi olduğu.",
+  "Alerji öyküsü ve enjeksiyon hızı."
+ ],
+ "fonksiyonel-tutulum-1": [
+  "Çevredeki referans dokuya göre yüksek radyofarmasötik tutulumu.",
+  "Kesin olarak benign bir lezyonu.",
+  "BT’de düşük HU değerine sahip kistik bir alanı."
+ ],
+ "fonksiyonel-tutulum-2": [
+  "Direkt grafiden daha yüksek uzaysal çözünürlüğe sahiptir.",
+  "Yalnız osteoklastik aktiviteyi ölçtüğü için litik lezyonları erken yakalar.",
+  "Radyofarmasötik yalnız tümör hücrelerine bağlandığı için özgüldür."
+ ],
+ "fdg-metabolizma-1": [
+  "Glukoz taşıyıcısından geçmesi ve hücre içinde fosforillenmeden birikmesi.",
+  "Glukoz-6-fosfatazla defosforillenmesi ve ürünün hücreden çıkamaması.",
+  "Glikolizi tamamlaması ve pirüvatın hücre içinde birikmesi."
+ ],
+ "fdg-metabolizma-2": [
+  "Tüm malign tümörler FDG’yi eşit derecede tutar.",
+  "Normal beyin dokusu FDG’yi hiç tutmaz.",
+  "FDG yalnız kemik metastazlarında birikir."
+ ],
+ "hedefli-ajan-1": [
+  "Asetilkoline.",
+  "Serotonine.",
+  "GABA’ya."
+ ],
+ "hedefli-ajan-2": [
+  "Beta emisyonu. Gama emisyonu tedavi etkisine katkı sağlar.",
+  "Pozitron emisyonu. Beta emisyonu tedavi etkisine katkı sağlar.",
+  "Alfa emisyonu. Gama emisyonu tedavi etkisine katkı sağlar."
+ ],
+ "girisim-hedefi-1": [
+  "Yalnız damar içi işlemlerin genel anestezi altında yapılması.",
+  "Tanının yalnız kesitsel görüntülemeyle, işlem yapılmadan konması.",
+  "Cerrahi işlemin açık teknikle ve görüntüleme olmadan yapılması."
+ ],
+ "girisim-hedefi-2": [
+  "Tanı amaçlı nonvasküler girişim.",
+  "Tedavi amaçlı vasküler girişim.",
+  "Tanı amaçlı vasküler girişim."
+ ],
+ "akis-ac-kapat-1": [
+  "Anjiyoplasti hedeflenen akımı azaltmayı, embolizasyon darlıkta akımı iyileştirmeyi amaçlar.",
+  "İkisi de darlıkta akımı iyileştirmeyi amaçlar, yalnız kullanılan malzeme farklıdır.",
+  "İkisi de akımı azaltmayı amaçlar, yalnız işlem süresi farklıdır."
+ ],
+ "akis-ac-kapat-2": [
+  "TAKE radyoembolizasyon, TARE kemoembolizasyon.",
+  "TAKE kemoterapi, TARE radyofrekans ablasyon.",
+  "TAKE kriyoablasyon, TARE radyoembolizasyon."
+ ],
+ "girisim-hazirlik-1": [
+  "İşlemin genel mi lokal anestezide mi yapılacağını ve kateter çapını.",
+  "Kullanılacak kontrast maddenin ozmolalitesini ve enjeksiyon hızını.",
+  "Hastanın önceki görüntüleme sayısını ve toplam radyasyon dozunu."
+ ],
+ "girisim-hazirlik-2": [
+  "Lezyonun kesin histolojik tanısını görüntüden koymak için.",
+  "Hastanın alacağı radyasyon dozunu hesaplamak için.",
+  "Kontrast madde alerjisi riskini belirlemek için."
+ ],
+ "toraks-bulgu-1": [
+  "Sıvıyla dolmuş, opak parankim içindeki bronşlar.",
+  "Genişlemiş pulmoner venler.",
+  "Kalınlaşmış interlobüler septalar."
+ ],
+ "toraks-bulgu-2": [
+  "Kosta kortikal sınırları.",
+  "Diyafram kubbesinin konturu.",
+  "Mediastinal yağ dokusu."
+ ],
+ "batin-serbest-hava-1": [
+  "Pelviste, mesane çevresinde.",
+  "Mide fundusu içinde, hava-sıvı seviyesi olarak.",
+  "Kolon duvarı içinde, çizgisel olarak."
+ ],
+ "batin-serbest-hava-2": [
+  "Pnömoperitoneum. Perforasyon yerini tek başına gösterir.",
+  "Normal bağırsak gazı. Ek değerlendirme gerektirmez.",
+  "Mekanik obstrüksiyon. Tıkanıklığın nedenini tek başına kesinleştirir."
+ ],
+ "kraniyal-pratik-1": [
+  "Kafatasının iç yüzüne yaslanan bikonveks mercek biçimi.",
+  "Kortikal sulkusları izleyen ince, dallanan çizgiler.",
+  "Beyin parankimi içinde yuvarlak bir odak."
+ ],
+ "kraniyal-pratik-2": [
+  "Beyin atrofisine bağlı hacim kaybının.",
+  "Normal anatomik asimetrinin.",
+  "Kafatası kırığının doğrudan bulgusunun."
+ ],
+ "kalp-kto-1": [
+  "Toraksın en geniş iç transvers çapı ve kalbin transvers genişliği.",
+  "Kalbin vertikal uzunluğu ve toraksın vertikal yüksekliği.",
+  "Mediastenin genişliği ve toraksın en dar iç transvers çapı."
+ ],
+ "kalp-kto-2": [
+  "AP projeksiyon kalbin görünür çapını küçültür.",
+  "KTO yalnız lateral grafide ölçülebilir.",
+  "0,55 her projeksiyonda normal sınırlar içindedir."
+ ],
+ "akciger-odemi-1": [
+  "Periferik bronş duvarlarının kalınlaşmasını.",
+  "Visseral plevranın kalınlaşmasını.",
+  "Segmental pulmoner arter duvarlarının kalınlaşmasını."
+ ],
+ "akciger-odemi-2": [
+  "Hava alveollerde hapsolur ve akciğer grafisinde opasite azalır.",
+  "Sıvı yalnız plevral boşlukta toplanır ve menisküs oluşturur.",
+  "Pulmoner arterler daralır ve hiler gölge küçülür."
+ ],
+ "aort-diseksiyon-1": [
+  "Mural trombüs.",
+  "Aort duvarı kalsifikasyonu.",
+  "Perikardiyal sıvı."
+ ],
+ "aort-diseksiyon-2": [
+  "Stanford B, çünkü inen aorta tutulmuş.",
+  "Stanford B, çünkü flep sol subklavyen arterin distaline uzanıyor.",
+  "Sınıflandırılamaz, çünkü flep iki segmentte birden var."
+ ],
+ "venoz-tromboemboli-1": [
+  "Probla bası altında genişler ve kapanmaz.",
+  "Bası altında yalnız yarısına kadar daralır.",
+  "Lümeninde ekojenik materyal görülür."
+ ],
+ "venoz-tromboemboli-2": [
+  "Pulmoner arter duvarında kalsifikasyon.",
+  "Akciğer periferinde Kerley B çizgileri.",
+  "Ana pulmoner arter çapının normalden küçük olması."
+ ],
+ "kardiyak-perfuzyon-1": [
+  "Kesin miyokard nekrozunu. Canlılık değerlendirmesi gerekmez.",
+  "O bölgede kan akımının arttığını. İskemiyi dışlar.",
+  "Kesin olarak bir çekim artefaktını. Klinik anlamı yoktur."
+ ],
+ "kardiyak-perfuzyon-2": [
+  "Subepikardiyal tabakadan ve koroner dağılımdan bağımsızdır.",
+  "Mid-miyokardiyal tabakadan ve yamalı dağılım gösterir.",
+  "Perikarttan başlar ve tüm kalbi çevreler."
+ ],
+ "inme-bt-dwi-1": [
+  "DWI sinyali artar ve ADC yükselir.",
+  "DWI sinyali azalır ve ADC düşer.",
+  "DWI sinyali azalır ve ADC yükselir."
+ ],
+ "inme-bt-dwi-2": [
+  "Evet. Akut iskemi ilk saatten itibaren BT’de belirgin hipodansite yapar.",
+  "Evet. Normal BT varsa DWI gereksizdir.",
+  "Hayır. Bunun nedeni BT’nin akut kanamayı da gösterememesidir."
+ ],
+ "sah-kaynak-1": [
+  "Lateral ventriküller ve üçüncü ventrikül.",
+  "Kafatası iç yüzü ve dura dışındaki potansiyel alan.",
+  "Subdural aralık ve falksın dural yüzeyi."
+ ],
+ "sah-kaynak-2": [
+  "Kanamanın kaç saat önce başladığı.",
+  "Beyin parankimindeki difüzyon kısıtlamasının yaygınlığı.",
+  "Kafatası kırığının varlığı ve yerleşimi."
+ ],
+ "avm-nidus-1": [
+  "Besleyen venler, kapiller yatak ve boşaltan arterler.",
+  "Anevrizma kesesi, boyun ve ana taşıyıcı arter.",
+  "Besleyen arterler, normal kapiller yatak ve boşaltan venler."
+ ],
+ "avm-nidus-2": [
+  "Drenaj veni anormal damar ağıdır. Nidus bu ağa kan getirir.",
+  "Nidus besleyen arterin anevrizmasıdır. Drenaj veni normal kapiller yataktan çıkar.",
+  "İkisi aynı yapıdır, yalnız anjiyografi fazına göre farklı adlandırılır."
+ ],
+ "peds-abd-us-1": [
+  "Açık uç, kolay komprese olma ve dış çapın 3 mm altında olması.",
+  "Kör uç, kolay komprese olma ve dış çapın 3 mm altında olması.",
+  "Hedef işareti, psödoböbrek görünümü ve ileokolik yerleşim."
+ ],
+ "peds-abd-us-2": [
+  "Enine kesitte psödoböbrek, uzun eksende hedef.",
+  "Enine kesitte hedef, uzun eksende tek katlı duvar.",
+  "Enine kesitte sıvı seviyesi, uzun eksende psödoböbrek."
+ ],
+ "peds-pylorus-1": [
+  "Ayakta direkt batın grafisi.",
+  "Kontrastlı abdomen BT.",
+  "Hepatobiliyer sintigrafi."
+ ],
+ "peds-pylorus-2": [
+  "Safra kesesi duvar kalınlığını.",
+  "Mezenterik damarların girdap yapıp yapmadığını.",
+  "Böbrek pelvisinin genişliğini."
+ ],
+ "peds-bilious-1": [
+  "Mide ve proksimal jejunum.",
+  "Proksimal duodenum ve jejunum.",
+  "Distal duodenum ve proksimal kolon."
+ ],
+ "peds-bilious-2": [
+  "Hedef işareti.",
+  "Psödoböbrek işareti.",
+  "Çift kabarcık işareti."
+ ],
+ "peds-distal-1": [
+  "Kontrastlı abdomen BT.",
+  "Tekrar kontrast lavman.",
+  "Abdominal ultrasonografi."
+ ],
+ "peds-distal-2": [
+  "Çift kabarcık işareti.",
+  "Hedef işareti.",
+  "Kolonda geçiş zonu."
+ ],
+ "chest-technique-1": [
+  "Diyafram kubbelerinin aynı kot düzeyine uzaklığını.",
+  "Kürek kemiklerinin akciğer dış kenarına uzaklığını.",
+  "Arka kotların diyafram kubbelerine uzaklığını."
+ ],
+ "chest-technique-2": [
+  "Klavikula medial uçlarının spinöz çıkıntıya uzaklığına bakarım.",
+  "Diyaframın üzerinde sayılan ön kot sayısına bakarım.",
+  "Kostofrenik sinüslerin keskinliğine bakarım."
+ ],
+ "chest-airspace-1": [
+  "Sıvıyla dolan bronşlar, havalı alveollerle kontrast oluşturur.",
+  "Kalınlaşmış bronş duvarları, normal havalı akciğerle kontrast oluşturur.",
+  "Genişlemiş pulmoner damarlar, havalı alveollerle kontrast oluşturur."
+ ],
+ "chest-airspace-2": [
+  "Fissürün ve hilusun lezyondan uzağa itilmesi.",
+  "Fissürün lezyondan uzağa, hilusun lezyona doğru yer değiştirmesi.",
+  "Fissür ve hilus yerinde kalırken yalnız parankim opasitesinin artması."
+ ],
+ "chest-pleura-1": [
+  "Diyafram altında serbest hava.",
+  "Kerley B çizgileri.",
+  "Hava bronkogramı."
+ ],
+ "chest-pleura-2": [
+  "Vasküler işaretlerin belirginleşmesini.",
+  "Hava bronkogramını.",
+  "Kostofrenik sinüs küntleşmesini."
+ ],
+ "chest-tb-1": [
+  "Alt lobun bazal segmentlerinde.",
+  "Orta lob ve lingulada.",
+  "Üst lobun anterior segmentinde ve hiler bölgede."
+ ],
+ "chest-tb-2": [
+  "Retiküler patern.",
+  "Kaviter patern.",
+  "Lober konsolidasyon."
+ ],
+ "peds-thymus-1": [
+  "Timusun trakeayı itmesi.",
+  "Timus içindeki kalsifikasyonlar.",
+  "Plevral sıvının timus kenarına dolması."
+ ],
+ "peds-thymus-2": [
+  "Toraks BT.",
+  "Floroskopi.",
+  "PET/BT."
+ ],
+ "peds-air-trapping-1": [
+  "Yabancı cismin grafide doğrudan opak görünmesi.",
+  "Bilateral simetrik hiperinflasyon.",
+  "Bilateral hiler lenfadenopati."
+ ],
+ "peds-air-trapping-2": [
+  "Tek taraflı hiperinflasyon görülür.",
+  "Hava hapsi yalnız tek lobda lokalize kalır.",
+  "Hava hapsi görülmez, akciğer hacmi azalır."
+ ],
+ "peds-neonatal-lung-1": [
+  "Alveollere mekonyum dolar ve hava hapsi gelişir.",
+  "Akciğer sıvısı geç emilir ve hacim artar.",
+  "Bağırsaklar toraksa geçer ve akciğeri iter."
+ ],
+ "peds-neonatal-lung-2": [
+  "Sürfaktan eksikliğine bağlı respiratuvar distres sendromu.",
+  "Mekonyum aspirasyon sendromu.",
+  "Konjenital diyafram hernisi."
+ ],
+ "peds-diaphragm-1": [
+  "Anteromedialde, sıklıkla sağ tarafta.",
+  "Posterolateralde, sıklıkla sağ tarafta.",
+  "Özofagus hiatusunda, orta hatta."
+ ],
+ "peds-diaphragm-2": [
+  "Bağırsak gazında belirgin artış.",
+  "Diyafram altında serbest hava.",
+  "Çift kabarcık işareti."
+ ],
+ "acute-free-air-1": [
+  "Dalak lateralinde, sol karın duvarı ile arasında.",
+  "Pelviste, mesane kubbesinin üzerinde.",
+  "Mide fundusu içinde, hava-sıvı seviyesi olarak."
+ ],
+ "acute-free-air-2": [
+  "Lümen içinde ve bağırsak duvarında bulunan hava.",
+  "Bağırsak duvarında ve portal ven dallarında bulunan hava.",
+  "Periton boşluğunda bulunan hava ve bağırsak duvarındaki kalsiyum."
+ ],
+ "acute-obstruction-1": [
+  "Kolon, ince bağırsak ve çekum.",
+  "Çekum, kolon ve ince bağırsak.",
+  "Duodenum, jejunum ve ileum."
+ ],
+ "acute-obstruction-2": [
+  "Distal genişlemeden proksimal dar kalibreye geçişi.",
+  "Tüm bağırsak segmentlerinde eşit ve yaygın genişlemeyi.",
+  "Kalibre değişikliği olmadan duvarda hava görülmesini."
+ ],
+ "acute-inflammation-1": [
+  "Ağrının muayene bulgularına göre orantısız hafif olması.",
+  "Ağrının yalnız sağ alt kadranda lokalize olması.",
+  "Ağrının yemekten sonra tamamen geçmesi."
+ ],
+ "acute-inflammation-2": [
+  "Volvulus ve invajinasyon.",
+  "Taş ve hidronefroz.",
+  "Kolelitiyazis ve koledokolitiyazis."
+ ],
+ "acute-trauma-1": [
+  "Eski bir subkapsüler hematomu.",
+  "Dalak kistini.",
+  "Normal splenik perfüzyon heterojenitesini."
+ ],
+ "acute-trauma-2": [
+  "Organ boyutunu ve kist sayısını.",
+  "Kalsifikasyonu ve yağ içeriğini.",
+  "Serbest havayı ve hava-sıvı seviyelerini."
+ ],
+ "hbp-segments-1": [
+  "II ve III.",
+  "VI ve VII.",
+  "I ve VIII."
+ ],
+ "hbp-segments-2": [
+  "Kuadrat lob.",
+  "Sol lateral lob.",
+  "Sağ posterior lob."
+ ],
+ "hbp-focal-1": [
+  "Merkezden perifere, santrifugal.",
+  "Tek fazda homojen ve tamamen.",
+  "Hiç dolmaz, geç fazda washout gösterir."
+ ],
+ "hbp-focal-2": [
+  "Posterior akustik gölgelenme.",
+  "Kuyruklu yıldız artefaktı.",
+  "Ayna görüntü artefaktı."
+ ],
+ "hbp-hcc-1": [
+  "Kontrastsız fazın arteriyel fazla, yalnız lezyon içinde karşılaştırılmasıyla.",
+  "Yalnız arteriyel fazda lezyonun dalakla karşılaştırılmasıyla.",
+  "T1 ve T2 sinyalinin aynı fazda karşılaştırılmasıyla."
+ ],
+ "hbp-hcc-2": [
+  "Genç ve risk faktörü olmayan hastada görülmesi.",
+  "Karaciğer parankiminin tamamen normal olması.",
+  "Lezyonun basit kist özellikleri taşıması."
+ ],
+ "hbp-biliary-1": [
+  "Safra koyu, taş çoğunlukla parlak.",
+  "Safra ve taş benzer şekilde parlak.",
+  "Safra ve taş benzer şekilde koyu."
+ ],
+ "hbp-biliary-2": [
+  "Safranın US’de parlak görünmesi nedeniyle.",
+  "Koledok taşlarının akustik gölge yapmaması kural olduğu için.",
+  "Ses dalgasının sıvıdan geçememesi nedeniyle."
+ ],
+ "gi-motility-1": [
+  "Alt özofagus sfinkteri aşırı gevşer ve peristaltizm artar.",
+  "Üst özofagus sfinkteri yetersiz gevşer ve peristaltizm artar.",
+  "Alt özofagus sfinkteri normal gevşer ve eşzamanlı güçlü kasılmalar görülür."
+ ],
+ "gi-motility-2": [
+  "Kontrastlı toraks BT.",
+  "Mide boşalma sintigrafisi.",
+  "Abdominal ultrasonografi."
+ ],
+ "gi-meckel-bleed-1": [
+  "Divertikül ağzındaki normal ileum mukozası.",
+  "Divertikülü besleyen arterde dolaşan eritrositler.",
+  "Divertikül çevresindeki inflamatuvar lökositler."
+ ],
+ "gi-meckel-bleed-2": [
+  "Kanama odağını milimetrik çözünürlükle göstermesi nedeniyle.",
+  "Ektopik mide mukozasını özgül olarak işaretlemesi nedeniyle.",
+  "Kanamayı aynı seansta tedavi edebilmesi nedeniyle."
+ ],
+ "gi-bile-function-1": [
+  "Kupffer hücreleri.",
+  "Safra kanalı epitel hücreleri.",
+  "Pankreas asiner hücreleri."
+ ],
+ "gi-bile-function-2": [
+  "Akut kolesistit.",
+  "Koledok taşı.",
+  "Portal ven trombozu."
+ ],
+ "gi-ibd-1": [
+  "Duvar fibrozisini.",
+  "Duvar kalsifikasyonunu.",
+  "Lümendeki hava kabarcıklarını."
+ ],
+ "gi-ibd-2": [
+  "Haustraların belirginleşmesi.",
+  "Kolon duvarında yaygın divertiküller.",
+  "Mukozada derin yarık ülserler."
+ ],
+ "gu-torsion-1": [
+  "Hayır. Herhangi bir akım varsa torsiyon dışlanır.",
+  "Hayır. Parsiyel torsiyonda yalnız venöz akım artar.",
+  "Evet. Ancak akım varsa cerrahi değerlendirme gerekmez."
+ ],
+ "gu-torsion-2": [
+  "Küçük over, merkezi foliküller ve düz pedikül.",
+  "Normal boyutta over, tek basit kist ve artmış akım.",
+  "Atrofik over, kalsifikasyon ve serbest sıvı yokluğu."
+ ],
+ "gu-pelvis-1": [
+  "Endometrial kavitede tek başına sıvı koleksiyonu.",
+  "Douglas boşluğunda az miktarda serbest sıvı.",
+  "Overde basit kist."
+ ],
+ "gu-pelvis-2": [
+  "Evet, pıhtı içinde belirgin arteriyel akım beklenir.",
+  "Evet, pıhtı içinde yalnız venöz akım beklenir.",
+  "Hayır, ayrıca kist duvarında da hiçbir zaman akım görülmez."
+ ],
+ "gu-prostate-1": [
+  "Periferik zonda.",
+  "Santral zonda.",
+  "Anterior fibromüsküler stromada."
+ ],
+ "gu-prostate-2": [
+  "Klinik anlamlı kanser için düşük görüntüleme şüphesi.",
+  "Biyopsiyle kanıtlanmış prostat kanseri.",
+  "İncelemenin tamamlanmadığı ve ek görüntüleme gerektiği."
+ ],
+ "gu-protocol-1": [
+  "Kitle boyutunu.",
+  "Kalsifikasyonu.",
+  "Makroskopik yağı."
+ ],
+ "gu-protocol-2": [
+  "Arteriyel faz.",
+  "Kortikomedüller faz.",
+  "Nefrografik faz."
+ ],
+ "gu-renogram-1": [
+  "Konsantrasyon, perfüzyon, ekskresyon.",
+  "Perfüzyon, ekskresyon, konsantrasyon.",
+  "Ekskresyon, konsantrasyon, perfüzyon."
+ ],
+ "gu-renogram-2": [
+  "İzleyici hızla idrara geçer ve toplayıcı sistemi doldurur.",
+  "İzleyici yalnız mesanede birikir.",
+  "İzleyici böbrek kan akımını saniyeler içinde gösterip hemen atılır."
+ ],
+ "head-sinus-1": [
+  "Aksiyel BT kesitleri.",
+  "Sagittal BT kesitleri.",
+  "Aksiyel T1 ağırlıklı MRG kesitleri."
+ ],
+ "head-sinus-2": [
+  "Sinüs mukozasının histolojik tanısını koymak için.",
+  "Kontrast madde alerjisi riskini değerlendirmek için.",
+  "Hastanın radyasyon dozunu hesaplamak için."
+ ],
+ "head-mucosa-1": [
+  "Ultrasonografi ile.",
+  "Floroskopi ile.",
+  "Tiroid sintigrafisi ile."
+ ],
+ "head-mucosa-2": [
+  "Vokal kord yüzeyindeki mukozal düzensizlik.",
+  "Epiglot serbest kenarındaki ülser.",
+  "Ağız boşluğundaki mukozal lezyon."
+ ],
+ "head-glands-1": [
+  "Parotis bez kanalında.",
+  "Sublingual bez kanalında.",
+  "Lakrimal bez kanalında."
+ ],
+ "head-glands-2": [
+  "Boyun direkt grafisi.",
+  "Kontrastlı boyun BT.",
+  "Tc-99m perteknetat sintigrafisi."
+ ],
+ "head-orbit-ear-1": [
+  "Ultrasonografi.",
+  "Difüzyon ağırlıklı MRG.",
+  "Kafa direkt grafisi."
+ ],
+ "head-orbit-ear-2": [
+  "BT.",
+  "Ultrasonografi.",
+  "Direkt grafi."
+ ],
+ "endo-thyroid-tracer-1": [
+  "Evet, organifiye olarak T4’e katılır.",
+  "Hayır, tiroid hücresine hiç alınmaz.",
+  "Evet, ancak yalnız T3 sentezine katılır."
+ ],
+ "endo-thyroid-tracer-2": [
+  "T4.",
+  "Tiroglobulin.",
+  "Kalsitonin."
+ ],
+ "endo-thyroid-nodule-1": [
+  "Karaciğer tutulumunu.",
+  "Kemik iliği tutulumunu.",
+  "Nodülün ultrasonografideki boyutunu."
+ ],
+ "endo-thyroid-nodule-2": [
+  "Çevre tiroid aktivitesi belirgin artar.",
+  "Çevre doku kistik dejenerasyona uğrar.",
+  "Çevre dokuda kalsifikasyon gelişir."
+ ],
+ "endo-parathyroid-1": [
+  "Tanıyı koymak için, biyokimyasal testlerden önce.",
+  "Yalnız serum kalsiyumu normal olduğunda.",
+  "Tarama amacıyla tüm erişkinlerde rutin olarak."
+ ],
+ "endo-parathyroid-2": [
+  "Tiroidle.",
+  "Özofagusla.",
+  "Ultimobrankiyal cisimle."
+ ],
+ "breast-screening-1": [
+  "Lezyonları daha belirgin yapar ve duyarlılığı artırır.",
+  "Kalsifikasyonları ortadan kaldırır ve özgüllüğü artırır.",
+  "Radyasyon dozunu belirgin şekilde azaltır."
+ ],
+ "breast-screening-2": [
+  "Tek projeksiyonda daha yüksek doz kullanarak.",
+  "Ses dalgalarıyla dokunun sertliğini ölçerek.",
+  "Gadolinyumlu kontrastla damarlanmayı göstererek."
+ ],
+ "breast-morphology-1": [
+  "Boyut, renk ve sıcaklık.",
+  "Şekil, kalsifikasyon ve cilt kalınlığı.",
+  "Dansite, akım ve sertlik."
+ ],
+ "breast-morphology-2": [
+  "Damar kalsifikasyonuna uyar ve benign morfolojidir.",
+  "Yağ nekrozuna uyar ve tipik benign morfolojidir.",
+  "Cilt kalsifikasyonuna uyar ve artefakt kabul edilir."
+ ],
+ "breast-birads-1": [
+  "En düşük malignite riskini bildirir.",
+  "Biyopsiyle kanıtlanmış maligniteyi bildirir.",
+  "Normal bulguyu ve rutin taramayı bildirir."
+ ],
+ "breast-birads-2": [
+  "3’te biyopsi değerlendirmesi, 4’te kısa aralıkla izlem.",
+  "3’te rutin taramaya dönüş, 4’te kısa aralıkla izlem.",
+  "3’te biyopsi değerlendirmesi, 4’te rutin taramaya dönüş."
+ ],
+ "breast-us-mr-1": [
+  "Tarama mamografisi.",
+  "Meme sintigrafisi.",
+  "Tomosentez."
+ ],
+ "breast-us-mr-2": [
+  "Dokunun kanlanmasını.",
+  "Dokunun kalsiyum içeriğini.",
+  "Dokunun metabolik aktivitesini."
+ ]
+}

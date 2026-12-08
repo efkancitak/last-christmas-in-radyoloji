@@ -1,0 +1,1465 @@
+[
+ {
+  "id": "style-01",
+  "unit": "chest",
+  "stem": "Yatak başı AP akciğer grafisinde kalp gölgesi geniş görünüyor. Önceki ayakta PA grafiden farklı bir kardiyotorasik oran ölçülüyor. İlk olarak neyi sorgulamak gerekir?",
+  "choices": [
+   "Hastanın BT’sinde kontrast kullanılıp kullanılmadığını",
+   "Projeksiyona bağlı büyütmeyi",
+   "Yalnız sağ kostofrenik sinüsün açısını",
+   "Kardiyak büyümenin kesin alt tipini"
+  ],
+  "answer": 1,
+  "explanation": "AP teknikte kalp detektörden daha uzakta ve çekim mesafesi daha kısa olabilir. Büyütme etkisi olduğundan AP ve PA ölçümlerini doğrudan kıyaslamak hatalı olabilir.",
+  "why": [
+   "Direkt grafi projeksiyonunun büyütmesini açıklamaz.",
+   "AP çekim, gerçek boyut değişmeden kalp silüetini büyütebilir.",
+   "Bu açı plevral boşluk değerlendirmesiyle ilgilidir.",
+   "Önce görünen büyüklüğün teknik mi gerçek mi olduğunu belirlemek gerekir."
+  ],
+  "source": [
+   {
+    "file": "09",
+    "page": 19,
+    "note": "AP grafide kalp gölgesinin büyütülmesi, kardiyotorasik oranın PA grafide değerlendirilmesi."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai"
+ },
+ {
+  "id": "style-02",
+  "unit": "pediatric-chest",
+  "stem": "Prematüre bir yenidoğanda yaşamın ilk saatlerinde solunum sıkıntısı gelişiyor. Grafide düşük akciğer hacmi, simetrik ince granüler opasiteler ve hava bronkogramları seçiliyor. En olası tanı hangisidir?",
+  "choices": [
+   "Yabancı cisim aspirasyonu",
+   "Geçici yenidoğan takipnesi",
+   "İzole sol pnömotoraks",
+   "Neonatal respiratuvar distres sendromu"
+  ],
+  "answer": 3,
+  "explanation": "Sürfaktan eksikliği alveoler kollaps eğilimini artırır. Prematürite, küçük akciğer hacmi ve simetrik granüler opasitelerin birlikte olması RDS lehinedir.",
+  "why": [
+   "Ani öksürükle birlikte tek taraflı hava hapsi daha tipiktir.",
+   "Term veya geç preterm doğumda perihiler çizgilenme ve hafif hacim artışı beklenebilir.",
+   "Plevral çizgi ve damar izinde kesilme beklenir, iki taraflı granüler patern değildir.",
+   "Prematürite ve düşük hacimli granüler akciğer paterniyle uyumludur."
+  ],
+  "source": [
+   {
+    "file": "28",
+    "page": 26,
+    "note": "Prematüre yenidoğanda RDS, düşük hacim, retikülogranüler opasiteler ve hava bronkogramı."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai"
+ },
+ {
+  "id": "style-03",
+  "unit": "vascular",
+  "stem": "BT pulmoner anjiyografide kontrastlı segmenter pulmoner arter lümeninde çevresi kontrastla çizilen dolum defekti görülüyor. Bulgu hangi patolojiyi destekler?",
+  "choices": [
+   "Pulmoner emboli",
+   "Asendan aort diseksiyonu",
+   "Plevral efüzyon",
+   "Pnömonik konsolidasyon"
+  ],
+  "answer": 0,
+  "explanation": "Kontrast opak damar içindeki trombüs, lümende göreli düşük atenüasyonlu dolum defekti oluşturur. Damarın kontrastlanması ve görüntü artefaktları da göz önünde tutulur.",
+  "why": [
+   "Opak pulmoner arter içinde dolum defekti tipik bulgudur.",
+   "Flep aort lümenini ayırır, verilen bulgu pulmoner arterdedir.",
+   "Sıvı damar içinde değil plevral boşluktadır.",
+   "Alveoler parankim opaklaşır, arter lümeninde bu bulguyu açıklamaz."
+  ],
+  "source": [
+   {
+    "file": "26",
+    "page": 48,
+    "note": "Pulmoner embolide BT pulmoner anjiyografide intraluminal dolum defekti ve sağ ventrikül yüklenmesi."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai"
+ },
+ {
+  "id": "style-04",
+  "unit": "hepatobiliary",
+  "stem": "Sirotik karaciğerde bir nodül arteriyel fazda çevre parankimden daha parlak, portal fazda ise çevreye göre koyu. Hangi patern tarif ediliyor?",
+  "choices": [
+   "Hemanjiyomun periferden merkeze doluşu",
+   "Fazlar boyunca kontrastlanmayan basit kist",
+   "Arteriyel hiper-kontrastlanma ve portal fazda washout",
+   "Hiç kontrast kullanmadan saptanan kalsifikasyon"
+  ],
+  "answer": 2,
+  "explanation": "Arteriyel hiper-kontrastlanmayı izleyen göreli düşük kontrastlanma washout olarak tanımlanır. Riskli karaciğerde bu kombinasyon HCC lehine bir örüntüdür.",
+  "why": [
+   "Hemanjiyomda erken periferik nodüller ve sonraki fazlarda doluş tarif edilir.",
+   "Arteriyel hiper-kontrastlanma sıvı dolu basit kiste uymaz.",
+   "İki fazda çevre parankime göre gözlenen dönüşüm budur.",
+   "Soru fazlar arası dinamik kontrast değişikliğini tarif eder."
+  ],
+  "source": [
+   {
+    "file": "21",
+    "page": 30,
+    "note": "Siroz zemininde HCC için arteriyel hiper-kontrastlanma ve portal/geç fazda washout."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai"
+ },
+ {
+  "id": "style-05",
+  "unit": "acute-abdomen",
+  "stem": "Sağ alt kadran ağrısı olan çocukta US, çekumla ilişkili, kör sonlanan, 8 mm çaplı ve komprese olmayan tübüler bir yapı gösteriyor. Hangi yorum en uygundur?",
+  "choices": [
+   "Normal, hareketli ince bağırsak ansı",
+   "İnvajinasyon",
+   "Mezenterik lenfadenit",
+   "Akut apandisit lehine bulgular"
+  ],
+  "answer": 3,
+  "explanation": "Kör sonlanma apendiksin tanınmasına yardım eder. Artmış çap ve kompresyon kaybı, uygun klinikte akut apandisiti destekler.",
+  "why": [
+   "Normal ans kör sonlanma ve belirgin kompresyon kaybıyla tarif edilmez.",
+   "İç içe geçmiş bağırsak katmanları oluşturur; çekumdan çıkan kör bir apendiks tarif edilmez.",
+   "Lenf nodları oval yapılardır; çekumdan uzanan tübüler yapının artmış çapını açıklamaz.",
+   "Çekum bağlantısı, kör uç, artmış çap ve komprese olmama birlikte anlamlıdır."
+  ],
+  "source": [
+   {
+    "file": "29",
+    "page": 23,
+    "note": "Apandisitte artmış çap, peristaltizm yokluğu ve sağ alt kadran bağlamı."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai"
+ },
+ {
+  "id": "style-06",
+  "unit": "acute-abdomen",
+  "stem": "Muayene bulgularına göre çok şiddetli karın ağrısı olan hastada BT anjiyografide SMA’da dolum kusuru ve ilişkili bağırsak segmentinde kontrastlanma azalması var. İki bulgunun ortak açıklaması nedir?",
+  "choices": [
+   "Venöz mezenter iskemi",
+   "Arteriyel akut mezenter iskemi",
+   "Nonoklüzif mezenter iskemi",
+   "İskemi bulgusu olmayan basit mekanik obstrüksiyon"
+  ],
+  "answer": 1,
+  "explanation": "Mezenterik arter akımının kesilmesi bağırsak duvarına kan ulaşmasını azaltır. Damar içi kusur ve bağırsak duvarındaki perfüzyon değişikliği aynı damar bölgesini yansıtır.",
+  "why": [
+   "Mezenterik venlerde dolum kusuru ile duvar ödemi görülebilir; burada kusur arter lümenindedir.",
+   "Damar lümenindeki kusur ve distal segmentte perfüzyon azalması uyumludur.",
+   "Hipoperfüzyona bağlıdır ve tanımı gereği açıklayıcı bir arter içi tıkaç beklenmez.",
+   "Bu seçenek aynı bölgede arter dolum kusuru ve azalmış duvar kontrastını açıklamaz."
+  ],
+  "source": [
+   {
+    "file": "29",
+    "page": 28,
+    "note": "Mezenter iskemide orantısız ağrı, BT anjiyoda damar tıkanıklığı ve azalmış duvar kontrastı."
+   }
+  ],
+  "difficulty": "hard",
+  "bloom": "analyze",
+  "sourceType": "exam-style-ai"
+ },
+ {
+  "id": "style-07",
+  "unit": "modalities",
+  "stem": "Ultrason incelemesinde doku görüntüsü ve kan akımı bilgisi hangi fiziksel ölçümlerden elde edilir?",
+  "choices": [
+   "Doku için ses yankıları, akım için Doppler frekans kayması",
+   "Doku için radyo frekans darbesi, akım için X ışını",
+   "Doku için pozitron yayılımı, akım için gama sayımı",
+   "Her iki bilgi için dokudaki radyoaktif madde"
+  ],
+  "answer": 0,
+  "explanation": "B-mod görüntü yansıyan ses dalgalarının özelliklerinden oluşturulur. Doppler hareketli yansıtıcılarda gönderilen ve dönen ses arasındaki frekans farkıyla akımı değerlendirir.",
+  "why": [
+   "İki bilgi aynı ses temeliyle fakat farklı ölçümlerle elde edilir.",
+   "MRG ve BT ile ilişkili ilkeler US’yi açıklamaz.",
+   "Bunlar nükleer tıp sinyalleriyle ilişkilidir.",
+   "US radyoaktif izleyici gerektirmez."
+  ],
+  "source": [
+   {
+    "file": "13",
+    "page": 51,
+    "note": "Yankı ile anatomik US görüntüsü, Doppler kayması ile akım bilgisi."
+   },
+   {
+    "file": "13",
+    "page": 57,
+    "note": "US Doppler frekans farkı."
+   }
+  ],
+  "difficulty": "easy",
+  "bloom": "recall",
+  "sourceType": "exam-style-ai"
+ },
+ {
+  "id": "style-08",
+  "unit": "oncology",
+  "stem": "Onkolojik PET/BT’de metabolik bilgi ve anatomik lokalizasyonun eşleştirilmesinde yöntemlerin katkısı hangisidir?",
+  "choices": [
+   "BT metabolik izleyici dağılımını, PET kortikal kemik ayrıntısını verir",
+   "İki yöntem de yalnız histolojik tip ölçer",
+   "PET metabolik izleyici dağılımını, BT anatomik yerleşimi gösterir",
+   "PET yalnız organ hacmini, BT ise sadece kan akım yönünü verir"
+  ],
+  "answer": 2,
+  "explanation": "PET izleyicinin dağılımını, BT bu sinyalin anatomik karşılığını gösterir. Aynı aktivite odağının hangi doku veya yapıda olduğunu belirlemek yorumu tamamlar.",
+  "why": [
+   "Yöntemlerin temel rolleri ters eşleştirilmiştir.",
+   "Görüntüleme, histopatolojik sınıflandırmayı tek başına sağlamaz.",
+   "İşlevsel bilgi ve kesitsel anatomi aynı odağa bağlanabilir.",
+   "Bu tarifler iki yöntemin temel onkolojik katkısını yansıtmaz."
+  ],
+  "source": [
+   {
+    "file": "01",
+    "page": 45,
+    "note": "FDG PET’in onkolojide evreleme ve tedavi yanıtı değerlendirmesi."
+   },
+   {
+    "file": "01",
+    "page": 43,
+    "note": "Maligniteye özgü olmayan FDG tutulumu."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai"
+ },
+ {
+  "id": "style-09",
+  "unit": "head-neck",
+  "stem": "Orta kulakta kemikçik zincirinin ve temporal kemiğin ince kemik yapısının değerlendirilmesi gerekiyor. Hangi tetkik istenen ayrıntıyı en doğrudan gösterir?",
+  "choices": [
+   "Boyun renkli Doppler incelemesi",
+   "Yüksek çözünürlüklü temporal kemik BT",
+   "Standart akciğer grafisi",
+   "Tüm vücut kemik sintigrafisi"
+  ],
+  "answer": 1,
+  "explanation": "Yüksek çözünürlüklü temporal kemik BT’si ince kesitlerle kemikçikler ve kortikal sınırları ayrıntılandırır.",
+  "why": [
+   "Karotiste akım değerlendirebilir, temporal kemik içi zinciri göstermez.",
+   "İnce kemik ayrıntılarının değerlendirilmesine uygundur.",
+   "Görüntülenen bölge farklıdır, kemikçik ayrıntısı yoktur.",
+   "İnce anatomik eklem ve korteks ayrıntısını çözemez."
+  ],
+  "source": [
+   {
+    "file": "07",
+    "page": 28,
+    "note": "Temporal kemiğin anatomik değerlendirmesi ve BT kullanımı."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai"
+ },
+ {
+  "id": "style-10",
+  "unit": "gi",
+  "stem": "Bir hastada araştırılan soru mide duvarının şekli yerine mide içeriğinin zaman içinde ne hızla boşaldığı. Hangi tetkik doğrudan bu fonksiyonu değerlendirir?",
+  "choices": [
+   "Kontrastlı batın BT",
+   "Üst gastrointestinal endoskopi",
+   "Tek zamanlı ayakta batın grafisi",
+   "Mide boşalma sintigrafisi"
+  ],
+  "answer": 3,
+  "explanation": "Mide boşalma sintigrafisi işaretli öğünün midede kalan kısmını zaman içinde ölçerek boşalma fonksiyonunu gösterir.",
+  "why": [
+   "Mide duvarını ve çevresini gösterir; standart inceleme mide boşalımını zaman içinde nicelendirmez.",
+   "Mukozayı ve lümen içindeki engelleri inceleyebilir; boşalma hızını ölçmez.",
+   "Gaz dağılımını gösterir; öğünün zamanla midede kalan yüzdesini vermez.",
+   "İşaretli öğünün midede zaman içinde tutulumu ölçülebilir."
+  ],
+  "source": [
+   {
+    "file": "10",
+    "page": 12,
+    "note": "Mide boşalma sintigrafisinin boşaltım fonksiyonunu değerlendirmesi."
+   }
+  ],
+  "difficulty": "easy",
+  "bloom": "recall",
+  "sourceType": "exam-style-ai"
+ },
+ {
+  "id": "style-11",
+  "unit": "practical",
+  "stem": "Standart PA akciğer grafisinde kalbin alt sağ konturu takip ediliyor. Normalde bu konturu hangi boşluk oluşturur?",
+  "choices": [
+   "Sağ atriyum",
+   "Sol atriyum",
+   "Sağ ventrikül",
+   "Sol ventrikül"
+  ],
+  "answer": 0,
+  "explanation": "Sağ atriyum PA projeksiyonunda kalbin sağ alt konturunu oluşturur. Sağ ventrikül anteriordadır ve bu kenarı oluşturmaz.",
+  "why": [
+   "PA grafide sağ kalp kenarının alt bölümüne karşılık gelir.",
+   "Daha posteriorda yer alır; büyüdüğünde çift dansite oluşturabilir.",
+   "Önde yer alır ve lateral grafide anterior kalp konturuna katkı verir.",
+   "PA’da kalbin alt sol konturunu ve apeksi oluşturur."
+  ],
+  "source": [
+   {
+    "file": "26",
+    "page": 9,
+    "note": "Normal PA kalp silüetinde sağ kenar ve sol kenardaki anatomik yapılar."
+   },
+   {
+    "file": "26",
+    "page": 10,
+    "note": "PA ve lateral görüntüde kalp odacıkları."
+   }
+  ],
+  "difficulty": "hard",
+  "bloom": "analyze",
+  "sourceType": "exam-style-ai"
+ },
+ {
+  "id": "style-12",
+  "unit": "pediatric-chest",
+  "stem": "Alt solunum yolu enfeksiyonu olan bir çocukta hangi grafi örüntüsü tipik olarak viral hava yolu tutulumu yönünde daha güçlü bir ipucudur?",
+  "choices": [
+   "Bir lobda hava bronkogramlı homojen konsolidasyon",
+   "Bilateral hiperinflasyon ile peribronşiyal kalınlaşma",
+   "Tek taraflı plevral çizgi ve periferinde damar izi yokluğu",
+   "İzole kosta kırık hattı"
+  ],
+  "answer": 1,
+  "explanation": "Viral alt solunum yolu enfeksiyonlarında peribronşiyal kalınlaşma ve hava hapsi birlikte olabilir. Bu patern etkeni tek başına belirlemez.",
+  "why": [
+   "Fokal alveoler patern tipik bakteriyel etiyolojide daha sık görülür, tek başına etkeni belirlemez.",
+   "Küçük hava yollarındaki ödem ve kısmi tıkanma bu birleşimi açıklayabilir.",
+   "Plevral hava, pnömotoraks lehine bir paterndir.",
+   "Travmatik kemik bulgusu viral hava yolu paternini göstermez."
+  ],
+  "source": [
+   {
+    "file": "28",
+    "page": 16,
+    "note": "Viral pnömonide peribronşiyal kalınlaşma ve bilateral hiperinflasyon, bakteriyel pnömonide fokal konsolidasyon eğilimi."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai"
+ },
+ {
+  "id": "style-13",
+  "unit": "contrast",
+  "stem": "Kontrastlı BT’den birkaç dakika sonra hastada boğazda sıkışma hissi, stridor ve yüzde şişlik gelişiyor. Önceliği belirleyen değerlendirme hangisidir?",
+  "choices": [
+   "Belirtileri fizyolojik reaksiyon sayıp izlemeden göndermek",
+   "Yalnız enjeksiyon yerinde ekstravazasyon aramak",
+   "Havayolu, solunum ve dolaşımı hemen değerlendirmek",
+   "Serum kreatininine bakıp böbrek riskini hesaplamak"
+  ],
+  "answer": 2,
+  "explanation": "Stridor ve yüz ya da larenks ödemi, alerji benzeri ve havayolunu tehdit edebilen akut reaksiyonu düşündürür. Önceliği havayolu ve dolaşım bulguları belirler.",
+  "why": [
+   "Fizyolojik reaksiyon geçici sıcaklık veya hafif bulantıdır. Stridor bu gruba uymaz.",
+   "Ekstravazasyon yerel şişlik ve ağrı yapar, larenks ödemi yapmaz.",
+   "Stridor ve anjiyoödem havayolunu tehdit edebilir. Şiddeti havayolu, oksijenlenme ve dolaşım belirler.",
+   "Böbrek değerlendirmesi, akut havayolu tehdidinin önüne geçmez."
+  ],
+  "source": [
+   {
+    "file": "20",
+    "page": 38,
+    "note": "Akut reaksiyon mekanizmalarının ders sınıflaması."
+   },
+   {
+    "file": "20",
+    "page": 47,
+    "note": "Ürtiker, anjiyoödem ve bronkospazm örnekleri."
+   },
+   {
+    "file": "20",
+    "page": 49,
+    "note": "Önceki kontrast reaksiyonunun öyküdeki önemi."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai",
+  "concept": "kontrast-reaksiyon"
+ },
+ {
+  "id": "style-14",
+  "unit": "contrast",
+  "stem": "Kontrastlı MR’da bir lezyon, kontrast sonrası T1 ağırlıklı görüntüde belirgin parlaklaşıyor. Bu değişiklik nasıl tarif edilmelidir?",
+  "choices": [
+   "Gadolinyumla T1 sinyal artışı, yani kontrastlanma var",
+   "Lezyon iyotlu kontrastla opaklaştı",
+   "Lezyonun HU değeri arttı",
+   "Lezyonda T2 sinyal kaybı gelişti"
+  ],
+  "answer": 0,
+  "explanation": "Gadolinyumlu ajan T1 süresini kısaltarak uygun T1 ağırlıklı görüntüde sinyal artışı oluşturur. Bu artışı HU ile tarif etmek yanlıştır, HU BT’ye aittir.",
+  "why": [
+   "Gadolinyum T1 gevşeme süresini kısaltır ve T1 ağırlıklı görüntüde parlaklaşma yapar.",
+   "MR’da kullanılan ajan gadolinyumludur. İyot BT ve floroskopide zayıflamayı artırır.",
+   "HU bir BT ölçümüdür. MR’da sinyal intensitesi tarif edilir.",
+   "Tarif edilen bulgu T1 ağırlıklı görüntüde sinyal artışıdır."
+  ],
+  "source": [
+   {
+    "file": "20",
+    "page": 5,
+    "note": "Baryum sülfatın enterik özellikleri."
+   },
+   {
+    "file": "20",
+    "page": 9,
+    "note": "Perforasyon olasılığı ve baryum kullanımı."
+   },
+   {
+    "file": "20",
+    "page": 17,
+    "note": "İyot ile X-ışını zayıflaması."
+   },
+   {
+    "file": "20",
+    "page": 54,
+    "note": "T1 kısalması ve sinyal artışı."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "understand",
+  "sourceType": "exam-style-ai",
+  "concept": "kontrast-mekanizma"
+ },
+ {
+  "id": "style-15",
+  "unit": "intervention",
+  "stem": "US kılavuzluğunda karaciğerdeki solid kitleden perkütan doku örneği alınıyor. Bu işlem hangi sınıfa girer?",
+  "choices": [
+   "Tedavi amaçlı nonvasküler girişim",
+   "Tedavi amaçlı vasküler girişim",
+   "Tanısal vasküler girişim",
+   "Tanısal nonvasküler girişim"
+  ],
+  "answer": 3,
+  "explanation": "Perkütan biyopsi doku örneği alarak tanıya katkı verir ve damar dışından yapılır. Kılavuz cihazın US olması işlemin amacını değil erişimini belirler.",
+  "why": [
+   "Apse drenajı bu sınıftadır. Biyopsinin amacı tanıdır.",
+   "Embolizasyon veya stent bu sınıftadır.",
+   "Tanısal DSA gibi damar içi işlemler vasküler sınıftadır.",
+   "Örnekleme tanıya hizmet eder ve damar içinden yapılmaz."
+  ],
+  "source": [
+   {
+    "file": "03",
+    "page": 2,
+    "note": "Girişimsel radyolojinin tanımı."
+   },
+   {
+    "file": "03",
+    "page": 6,
+    "note": "US ve BT kılavuzlu tanısal biyopsiler."
+   },
+   {
+    "file": "03",
+    "page": 8,
+    "note": "Perkütan apse drenajı ve diğer nonvasküler tedaviler."
+   }
+  ],
+  "difficulty": "easy",
+  "bloom": "understand",
+  "sourceType": "exam-style-ai",
+  "concept": "girisim-hedefi"
+ },
+ {
+  "id": "style-16",
+  "unit": "intervention",
+  "stem": "Darlık nedeniyle akımı azalmış bir arter balonla genişletildi, ancak lümenin yeniden daralması bekleniyor. Amaca uygun ek adım hangisidir?",
+  "choices": [
+   "Perkütan drenaj kateteri yerleştirmek",
+   "Lümeni açık tutmak için stent yerleştirmek",
+   "Hedef arteri embolize etmek",
+   "Yalnız tanısal DSA’yı tekrarlamak"
+  ],
+  "answer": 1,
+  "explanation": "Anjiyoplasti ve stent darlıkta lümeni açmayı ve açık tutmayı, embolizasyon ise hedeflenen akımı azaltmayı amaçlar.",
+  "why": [
+   "Drenaj sıvı koleksiyonları içindir, damar lümenine yönelik değildir.",
+   "Stent, genişletilen lümeni açık tutmaya yarar.",
+   "Embolizasyon akımı azaltır veya durdurur. Bu, akımı iyileştirme amacıyla çelişir.",
+   "Tanısal DSA damar haritası verir, akımı değiştirmez."
+  ],
+  "source": [
+   {
+    "file": "03",
+    "page": 10,
+    "note": "Anjiyoplasti ve stentleme örnekleri."
+   },
+   {
+    "file": "03",
+    "page": 11,
+    "note": "TAKE, TARE ve diğer vasküler tedaviler."
+   },
+   {
+    "file": "03",
+    "page": 63,
+    "note": "Gastrointestinal kanama embolizasyonu."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai",
+  "concept": "akis-ac-kapat"
+ },
+ {
+  "id": "style-17",
+  "unit": "neuro",
+  "stem": "Ani başlayan, hayatının en şiddetli baş ağrısını tarif eden hastanın kontrastsız BT’sinde bazal sisternalarda hiperdensite var. Sıradaki görüntüleme sorusu nedir?",
+  "choices": [
+   "Kanın kaç gün önce oluştuğunu belirlemek",
+   "Difüzyon kısıtlanmasıyla akut enfarktı doğrulamak",
+   "Kanamaya neden olabilecek anevrizma veya damar lezyonunu BTA ya da DSA ile aramak",
+   "Kemik penceresinde kırık yoksa incelemeyi bitirmek"
+  ],
+  "answer": 2,
+  "explanation": "Önce kanın subaraknoid aralıktaki yerini tarif et. Ardından BTA veya DSA ile kanayan anevrizma ya da başka bir damar anomalisi araştırılır.",
+  "why": [
+   "Kanamanın yaşı, kaynak sorusunu yanıtlamaz.",
+   "Sisternal hiperdensite kanamayı gösterir. Soru iskemi değil kaynaktır.",
+   "Damar görüntülemesi kanama kaynağını ve yerleşimini değerlendirir.",
+   "Kırığın olmaması kanamanın damar kaynağını araştırma gereğini ortadan kaldırmaz."
+  ],
+  "source": [
+   {
+    "file": "23",
+    "page": 6,
+    "note": "Anevrizmal subaraknoid kanamada klinik bulgular."
+   },
+   {
+    "file": "23",
+    "page": 7,
+    "note": "Kanama ve damar kaynağı araştırmasında görüntüleme yöntemleri."
+   },
+   {
+    "file": "23",
+    "page": 11,
+    "note": "Subaraknoid kanın hiperdens BT örneği."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai",
+  "concept": "sah-kaynak"
+ },
+ {
+  "id": "style-18",
+  "unit": "neuro",
+  "stem": "DSA’da besleyen arterden bir damar yumağına geçen kontrast, erken arteriyel fazda büyük bir vene ulaşıyor. Damar yumağı nasıl adlandırılır?",
+  "choices": [
+   "Nidus",
+   "Drenaj veni",
+   "Normal kapiller yatak",
+   "Anevrizma kesesi"
+  ],
+  "answer": 0,
+  "explanation": "AVM’de nidus, besleyici arterlerle drenaj venleri arasındaki anormal damar ağıdır. Venin erken dolması arteriyovenöz şanta işaret eder.",
+  "why": [
+   "Arter ile ven arasındaki anormal damar ağı nidustur.",
+   "Drenaj veni yumaktan çıkan kanı taşır, yumağın kendisi değildir.",
+   "AVM’de normal kapiller yatak yerine anormal şant ağı bulunur. Erken venöz dolum bunu gösterir.",
+   "Anevrizma odaksal damar genişlemesidir, damar ağı değildir."
+  ],
+  "source": [
+   {
+    "file": "23",
+    "page": 15,
+    "note": "DSA’da orta serebral arter anevrizması örneği."
+   },
+   {
+    "file": "23",
+    "page": 23,
+    "note": "Serebral AVM’nin olası klinik görünümleri."
+   },
+   {
+    "file": "23",
+    "page": 24,
+    "note": "AVM’de nidusun tedavi hedefi olması."
+   },
+   {
+    "file": "23",
+    "page": 26,
+    "note": "Nidus ve ana boşaltıcı venin ayrılması."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "understand",
+  "sourceType": "exam-style-ai",
+  "concept": "avm-nidus"
+ },
+ {
+  "id": "style-19",
+  "unit": "pediatric-abdomen",
+  "stem": "İki yaşında, kısa aralarla tekrarlayan şiddetli karın ağrısı olan çocukta US’de enine kesitte konsantrik halkalar, uzun eksende katmanlı böbrek benzeri görünüm izleniyor. En olası tanı hangisidir?",
+  "choices": [
+   "Midgut volvulus",
+   "Hipertrofik pilor stenozu",
+   "Akut apandisit",
+   "İleokolik invajinasyon"
+  ],
+  "answer": 3,
+  "explanation": "İç içe geçen bağırsak katları enine kesitte hedef, uzun eksende psödoböbrek görünümü oluşturur. Aralıklı kolik ağrıyla birlikte invajinasyonu düşündürür.",
+  "why": [
+   "Volvulusta mezenterik damarlar çevresinde girdap işareti aranır.",
+   "Pilor stenozu küçük bebekte kalın pilor kası ve uzamış kanalla görülür.",
+   "Apandisitte kör uçlu, komprese olmayan ve çapı artmış tübüler yapı aranır.",
+   "Hedef ve psödoböbrek görünümü invajinasyonun tipik US örüntüsüdür."
+  ],
+  "source": [
+   {
+    "file": "02",
+    "page": 6,
+    "note": "Apendiks kompresibilitesi ve çapı"
+   },
+   {
+    "file": "02",
+    "page": 7,
+    "note": "İnvajinasyonun US örüntüleri"
+   }
+  ],
+  "difficulty": "easy",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai",
+  "concept": "peds-abd-us"
+ },
+ {
+  "id": "style-20",
+  "unit": "pediatric-abdomen",
+  "stem": "Prematüre bebekte beslenme intoleransı ve klinik kötüleşme var. Grafide bağırsak duvarı boyunca çizgisel gaz görülüyor. Bu bulguyu pnömoperitoneumdan ayıran nedir?",
+  "choices": [
+   "Pnömatozis yalnız Hirschsprung hastalığında görülür",
+   "Pnömatozis duvar içi gazdır, pnömoperitoneum bağırsak dışındaki serbest gazdır",
+   "Pnömatozis serbest gazdır, pnömoperitoneum duvar içi gazdır",
+   "İkisi aynı bulgudur, yalnız çekim pozisyonu farklıdır"
+  ],
+  "answer": 1,
+  "explanation": "Pnömatozis intestinalis bağırsak duvarı içindeki gazdır ve prematürede NEC’yi destekler. Pnömoperitoneum ise periton boşluğundaki serbest gazdır.",
+  "why": [
+   "Prematürede pnömatozis NEC lehine güçlü bir bulgudur.",
+   "İki bulguyu gazın anatomik yeri ayırır.",
+   "Tanımlar ters verilmiştir.",
+   "Gazın yeri farklıdır. Pozisyon farkı bunu açıklamaz."
+  ],
+  "source": [
+   {
+    "file": "02",
+    "page": 17,
+    "note": "Hirschsprung geçiş zonu ve biyopsi"
+   },
+   {
+    "file": "02",
+    "page": 18,
+    "note": "Mekonyum ileusu ve mikrokolon"
+   },
+   {
+    "file": "02",
+    "page": 19,
+    "note": "NEC ve gaz paternleri"
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "understand",
+  "sourceType": "exam-style-ai",
+  "concept": "peds-distal"
+ },
+ {
+  "id": "style-21",
+  "unit": "gu",
+  "stem": "Akut skrotal ağrısı olan genç erkekte Doppler US’de etkilenen testiste azalmış ama korunmuş arteriyel akım ve dönmüş görünen spermatik kord var. Hangi yorum doğrudur?",
+  "choices": [
+   "Akım görüldüğü için torsiyon kesin dışlanır",
+   "Torsiyon yalnız overde görülür",
+   "Akımın varlığı parsiyel torsiyonu dışlamaz, kordun dönmesi torsiyon lehinedir",
+   "Bulgular yalnız epididimoorşitle uyumludur"
+  ],
+  "answer": 2,
+  "explanation": "Akım kaybı torsiyon şüphesini artırır, ancak görülen Doppler akımı parsiyel torsiyonu dışlamaz. Kordun dönmesi ve testisin konumu birlikte değerlendirilir.",
+  "why": [
+   "Parsiyel veya aralıklı torsiyonda akım sürebilir.",
+   "Torsiyon testiste de overde de görülebilir.",
+   "Pedikül dönmesi önce venöz, sonra arteriyel akımı bozar. Arteriyel akım bir süre korunabilir.",
+   "Epididimoorşitte büyümüş hiperemik epididim ve enfeksiyon bulguları beklenir. Dönmüş kord torsiyonu düşündürür."
+  ],
+  "source": [
+   {
+    "file": "06",
+    "page": 7,
+    "note": "Skrotal torsiyon ve inflamasyon karşılaştırması"
+   },
+   {
+    "file": "06",
+    "page": 20,
+    "note": "Over torsiyonunda çift beslenme ve morfoloji"
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai",
+  "concept": "gu-torsion"
+ },
+ {
+  "id": "style-22",
+  "unit": "gu",
+  "stem": "Tekrarlayan piyelonefrit öyküsü olan çocukta böbrek korteksinde skar araştırılıyor. Soruya en uygun inceleme hangisidir?",
+  "choices": [
+   "Tc-99m DMSA ile statik kortikal sintigrafi",
+   "Kontrastsız BT",
+   "Diüretikli MAG3 renografi",
+   "Tc-99m DTPA ile filtrasyon değerlendirmesi"
+  ],
+  "answer": 0,
+  "explanation": "DMSA ağırlıklı olarak böbrek korteksinde tutulur ve kortikal defekt ile skar için statik görüntü sağlar.",
+  "why": [
+   "DMSA korteks tutulur. Defekt ve skarı statik görüntüde gösterir.",
+   "Kontrastsız BT taş sorusunda kullanılır.",
+   "Diüretikli renografi drenaj ve fonksiyonel obstrüksiyon sorusuna yöneliktir.",
+   "DTPA glomerüler filtrasyonu yansıtır, kortikal skar için seçilmez."
+  ],
+  "source": [
+   {
+    "file": "06",
+    "page": 36,
+    "note": "MAG3 ve DMSA’nın klinik soruları"
+   },
+   {
+    "file": "25",
+    "page": 12,
+    "note": "DTPA ve glomerüler filtrasyon"
+   },
+   {
+    "file": "25",
+    "page": 16,
+    "note": "MAG3 özellikleri"
+   },
+   {
+    "file": "25",
+    "page": 23,
+    "note": "Renogram fazlarının başlangıcı"
+   },
+   {
+    "file": "25",
+    "page": 41,
+    "note": "Obstrüksiyon eğrisini yanıltan etkenler"
+   },
+   {
+    "file": "25",
+    "page": 73,
+    "note": "DMSA ve kortikal skar"
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai",
+  "concept": "gu-renogram"
+ },
+ {
+  "id": "style-23",
+  "unit": "endocrine",
+  "stem": "Tc-99m perteknetat tiroid sintigrafisinde bezde normal tutulum izleniyor. Bu bulgu tek başına neyi gösterir?",
+  "choices": [
+   "İzleyicinin tirozine bağlanıp T4 oluşturduğunu",
+   "Tiroidin hormon üretip salgıladığını",
+   "Nodüllerin benign olduğunu",
+   "İzleyicinin tiroid hücresine alındığını"
+  ],
+  "answer": 3,
+  "explanation": "Tc-99m perteknetat tiroid hücresine alınır ama hormon sentezine katılmaz. Görüntüdeki tutulumu hormon üretiminin ölçümü gibi okuma.",
+  "why": [
+   "Organifikasyon radyoiyot için geçerlidir. Perteknetat senteze girmez.",
+   "Perteknetat hormon sentezine katılmaz. Tutulum hormon salınımını doğrudan ölçmez.",
+   "Tutulum, morfoloji veya malignite hakkında karar verdirmez.",
+   "Perteknetat tutulumu izleyicinin hücreye alınmasını gösterir."
+  ],
+  "source": [
+   {
+    "file": "17",
+    "page": 12,
+    "note": "Organifikasyon ve hormon sentezi"
+   },
+   {
+    "file": "17",
+    "page": 16,
+    "note": "Perteknetat ve radyoiyot farkı"
+   },
+   {
+    "file": "17",
+    "page": 20,
+    "note": "Perteknetatın biyolojik özelliği"
+   }
+  ],
+  "difficulty": "easy",
+  "bloom": "understand",
+  "sourceType": "exam-style-ai",
+  "concept": "endo-thyroid-tracer"
+ },
+ {
+  "id": "style-24",
+  "unit": "endocrine",
+  "stem": "Primer hiperparatiroidisi biyokimyasal olarak doğrulanmış hastada boyun US’si negatif, sestamibi SPECT/BT’de ön mediastende odak var. Bu yerleşimi en iyi ne açıklar?",
+  "choices": [
+   "Sestamibinin yalnız tiroid dokusunda tutulması",
+   "Alt paratiroid bezlerinin timusla birlikte embriyolojik inişi",
+   "Negatif US’nin hastalığı dışlaması",
+   "Paratiroid bezlerinin normalde mediastende yerleşmesi"
+  ],
+  "answer": 1,
+  "explanation": "Biyokimya tanıyı koyar, görüntüleme odağı arar. Alt bezlerin timusla inişi mediastinal ektopik adenomu açıklar ve SPECT/BT tutulumun anatomik yerini gösterir.",
+  "why": [
+   "Sestamibi mitokondriden zengin adenom hücrelerinde uzun kalabilir.",
+   "Alt bezler timusla birlikte iner. Bu, mediastinal ektopiyi açıklar.",
+   "Negatif US yöntemin sınırlılığı veya ektopik yerleşimle açıklanabilir.",
+   "Paratiroidler normalde boyunda yerleşir. Mediasten ektopik bir yerdir."
+  ],
+  "source": [
+   {
+    "file": "08",
+    "page": 3,
+    "note": "Ektopik yerleşimin embriyolojisi"
+   },
+   {
+    "file": "08",
+    "page": 6,
+    "note": "Biyokimyasal tanıdan sonra lokalizasyon"
+   },
+   {
+    "file": "08",
+    "page": 14,
+    "note": "Sestamibi tutulumu ve yalancı negatiflik"
+   },
+   {
+    "file": "08",
+    "page": 17,
+    "note": "SPECT/BT anatomik katkısı"
+   },
+   {
+    "file": "08",
+    "page": 21,
+    "note": "Multiglandüler hastalık sınırı"
+   },
+   {
+    "file": "08",
+    "page": 22,
+    "note": "4D BT faz davranışı"
+   }
+  ],
+  "difficulty": "hard",
+  "bloom": "analyze",
+  "sourceType": "exam-style-ai",
+  "concept": "endo-parathyroid"
+ },
+ {
+  "id": "style-25",
+  "unit": "breast",
+  "stem": "Mamografide ince, lineer, dallanan ve bir duktus boyunca uzanan kalsifikasyonlar görülüyor. En uygun değerlendirme hangisidir?",
+  "choices": [
+   "Küçük oldukları için önemsizdir",
+   "Damar duvarı kalsifikasyonudur, benign kabul edilir",
+   "Duktal dağılıma uyan kuşkulu morfolojidir, ileri değerlendirme gerekir",
+   "Popcorn tipi kalsifikasyondur, rutin taramaya dönülür"
+  ],
+  "answer": 2,
+  "explanation": "İnce lineer dallanan kalsifikasyonlar duktal dağılıma uyabilir ve kuşkulu kabul edilir. Popcorn ve damar duvarı kalsifikasyonları ise tipik benign örneklerdir.",
+  "why": [
+   "Küçük olmaları kuşkulu morfolojiyi benign yapmaz.",
+   "Damar kalsifikasyonu damar trasesini izleyen paralel çizgiler yapar. Duktal dallanma farklıdır.",
+   "İnce lineer dallanan patern duktal dağılımı düşündürür ve kuşkuludur.",
+   "Popcorn kaba ve tipik benign bir örüntüdür."
+  ],
+  "source": [
+   {
+    "file": "12",
+    "page": 31,
+    "note": "Kitle morfolojisi başlıkları"
+   },
+   {
+    "file": "12",
+    "page": 37,
+    "note": "Spikülasyonun benign taklitleri"
+   },
+   {
+    "file": "12",
+    "page": 40,
+    "note": "Düzgün sınırlı maligniteler"
+   },
+   {
+    "file": "12",
+    "page": 42,
+    "note": "Benign ve kuşkulu kalsifikasyonlar"
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai",
+  "concept": "breast-morphology"
+ },
+ {
+  "id": "style-26",
+  "unit": "breast",
+  "stem": "Mamografi raporunda kuşkulu bir kitle için BI-RADS 4 verilmiş. Bu kategoriyle önerilen yaklaşım hangisidir?",
+  "choices": [
+   "Biyopsi değerlendirmesi",
+   "Kısa aralıklı izlem",
+   "Bilinen malignite için tedavi planı",
+   "Rutin taramaya dönüş"
+  ],
+  "answer": 0,
+  "explanation": "BI-RADS 3 muhtemelen benign bulguyu ve kısa aralıklı izlemi, BI-RADS 4 kuşkulu bulguyu ve biyopsi değerlendirmesini anlatır.",
+  "why": [
+   "BI-RADS 4 kuşkulu bulguyu ve biyopsi değerlendirmesini belirtir.",
+   "Kısa aralıklı izlem BI-RADS 3 ile ilişkilidir.",
+   "Biyopsiyle bilinen malignite BI-RADS 6’dır.",
+   "Rutin tarama BI-RADS 1 ve 2 içindir."
+  ],
+  "source": [
+   {
+    "file": "12",
+    "page": 47,
+    "note": "BI-RADS 0–6 ve yönetim anlamları"
+   }
+  ],
+  "difficulty": "easy",
+  "bloom": "remember",
+  "sourceType": "exam-style-ai",
+  "concept": "breast-birads"
+ },
+ {
+  "id": "style-27",
+  "unit": "gi",
+  "stem": "Ağrısız rektal kanaması olan çocukta Meckel divertikülü şüphesiyle Tc-99m perteknetat sintigrafisi isteniyor. İnceleme neyi hedefler?",
+  "choices": [
+   "H. pylori ile ilişkili üreaz aktivitesini",
+   "Hepatositlerden safra atılımını",
+   "Aktif kanamanın lümene sızışını",
+   "Ektopik gastrik mukozanın varlığını"
+  ],
+  "answer": 3,
+  "explanation": "Meckel sintigrafisinde Tc-99m perteknetat ektopik gastrik mukozayı gösterir. Negatif sonuç, yeterli mukoza yoksa divertikülü dışlamaz.",
+  "why": [
+   "Üreaz etkinliği üre nefes testiyle değerlendirilir.",
+   "Safra atılımı IDA türevleriyle hepatobiliyer sintigrafide izlenir.",
+   "Aktif kanama işaretli eritrosit sintigrafisiyle araştırılır.",
+   "Perteknetat gastrik mukozada birikir. Meckel incelemesi ektopik mukozayı hedefler."
+  ],
+  "source": [
+   {
+    "file": "10",
+    "page": 15,
+    "note": "Meckel ve perteknetat"
+   },
+   {
+    "file": "10",
+    "page": 17,
+    "note": "Üre nefes testi ve üreaz"
+   },
+   {
+    "file": "10",
+    "page": 19,
+    "note": "Kanama sintigrafisi ve işaretli eritrositler"
+   }
+  ],
+  "difficulty": "easy",
+  "bloom": "understand",
+  "sourceType": "exam-style-ai",
+  "concept": "gi-meckel-bleed"
+ },
+ {
+  "id": "style-28",
+  "unit": "gi",
+  "stem": "MR enterografide terminal ileumda T2’de parlak, kalın bir duvar, proksimalinde genişleme ve çekuma uzanan fistül var. Bu örüntü en çok hangisiyle uyumludur?",
+  "choices": [
+   "Ülseratif kolit",
+   "Crohn hastalığı",
+   "Akalazya",
+   "Meckel divertikülü"
+  ],
+  "answer": 1,
+  "explanation": "Crohn’da transmural inflamasyon duvar ödemi, darlık ve fistül oluşturabilir ve terminal ileum sık tutulur.",
+  "why": [
+   "Ülseratif kolit rektumdan proksimale kesintisiz ilerler ve tipik olarak fistül oluşturmaz.",
+   "Terminal ileum tutulumu, transmural inflamasyon, darlık ve fistül Crohn lehinedir.",
+   "Akalazya özofagusun hareket bozukluğudur.",
+   "Meckel ektopik gastrik mukozayla ilişkilidir, transmural duvar inflamasyonu örüntüsü vermez."
+  ],
+  "source": [
+   {
+    "file": "21",
+    "page": 74,
+    "note": "Crohn’da MR enterografi"
+   },
+   {
+    "file": "21",
+    "page": 75,
+    "note": "Transmural komplikasyonlar ve aktivite"
+   },
+   {
+    "file": "21",
+    "page": 76,
+    "note": "Ülseratif kolitte dağılım ve haustra kaybı"
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai",
+  "concept": "gi-ibd"
+ },
+ {
+  "id": "style-29",
+  "unit": "modalities",
+  "stem": "Floroskopi eşliğinde uzun süren bir girişimde çalışan personel için maruziyeti azaltan yaklaşım hangisidir?",
+  "choices": [
+   "Görüntüyü net izlemek için tüpe yaklaşmak",
+   "Zırh yerine yalnız dozimetre takmak",
+   "Süreyi kısaltmak, kaynaktan uzaklaşmak ve uygun zırh kullanmak",
+   "Floroskopi süresini uzatıp daha az görüntü kaydetmek"
+  ],
+  "answer": 2,
+  "explanation": "Personel için üç klasik fiziksel korunma yolu süreyi azaltmak, mesafeyi artırmak ve uygun zırhlamadır.",
+  "why": [
+   "Kaynağa yaklaşmak maruziyeti artırır.",
+   "Dozimetre maruziyeti ölçer, azaltmaz.",
+   "Süre, mesafe ve zırhlama klasik üç fiziksel korunma ilkesidir.",
+   "Süre uzadıkça maruziyet artar."
+  ],
+  "source": [
+   {
+    "file": "13",
+    "page": 61,
+    "note": "Stokastik etkide olasılık ve şiddet ayrımı."
+   },
+   {
+    "file": "13",
+    "page": 62,
+    "note": "Deterministik etkiler."
+   },
+   {
+    "file": "13",
+    "page": 69,
+    "note": "Zaman, mesafe ve zırhlama."
+   },
+   {
+    "file": "13",
+    "page": 71,
+    "note": "Işınlamanın gerekçelendirilmesi."
+   }
+  ],
+  "difficulty": "easy",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai",
+  "concept": "radyasyon-guvenligi"
+ },
+ {
+  "id": "style-30",
+  "unit": "modalities",
+  "stem": "Aynı hastada hem derin yerleşimli bir organ hem de yüzeyel bir yapının ince ayrıntısı değerlendirilecek. Prob frekansı eşleşmesi hangisidir?",
+  "choices": [
+   "Derin hedef için düşük, yüzeyel ayrıntı için yüksek frekans",
+   "Derin hedef için yüksek, yüzeyel ayrıntı için düşük frekans",
+   "Frekans yalnız akımın yönünü etkiler",
+   "İkisi için aynı frekans, derinliği Doppler belirler"
+  ],
+  "answer": 0,
+  "explanation": "Yüksek frekans daha iyi uzaysal çözünürlük sağlar ama daha hızlı sönümlenir. Derin hedef için düşük frekans erişilebilen derinliği artırır.",
+  "why": [
+   "Düşük frekans derine ulaşır, yüksek frekans uzaysal çözünürlüğü artırır.",
+   "Yüksek frekans hızlı sönümlenir ve derine ulaşmakta zorlanır.",
+   "Frekans hem erişilen derinliği hem çözünürlüğü etkiler.",
+   "Frekans seçimi hedef derinliğine uymalıdır."
+  ],
+  "source": [
+   {
+    "file": "13",
+    "page": 51,
+    "note": "Eko ve Doppler ilkesi."
+   },
+   {
+    "file": "13",
+    "page": 56,
+    "note": "Lineer ve konveks problarda frekans ile derinlik ilişkisi."
+   },
+   {
+    "file": "13",
+    "page": 58,
+    "note": "Renkli ve spektral Doppler."
+   }
+  ],
+  "difficulty": "easy",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai",
+  "concept": "us-eko"
+ },
+ {
+  "id": "style-31",
+  "unit": "oncology",
+  "stem": "Kemik sintigrafisinde bir kaburgada sıcak odak var. Hastanın yakın zamanda düşme öyküsü mevcut. En isabetli yorum hangisidir?",
+  "choices": [
+   "Sıcak odak radyofarmasötiğin tutulmadığı bölgedir",
+   "Sıcak odak osteoklastik aktivitenin özgül göstergesidir",
+   "Sıcak odak kesin metastazdır",
+   "İyileşen kırık gibi osteoblastik süreçler de tutulum yapar, bağlamla yorumlanır"
+  ],
+  "answer": 3,
+  "explanation": "Kemik sintigrafisinde osteoblastik yanıt ve kan akımı artışı tutulumu artırır. İyileşen kırık da sıcak odak yapabileceği için bulgu bağlamla yorumlanır.",
+  "why": [
+   "Tutulumun azaldığı bölge soğuk odaktır.",
+   "Kemik sintigrafisinde tutulum osteoblastik yanıt ve kan akımıyla artar.",
+   "Sıcak odak tek başına metastazı kanıtlamaz.",
+   "Öykü, dağılım ve diğer görüntüler birlikte değerlendirilir."
+  ],
+  "source": [
+   {
+    "file": "01",
+    "page": 6,
+    "note": "Hipoaktif ve hiperaktif tutulum yolları."
+   },
+   {
+    "file": "01",
+    "page": 12,
+    "note": "Kemik sintigrafisinde osteoblastik aktivite ve kan akımı."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai",
+  "concept": "fonksiyonel-tutulum"
+ },
+ {
+  "id": "style-32",
+  "unit": "oncology",
+  "stem": "Nöroendokrin kökenli bir tümörde MIBG sintigrafisi isteniyor. Ajanın tümörde birikmesini açıklayan özellik nedir?",
+  "choices": [
+   "Osteoblastik aktiviteye bağlanması",
+   "Noradrenaline benzer davranıp katekolamin veziküllerinde birikmesi",
+   "Glukoz analoğu olarak hekzokinazla fosforillenmesi",
+   "Ektopik gastrik mukozada tutulması"
+  ],
+  "answer": 1,
+  "explanation": "Ajan seçimi hedef biyolojisine bağlıdır. MIBG noradrenalin benzeri davranır ve katekolamin depolayan hücrelerde birikir.",
+  "why": [
+   "Bu, kemik sintigrafisinde tutulum mekanizmasıdır.",
+   "MIBG noradrenalin benzeridir ve katekolamin depolama veziküllerinde birikebilir.",
+   "Bu, FDG’nin hücrede kalma mekanizmasıdır.",
+   "Bu, Meckel incelemesinde perteknetatın hedefidir."
+  ],
+  "source": [
+   {
+    "file": "01",
+    "page": 20,
+    "note": "MIBG’nin noradrenalin benzeri davranışı."
+   },
+   {
+    "file": "01",
+    "page": 21,
+    "note": "MIBG için feokromasitoma ve nöroblastoma örnekleri."
+   },
+   {
+    "file": "01",
+    "page": 32,
+    "note": "İyot-131 beta ve gama rolleri."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "understand",
+  "sourceType": "exam-style-ai",
+  "concept": "hedefli-ajan"
+ },
+ {
+  "id": "style-33",
+  "unit": "vascular",
+  "stem": "Bacakta şişlik olan hastada kompresyon US’de femoral ven probla bastırıldığında kapanmıyor. Hangi ifade doğrudur?",
+  "choices": [
+   "Renkli Doppler’de renk yoksa tek başına tanı konur, kompresyona gerek yoktur",
+   "Bulgu yalnız arteriyel tıkanıklığı gösterir",
+   "Kompresyonla kapanmayan ven DVT’nin temel US bulgusudur",
+   "Normal ven bası altında genişler"
+  ],
+  "answer": 2,
+  "explanation": "DVT’nin temel US bulgusu kompresyonla kapanmayan vendir. Renkli Doppler’de rengin görülmemesi tek başına tanı koydurmaz.",
+  "why": [
+   "Renk yokluğu tek başına yeterli değildir. Kompresyon ve morfoloji birlikte değerlendirilir.",
+   "Kompresyon testi venöz lümeni değerlendirir.",
+   "Normal ven uygun bası altında tamamen kapanır.",
+   "Normal ven bası altında kapanır."
+  ],
+  "source": [
+   {
+    "file": "26",
+    "page": 46,
+    "note": "Ven kompresyonu ve trombüsün US bulguları."
+   },
+   {
+    "file": "26",
+    "page": 47,
+    "note": "DVT ile pulmoner emboli arasındaki anatomik yol."
+   },
+   {
+    "file": "26",
+    "page": 48,
+    "note": "BTPA dolum defekti ve normal akciğer grafisi tuzağı."
+   },
+   {
+    "file": "19",
+    "page": 7,
+    "note": "Pratikte pulmoner anjiyografi ve dolum defekti."
+   }
+  ],
+  "difficulty": "easy",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai",
+  "concept": "venoz-tromboemboli"
+ },
+ {
+  "id": "style-34",
+  "unit": "vascular",
+  "stem": "Akciğer grafisinde üst lob damarlarında belirginleşme, periferde kısa yatay çizgiler ve perihiler yarasa kanadı opasite görülüyor. Bu üç bulgu sırasıyla neyi yansıtır?",
+  "choices": [
+   "Vasküler yeniden dağılım, interstisyel ödem ve alveoler ödem",
+   "İntimal flep, yalancı lümen ve aort genişlemesi",
+   "Pnömotoraks, plevral sıvı ve atelektazi",
+   "Miliyer tüberküloz, kavite ve lenfadenopati"
+  ],
+  "answer": 0,
+  "explanation": "Üst lob damar belirginliği vasküler yeniden dağılımı, Kerley B çizgileri interstisyel ödemi, perihiler yarasa kanadı opasite alveoler ödemi düşündürür.",
+  "why": [
+   "Üst lob damar belirginliği, Kerley B çizgileri ve yarasa kanadı opasite ödemin basamaklarına uyar.",
+   "Diseksiyon bulguları vasküler görüntülemede aranır.",
+   "Bu bulgular plevral hava veya sıvıya ait değildir.",
+   "TB örüntüleri üst lob ağırlığı, kavite veya yaygın küçük nodüllerle tarif edilir."
+  ],
+  "source": [
+   {
+    "file": "26",
+    "page": 21,
+    "note": "Pulmoner venöz basınç artışında üç radyografik görünüm."
+   },
+   {
+    "file": "26",
+    "page": 23,
+    "note": "Akciğer ödemi için ABCDE kontrolü."
+   },
+   {
+    "file": "26",
+    "page": 24,
+    "note": "Asimetrik ödem örnekleri."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "analyze",
+  "sourceType": "exam-style-ai",
+  "concept": "akciger-odemi"
+ },
+ {
+  "id": "style-35",
+  "unit": "head-neck",
+  "stem": "Tek taraflı sensörinöral işitme kaybı olan hastada iç kulak yolu ve serebellopontin köşede kitle araştırılıyor. En uygun yöntem hangisidir?",
+  "choices": [
+   "Boyun US",
+   "Yüksek çözünürlüklü temporal kemik BT",
+   "Kafa direkt grafisi",
+   "Kontrastlı MRG"
+  ],
+  "answer": 3,
+  "explanation": "Temporal kemik ve orbita fraktürü için BT, iç kulak yolu ve serebellopontin köşe için MRG yararlıdır. Aynı anatomik bölge farklı sorular için farklı yöntem gerektirebilir.",
+  "why": [
+   "US bu kafa içi bölgeyi değerlendiremez.",
+   "Temporal BT kemik yapılar ve ossiküller için öne çıkar, sinir tümöründe sınırlıdır.",
+   "Direkt grafi yumuşak doku kitlesini göstermez.",
+   "Akustik sinir tümörlerinde kontrastlı MRG vurgulanır."
+  ],
+  "source": [
+   {
+    "file": "07",
+    "page": 26,
+    "note": "Orbita BT ve MRG karşılaştırması"
+   },
+   {
+    "file": "07",
+    "page": 28,
+    "note": "Temporal kemik ve iç kulak yolu görüntüleme"
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai",
+  "concept": "head-orbit-ear"
+ },
+ {
+  "id": "style-36",
+  "unit": "head-neck",
+  "stem": "Boyunda büyümüş bir lenf nodu saptanıyor. Görüntüden çıkarılabilecek en doğru sonuç hangisidir?",
+  "choices": [
+   "Görüntü kesin histolojik tanıyı verir",
+   "Enfeksiyon, lenfoma veya metastaz olabilir, gerekirse US kılavuzlu örnekleme planlanır",
+   "Büyüklük tek başına metastazı kanıtlar",
+   "Lenf nodu büyümesi her zaman benign reaktif değişikliktir"
+  ],
+  "answer": 1,
+  "explanation": "Boyunda lenf nodu büyümesi enfeksiyon, lenfoma veya metastazla ilişkili olabilir. Görüntüden histolojik neden çıkarılmaz, US örneklemeye rehberlik eder.",
+  "why": [
+   "Histoloji görüntüden kesinleştirilmez.",
+   "Neden doku ile netleşir. US örneklemeye rehberlik edebilir.",
+   "Büyüme enfeksiyon veya lenfomayla da ilişkili olabilir.",
+   "Metastaz ve lenfoma da büyümeye neden olabilir."
+  ],
+  "source": [
+   {
+    "file": "07",
+    "page": 21,
+    "note": "Tükürük bezi lezyonları, kanal ve fasiyal sinir"
+   },
+   {
+    "file": "07",
+    "page": 23,
+    "note": "Boyunda lenf nodu değerlendirmesi"
+   },
+   {
+    "file": "07",
+    "page": 24,
+    "note": "Tiroid US ve nodül yapısı"
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "evaluate",
+  "sourceType": "exam-style-ai",
+  "concept": "head-glands"
+ },
+ {
+  "id": "style-37",
+  "unit": "practical",
+  "stem": "Kafa travması sonrası BT’nin kemik penceresinde kırık seçilmiyor. Beyin penceresi için doğru yaklaşım hangisidir?",
+  "choices": [
+   "Pencere değiştirmek ölçülen HU değerini değiştirir",
+   "Kanamayı en iyi kemik penceresi gösterir",
+   "Beyin penceresi kanama ve parankim için ayrıca incelenir",
+   "Kırık yoksa kanama da yoktur"
+  ],
+  "answer": 2,
+  "explanation": "Kafa travmasında kemik penceresi kırık için, beyin penceresi kanama ve parankim için bilgi sağlar. Birinde bulgu olmaması diğerini dışlamaz.",
+  "why": [
+   "Pencere yalnız gösterimi değiştirir, HU sabit kalır.",
+   "Kemik penceresi kırık için uygundur. Geniş aralık küçük kanamayı silikleştirebilir.",
+   "Beyin penceresi kanama ve parankim için ek bilgi sağlar.",
+   "Kemik penceresinde kırık olmaması kanamayı dışlamaz."
+  ],
+  "source": [
+   {
+    "file": "05",
+    "page": 3,
+    "note": "Hilal biçimli subdural hematom ve orta hat kayması örneği."
+   },
+   {
+    "file": "19",
+    "page": 1,
+    "note": "Kafa travmasında farklı BT pencereleri ve ekstraaksiyel hematomlar."
+   }
+  ],
+  "difficulty": "easy",
+  "bloom": "apply",
+  "sourceType": "exam-style-ai",
+  "concept": "kraniyal-pratik"
+ },
+ {
+  "id": "style-38",
+  "unit": "hepatobiliary",
+  "stem": "US’de intrahepatik safra yolları ve koledok birlikte geniş, distal koledok gaz nedeniyle seçilemiyor. Hangi çıkarım en uygundur?",
+  "choices": [
+   "Distal tıkanma olasıdır ve küçük distal koledok taşı gaz nedeniyle atlanmış olabilir",
+   "Safra yolu genişliği tıkanıklığı dışlar",
+   "Tıkanıklık yalnız hilusta olabilir",
+   "Koledok genişliği yalnız akut kolesistitte görülür"
+  ],
+  "answer": 0,
+  "explanation": "Distal tıkanmada intra ve ekstrahepatik safra yolları birlikte genişleyebilir. Distal koledok taşı üst üste düşen gaz nedeniyle US’de kaçabilir.",
+  "why": [
+   "Distal tıkanmada intra ve ekstrahepatik dilatasyon birlikte olabilir.",
+   "Genişleme tıkanıklık lehine bir bulgudur.",
+   "Hiler darlıkta intrahepatik kanallar baskın genişler, koledok genişlemesi beklenmez.",
+   "Akut kolesistit kese duvarı ve perikolesistik bulgularla değerlendirilir."
+  ],
+  "source": [
+   {
+    "file": "21",
+    "page": 45,
+    "note": "Koledok taşı ve MRCP"
+   },
+   {
+    "file": "21",
+    "page": 49,
+    "note": "Hiler ve distal obstrüksiyon ayrımı"
+   },
+   {
+    "file": "29",
+    "page": 24,
+    "note": "Kolesistit ve ayırıcı bulgular"
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "analyze",
+  "sourceType": "exam-style-ai",
+  "concept": "hbp-biliary"
+ },
+ {
+  "id": "style-39",
+  "unit": "chest",
+  "stem": "Sağ üst zonda bir opasite var. Minör fissür yukarı çekilmiş, sağ hilus yukarı doğru yer değiştirmiş. Bu bulgular neyi destekler?",
+  "choices": [
+   "Pnömotoraks",
+   "Plevral sıvı",
+   "Hacim kaybı olmayan konsolidasyon",
+   "Hacim kaybıyla giden atelektazi"
+  ],
+  "answer": 3,
+  "explanation": "Fissür veya hilusun opasiteye çekilmesi atelektaziyi destekler. Konsolidasyonda ise açık bronşlar hava bronkogramı oluşturabilir ve hacim korunur.",
+  "why": [
+   "Pnömotoraksta visseral plevra çizgisi ve periferde damar izi kaybı aranır.",
+   "Plevral sıvı sinüs küntleşmesi ve menisküsle görülür.",
+   "Konsolidasyonda hacim genellikle korunur, fissür çekilmesi beklenmez.",
+   "Fissür ve hilusun opasiteye doğru çekilmesi hacim kaybını gösterir."
+  ],
+  "source": [
+   {
+    "file": "09",
+    "page": 29,
+    "note": "Hava bronkogramı mekanizması"
+   },
+   {
+    "file": "09",
+    "page": 30,
+    "note": "Konsolidasyonda belirgin hacim kaybının beklenmemesi"
+   },
+   {
+    "file": "28",
+    "page": 19,
+    "note": "Atelektazide hacim kaybı işaretleri"
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "analyze",
+  "sourceType": "exam-style-ai",
+  "concept": "chest-airspace"
+ }
+]

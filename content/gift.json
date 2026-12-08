@@ -1,0 +1,632 @@
+[
+ {
+  "id": "gift-01",
+  "unit": "modalities",
+  "stem": "Kontrastsız BT’de aynı boyuttaki iki boşluğun ortalaması −980 HU ve +3 HU. İçerik için en tutarlı yorum hangisi?",
+  "choices": [
+   "İlk boşluk su, ikincisi hava",
+   "İki boşluk da hava",
+   "İlk boşluk hava, ikincisi suya yakın sıvı",
+   "İki boşluk da kalsifiye doku"
+  ],
+  "answer": 2,
+  "explanation": "Hounsfield ölçeğinde hava yaklaşık −1000 HU, su yaklaşık 0 HU’dur. Görüntü penceresi ekrandaki tonu değiştirir, ölçülen HU’yu değiştirmez.",
+  "why": [
+   "Ölçek ters okunmuş olur.",
+   "+3 HU, hava referansından uzaktır.",
+   "Ölçümler hava ve su referanslarıyla uyumludur.",
+   "Kalsifikasyon belirgin pozitif HU değerleri verir."
+  ],
+  "source": [
+   {
+    "file": "13",
+    "page": 32,
+    "note": "Su referansı 0 HU, hava ve yoğun dokuların BT atenüasyonu."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "ai"
+ },
+ {
+  "id": "gift-02",
+  "unit": "contrast",
+  "stem": "Kontrast enjeksiyonundan sonra A kişisinde kısa süren sıcaklık hissi, B kişisinde yaygın ürtiker ve hırıltı gelişiyor. İki tablo arasındaki temel fark hangisidir?",
+  "choices": [
+   "A fizyolojik etkiyle, B alerji benzeri reaksiyonla uyumludur",
+   "İkisi de sadece geçici fizyolojik etkidir",
+   "A nefrojenik sistemik fibrozis, B normal kontrast hissidir",
+   "A alerji benzeri, B tipik sıcaklık reaksiyonudur"
+  ],
+  "answer": 0,
+  "explanation": "Geçici sıcaklık hissi fizyolojik olabilir. Ürtiker ve hırıltının birlikte görülmesi alerji benzeri reaksiyon ve acil değerlendirme gereksinimi açısından önemlidir.",
+  "why": [
+   "Cilt ve solunum sistemi bulguları B’de farklı bir reaksiyon paternini gösterir.",
+   "Yaygın ürtiker ve hırıltı fizyolojik sıcaklık hissiyle aynı grupta değerlendirilmez.",
+   "NSF anlık sıcaklık hissiyle tanınmaz ve B’nin solunum bulguları olağan değildir.",
+   "Belirtilerin desteklediği ayrım tersine çevrilmiştir."
+  ],
+  "source": [
+   {
+    "file": "20",
+    "page": 38,
+    "note": "İyotlu kontrast sonrası alerji benzeri ve fizyolojik reaksiyon ayrımı."
+   },
+   {
+    "file": "20",
+    "page": 47,
+    "note": "Ürtiker, bronkospazm ve akut kontrast reaksiyonlarının şiddeti."
+   }
+  ],
+  "difficulty": "hard",
+  "bloom": "analyze",
+  "sourceType": "ai"
+ },
+ {
+  "id": "gift-03",
+  "unit": "chest",
+  "stem": "Ayakta grafi çekilemeyen bir hastada sağdaki az miktarda serbest plevral sıvının yer değiştirip değiştirmediği araştırılıyor. Hangi lateral dekübit konum mantıklıdır?",
+  "choices": [
+   "Sağ taraf üstte",
+   "Sağ taraf altta",
+   "Sağ veya sol tarafın alta gelmesi sonucu etkilemez",
+   "Sadece öne eğilmek gerekir"
+  ],
+  "answer": 1,
+  "explanation": "Serbest sıvı yerçekimiyle altta kalan hemitoraksın göğüs duvarı boyunca tabakalaşır. Loküle sıvı serbestçe yer değiştirmeyebilir.",
+  "why": [
+   "Bu yerleşim sağda az miktarda plevral havayı göstermek için daha uygundur.",
+   "Serbest sağ plevral sıvı bağımlı tarafa doğru yayılır.",
+   "Yerçekimi nedeniyle taraf seçimi kullanılan testin parçasıdır.",
+   "Gerekli olan şüpheli plevral aralığın yerçekimine göre konumlanmasıdır."
+  ],
+  "source": [
+   {
+    "file": "09",
+    "page": 15,
+    "note": "Lateral dekübit grafide plevral sıvı için şüpheli taraf altta, hava için üstte."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "ai"
+ },
+ {
+  "id": "gift-04",
+  "unit": "pediatric-chest",
+  "stem": "Bir çocukta yemek yerken aniden öksürük başlıyor. Ekspiryumda sağ akciğerin daha saydam kaldığı ve hacmini koruduğu görülüyor. Hangi mekanizma bunu açıklar?",
+  "choices": [
+   "Sağ ana bronşun tamamen açılması",
+   "Alveollerin sıvıyla dolması",
+   "Plevral sıvının tabakalaşması",
+   "Bronşta tek yönlü valf etkisi"
+  ],
+  "answer": 3,
+  "explanation": "Kısmi endobronşiyal obstrüksiyon inspirasyonda hava girişine izin verip ekspiryumda çıkışı kısıtlayabilir. Yabancı cisim radyolüsentse grafide yalnız dolaylı işaretler görülebilir.",
+  "why": [
+   "Açık bir bronş tek taraflı ekspiryum hava hapsini açıklamaz.",
+   "Sıvı alveol opasitesi yapar, saydamlığın korunmasını açıklamaz.",
+   "Plevral efüzyon opasite ve açı küntleşmesiyle ilişkilidir.",
+   "Hava dışarı çıkamadığı için etkilenen taraf ekspiryumda da saydam ve geniş kalır."
+  ],
+  "source": [
+   {
+    "file": "28",
+    "page": 20,
+    "note": "Yabancı cisim aspirasyonunda hava hapsi, cismin grafide görünmeyebilmesi."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "ai"
+ },
+ {
+  "id": "gift-05",
+  "unit": "pediatric-abdomen",
+  "stem": "İlk aylardaki bir bebekte beslenme sonrası fışkırır, safrasız kusma var. US’de uzun pilor kanalı ve kalın pilor kası görülüyor. Safranın kusmukta olmayışını ne açıklar?",
+  "choices": [
+   "Tıkanıklık safranın duodenuma girişinden proksimaldedir",
+   "Tıkanıklık distal ileumdadır",
+   "Safra kesesi duvarı kalınlaşmıştır",
+   "Kolonda aganglionik bölüm vardır"
+  ],
+  "answer": 0,
+  "explanation": "Pilor darlığı mide çıkışını, safranın duodenuma katıldığı bölgenin önünde engeller. Kalınlaşmış kas ve uzamış kanal obstrüksiyonun anatomik karşılığıdır.",
+  "why": [
+   "Mide içeriği safrayla karışmadan geri gelir.",
+   "Safra bu düzeye gelene kadar lümene girmiş olur.",
+   "Pilor kasının ve pilor kanalının bulgularını açıklamaz.",
+   "Distal kolon obstrüksiyonu, belirgin pilor US bulgularını açıklamaz."
+  ],
+  "source": [
+   {
+    "file": "02",
+    "page": 10,
+    "note": "Hipertrofik pilor stenozunda safrasız kusma, US’de kas kalınlığı ve kanal uzunluğu."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "ai"
+ },
+ {
+  "id": "gift-06",
+  "unit": "pediatric-abdomen",
+  "stem": "Safralı kusması olan yenidoğanın grafisinde iki proksimal gaz kabarcığı görülüyor, ancak distalde de belirgin gaz var. Hangi yorum daha isabetli?",
+  "choices": [
+   "Çift kabarcık her durumda tam atreziyi kesinleştirir",
+   "Distal gaz varsa proksimal obstrüksiyon imkânsızdır",
+   "Çift kabarcık proksimal obstrüksiyonu düşündürür, distal gaz tam atrezi yorumunu zayıflatır",
+   "Safralı kusma pilor stenozunu doğrular"
+  ],
+  "answer": 2,
+  "explanation": "Mide ve proksimal duodenumun distansiyonu çift kabarcığı oluşturur. Belirgin distal gaz, klasik tam duodenal atrezi eşleşmesine uymaz ve parsiyel tıkanıklık ya da başka nedenlerin ayrımını gerektirir.",
+  "why": [
+   "Tam atrezi yorumuna distal gaz dağılımı da eşlik etmelidir.",
+   "Parsiyel tıkanıklıkta distale bir miktar hava geçebilir.",
+   "İki işaret birlikte değerlendirilir.",
+   "Pilor tıkanması safra girişinin proksimalindedir ve tipik kusma safrasızdır."
+  ],
+  "source": [
+   {
+    "file": "02",
+    "page": 15,
+    "note": "Çift kabarcık ve distal gaz yokluğu duodenal atrezi lehine."
+   },
+   {
+    "file": "02",
+    "page": 16,
+    "note": "Malrotasyon ve midgut volvulusun ayırıcı tanısı."
+   }
+  ],
+  "difficulty": "hard",
+  "bloom": "analyze",
+  "sourceType": "ai"
+ },
+ {
+  "id": "gift-07",
+  "unit": "hepatobiliary",
+  "stem": "Dinamik incelemede karaciğer lezyonu erken fazda kenarlardan kesintili nodüller halinde kontrastlanıyor ve sonraki fazlarda merkeze doğru doluyor. Hangi eşleşme doğru?",
+  "choices": [
+   "Basit kist → erken belirgin duvar kontrastlanması",
+   "HCC → çevreden düzenli santripetal doluş",
+   "Hepatik steatoz → lezyon merkezine progresif doluş",
+   "Hemanjiyom → periferden merkeze progresif doluş"
+  ],
+  "answer": 3,
+  "explanation": "Hemanjiyomun vasküler boşlukları aşamalı dolabilir. Periferik kesintili nodüler kontrastlanma ve santripetal doluş tipik bir paterndir.",
+  "why": [
+   "Basit kistin sıvı içeriği kontrast tutmaz.",
+   "Klasik HCC paterninde arteriyel kontrastlanma ve sonraki fazlarda göreli washout aranır.",
+   "Steatoz parankimin yağ içeriğidir, tipik bir vasküler doluş paterni oluşturmaz.",
+   "İki faz arasındaki değişim aynı lezyonun aşamalı doluşunu gösterir."
+  ],
+  "source": [
+   {
+    "file": "21",
+    "page": 18,
+    "note": "Hemanjiyomda periferik nodüler kontrastlanma ve merkeze doğru doluş."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "ai"
+ },
+ {
+  "id": "gift-08",
+  "unit": "hepatobiliary",
+  "stem": "US’de her iki intrahepatik safra yolu dalı geniş, distal koledok geniş değil. Genişlemenin dağılımı öncelikle neyi düşündürür?",
+  "choices": [
+   "Tıkanıklık mutlaka ampulla düzeyindedir",
+   "Safra yolu tıkanıklığı hilus veya proksimal ana safra yolu düzeyinde olabilir",
+   "Periampuller tıkanıklıkta koledokun genişlememesi beklenir",
+   "Bu dağılım tek başına tümörün histolojisini belirler"
+  ],
+  "answer": 1,
+  "explanation": "Safra yolları obstrüksiyonun proksimalinde genişler. Sağ ve sol intrahepatik yollar birlikte genişken distal koledok normal kalıyorsa hiler düzey incelenir.",
+  "why": [
+   "Ampulla düzeyindeki tıkanıklıkta distal koledokun da genişlemesi beklenir.",
+   "Her iki intrahepatik dalı etkileyen, distal koledoku koruyan bir dağılımdır.",
+   "Distal tıkanıklıkta yukarıdaki ekstrahepatik kanal da sıklıkla genişler.",
+   "Patern anatomik düzeyi düşündürür, histoloji için yeterli değildir."
+  ],
+  "source": [
+   {
+    "file": "21",
+    "page": 49,
+    "note": "Hiler kolanjiyokarsinomda intrahepatik safra kanalı genişlemesi ve distalde genişlememe paterni."
+   }
+  ],
+  "difficulty": "hard",
+  "bloom": "analyze",
+  "sourceType": "ai"
+ },
+ {
+  "id": "gift-09",
+  "unit": "breast",
+  "stem": "Tarama mamografisinde bir asimetri fark ediliyor. Ek görüntüler olmadan bulgu yeterince değerlendirilemiyor. Bu aşamada hangi kategori ve anlam eşleşir?",
+  "choices": [
+   "BI-RADS 0 → değerlendirme için ek görüntü gerekli",
+   "BI-RADS 1 → normal inceleme",
+   "BI-RADS 3 → tamamlanmamış tarama",
+   "BI-RADS 5 → her yeni asimetri"
+  ],
+  "answer": 0,
+  "explanation": "BI-RADS 0 değerlendirme tamamlanmadığında kullanılır. Ek görüntüler ve bazen önceki tetkik karşılaştırmasıyla nihai kategori belirlenir.",
+  "why": [
+   "Sınıflama, incelemenin henüz sonuçlanmadığını belirtir.",
+   "Çözümlenmemiş asimetri varken nihai negatif sonuç verilmez.",
+   "Kategori 3 tanısal değerlendirme sonunda muhtemelen benign bulgu içindir.",
+   "Her tarama asimetrisi yüksek malignite olasılığı taşımaz."
+  ],
+  "source": [
+   {
+    "file": "12",
+    "page": 47,
+    "note": "BI-RADS 0 ek inceleme ihtiyacı, 4 şüpheli bulgu, 5 yüksek malignite olasılığı."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "ai"
+ },
+ {
+  "id": "gift-10",
+  "unit": "oncology",
+  "stem": "Yakın zamanda girişim yapılan bir alanda PET/BT’de yeni FDG tutulumu var. Yoğun tutulumun tek başına nüksü kanıtlamamasının nedeni nedir?",
+  "choices": [
+   "FDG yalnız dokunun şekline duyarlıdır",
+   "Enfeksiyonda glukoz kullanımı her zaman durur",
+   "Aktif inflamasyon da FDG tutulumu oluşturabilir",
+   "PET sinyali ameliyattan sonra yalnız kalsiyumu gösterir"
+  ],
+  "answer": 2,
+  "explanation": "FDG metabolik aktiviteyi yansıtır. İnflamatuvar hücreler ve iyileşen doku da FDG tutabileceğinden yorum anatomik görüntüler, zamanlama ve klinik bağlamla yapılır.",
+  "why": [
+   "FDG bir metabolik belirteçtir, saf anatomik işaret değildir.",
+   "İnflamatuvar hücrelerde glukoz kullanımı artabilir.",
+   "Radyofarmasötiğin tutulumu maligniteye özgü değildir.",
+   "FDG bir kalsiyum ölçümü değildir."
+  ],
+  "source": [
+   {
+    "file": "01",
+    "page": 43,
+    "note": "FDG kansere özgü değildir, inflamatuvar süreçlerde de tutulabilir."
+   }
+  ],
+  "difficulty": "hard",
+  "bloom": "analyze",
+  "sourceType": "ai"
+ },
+ {
+  "id": "gift-11",
+  "unit": "gu",
+  "stem": "US’de renal pelvis ve kaliksler geniş; üreterde taş gösterilemiyor. Görüntü üzerinden hangi çıkarım savunulabilir?",
+  "choices": [
+   "Her hidronefroz kesin distal üreter taşıdır",
+   "Toplayıcı sistem geniştir, ancak neden bu görüntüyle kesinleşmemiştir",
+   "Taş görülmediği için tüm obstrüksiyon olasılıkları dışlandı",
+   "Dilatasyon varsa böbrek fonksiyonu kesin normaldir"
+  ],
+  "answer": 1,
+  "explanation": "Hidronefroz toplayıcı sistemin dilatasyonudur. Taş, başka bir obstrüksiyon ve bazı obstrüktif olmayan nedenler klinik soruya göre ayırt edilir.",
+  "why": [
+   "Dilatasyon, tek başına nedenin taş olduğunu göstermez.",
+   "US bulgusu anatomik dilatasyonu gösterir, mekanizmasını tek başına belirlemez.",
+   "Özellikle üreterin bazı bölümlerinde taş US ile seçilemeyebilir.",
+   "Anatomik dilatasyon fonksiyonu doğrudan ölçmez."
+  ],
+  "source": [
+   {
+    "file": "06",
+    "page": 38,
+    "note": "Taş sorusu için düşük doz kontrastsız BT ve doğrudan taş gösterimi."
+   },
+   {
+    "file": "06",
+    "page": 39,
+    "note": "Hidronefroz tek başına obstrüksiyonu kanıtlamaz."
+   }
+  ],
+  "difficulty": "hard",
+  "bloom": "analyze",
+  "sourceType": "ai"
+ },
+ {
+  "id": "gift-12",
+  "unit": "vascular",
+  "stem": "BT anjiyografide flep çıkan aorttan başlayıp inen torasik aorta uzanıyor. Stanford sınıfını belirleyen ayrıntı nedir?",
+  "choices": [
+   "İnen aorta ulaştığı için tip B",
+   "Flebin toplam uzunluğu tip A ile B’yi ayırır",
+   "Karın aortuna ulaşıp ulaşmaması tek ölçüttür",
+   "Çıkan aort tutulduğu için tip A"
+  ],
+  "answer": 3,
+  "explanation": "Stanford sınıflaması çıkan aortun tutulup tutulmadığına dayanır. Diseksiyon inen aorta da uzansa çıkan aort tutulumu tip A’dır.",
+  "why": [
+   "Çıkan aortun tutulumu tip B yorumuna izin vermez.",
+   "Esas ölçüt uzunluk değildir.",
+   "Ayırımı çıkan aortun tutulumu belirler.",
+   "Distal yayılım eşlik etse de sınıflama tip A kalır."
+  ],
+  "source": [
+   {
+    "file": "26",
+    "page": 44,
+    "note": "Stanford A için çıkan aort tutulumu, Stanford B için çıkan aortun korunması."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "ai"
+ },
+ {
+  "id": "gift-13",
+  "unit": "head-neck",
+  "stem": "Baş-boyun tümöründe iki ayrı soru var: ince kortikal kemik erozyonu ve derin yumuşak doku yayılımı. Hangi yöntem eşleşmesi bu soruları hedefler?",
+  "choices": [
+   "Kemik erozyonu için BT, derin yumuşak doku için MRG",
+   "Her iki soru için yalnız direkt grafi",
+   "Kemik erozyonu için MRG, derin yumuşak doku için direkt grafi",
+   "Her iki soru için yalnız Doppler US"
+  ],
+  "answer": 0,
+  "explanation": "BT ince kemik korteksini, MRG ise kas, mukozal yüzey ve derin yumuşak doku planlarını ayırt etmede güçlüdür. Yöntem, yanıtlanacak soruya göre seçilir.",
+  "why": [
+   "İki yöntemin güçlü olduğu kontrast türleri doğru eşleştirilmiştir.",
+   "İnce korteks ve yumuşak doku planları için kesitsel ayrıntı yetersizdir.",
+   "İnce kortikal kemik ve derin yumuşak doku soruları uygun yöntemlerle eşleşmez.",
+   "Doppler akımı değerlendirir ve derin veya kemik arkasındaki yayılım sınırlı görünür."
+  ],
+  "source": [
+   {
+    "file": "07",
+    "page": 11,
+    "note": "BT ile tümörün kemik harabiyetinin değerlendirilmesi."
+   },
+   {
+    "file": "07",
+    "page": 26,
+    "note": "MRG’nin yüksek yumuşak doku kontrastı."
+   }
+  ],
+  "difficulty": "hard",
+  "bloom": "analyze",
+  "sourceType": "ai"
+ },
+ {
+  "id": "gift-14",
+  "unit": "endocrine",
+  "stem": "Biyokimyasal olarak primer hiperparatiroidi saptanmış; ilk lokalizasyon incelemesinde odak görülmemiş. Bu bulgu hangi sonucu destekler?",
+  "choices": [
+   "Hiperparatiroidi tanısı kesin dışlanır",
+   "Negatif görüntüleme PTH değerini ölçer",
+   "Lokalizasyon tamamlanmamış olabilir, hastalık biyokimyasal olarak değerlendirilir",
+   "Negatif sonuç bütün paratiroid bezlerinin normal olduğunu histolojik olarak kanıtlar"
+  ],
+  "answer": 2,
+  "explanation": "Görüntüleme anormal bezin yerini saptamaya yardım eder. Bir odak gösterilememesi, biyokimyasal değerlendirmeyi tek başına geçersiz kılmaz.",
+  "why": [
+   "Negatif lokalizasyon, biyokimyasal hastalığı dışlayan bir test değildir.",
+   "PTH laboratuvarda ölçülür.",
+   "Görüntülemenin amacı ve tanı basamağı ayrılmıştır.",
+   "Görüntüleme histolojik doğrulama sağlamaz."
+  ],
+  "source": [
+   {
+    "file": "08",
+    "page": 6,
+    "note": "Hiperparatiroidinin biyokimyasal doğrulanması."
+   },
+   {
+    "file": "08",
+    "page": 15,
+    "note": "Sestamibi ile paratiroid lokalizasyonu."
+   }
+  ],
+  "difficulty": "hard",
+  "bloom": "analyze",
+  "sourceType": "ai"
+ },
+ {
+  "id": "gift-15",
+  "unit": "endocrine",
+  "stem": "Tiroid sintigrafisinde bir nodül komşu tiroid parankiminden daha fazla izleyici tutuyor. Bu gözlem doğrudan hangi özelliği tanımlar?",
+  "choices": [
+   "Nodülün kesin malign histolojisi",
+   "Nodülün çevresine göre yüksek işlevsel aktivitesi",
+   "Nodülün tümüyle sıvıyla dolu olması",
+   "Nodülün BT atenüasyonunun yüksek olması"
+  ],
+  "answer": 1,
+  "explanation": "Sintigrafi göreli işlevi gösterir. Artmış tutulum nodülü hiperaktif olarak tanımlar, US morfolojisi ve histoloji farklı sorulardır.",
+  "why": [
+   "Fonksiyonel aktivite histolojik sınıflamayı tek başına sağlamaz.",
+   "Tanım, izleyicinin komşu dokuya göre daha fazla tutulmasına dayanır.",
+   "Kistik veya solid yapı US gibi morfolojik görüntülemeyle değerlendirilir.",
+   "Atenüasyon ve radyofarmasötik tutulum farklı fiziksel ölçümlerdir."
+  ],
+  "source": [
+   {
+    "file": "17",
+    "page": 28,
+    "note": "Tiroid nodüllerinin çevreye göre hiperaktif ve hipoaktif sınıflaması."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "ai"
+ },
+ {
+  "id": "gift-16",
+  "unit": "neuro",
+  "stem": "Ani fokal defisitli hastada MRG’de bir bölge difüzyon ağırlıklı seride parlak, ADC haritasında düşük. Bu ikili neyi destekler?",
+  "choices": [
+   "Tanımlanan patern serbest difüzyondur",
+   "DWI parlaklığı ADC’den bağımsız olarak her zaman akut iskemidir",
+   "ADC, BT’deki Hounsfield değerini gösterir",
+   "Gerçek difüzyon kısıtlanması vardır"
+  ],
+  "answer": 3,
+  "explanation": "DWI parlaklığına düşük ADC eşlik ettiğinde gerçek difüzyon kısıtlanması desteklenir. Uygun klinikte patern akut iskemiyle uyumludur ve tek başına etiyoloji belirlemez.",
+  "why": [
+   "Düşük ADC ölçülen difüzyonun azaldığını gösterir.",
+   "DWI parlaklığı başka etkilerle de oluşabilir.",
+   "ADC difüzyonla, HU X ışını atenüasyonuyla ilişkilidir.",
+   "DWI yüksekliği ile ADC düşüklüğü birlikte bu yorumu destekler."
+  ],
+  "source": [
+   {
+    "file": "23",
+    "page": 1,
+    "note": "İskemik inmede difüzyon MRG."
+   },
+   {
+    "file": "23",
+    "page": 3,
+    "note": "Erken iskemide difüzyon MRG’nin rolü."
+   }
+  ],
+  "difficulty": "hard",
+  "bloom": "analyze",
+  "sourceType": "ai"
+ },
+ {
+  "id": "gift-17",
+  "unit": "intervention",
+  "stem": "Girişimsel radyolojide biri enfekte bir sıvı koleksiyonunun boşaltılmasını, diğeri arteriyel kanamanın hedeflenmesini gerektiren iki ayrı senaryo var. Amaçlara uygun eşleşme hangisi?",
+  "choices": [
+   "Koleksiyon için perkütan drenaj, kanama için arteriyel embolizasyon",
+   "Koleksiyon için embolizasyon, kanama için drenaj",
+   "İki durumda da yalnız tanısal biyopsi",
+   "İki durumda da yalnız damar içi stentle genişletme"
+  ],
+  "answer": 0,
+  "explanation": "Drenaj, koleksiyonu bir kateterle dışarı almayı amaçlar. Embolizasyon ise hedef damarda akımı azaltıp kanamayı kontrol etmek için uygulanabilir.",
+  "why": [
+   "İki yöntemin hedefi ve işlevi doğru eşleşir.",
+   "Bir koleksiyonu boşaltmak ve kanayan damarı kapatmak farklı işlemlerdir.",
+   "Biyopsi doku tanısı sağlar; koleksiyonu boşaltma veya akımı kapatma amacı taşımaz.",
+   "Lümeni açık tutmak bu senaryolardaki iki hedefi karşılamaz."
+  ],
+  "source": [
+   {
+    "file": "03",
+    "page": 8,
+    "note": "Perkütan apse drenajı."
+   },
+   {
+    "file": "03",
+    "page": 11,
+    "note": "Arteriyel embolizasyonun girişimsel örnekleri."
+   },
+   {
+    "file": "03",
+    "page": 60,
+    "note": "Kanayan odağa embolizasyon."
+   }
+  ],
+  "difficulty": "medium",
+  "bloom": "apply",
+  "sourceType": "ai"
+ },
+ {
+  "id": "gift-18",
+  "unit": "acute-abdomen",
+  "stem": "Kusma ve distansiyonu olan bir hastada BT’de proksimal ince bağırsak ansları geniş, belirli bir noktadan sonra distal anslar kollabe. Hangi özellik mekanik obstrüksiyonu destekler?",
+  "choices": [
+   "Sadece kusmanın bulunması",
+   "Mide içinde sıvı görülmesi",
+   "Geniş proksimal ans ile kollabe distal ans arasında geçiş noktası",
+   "Bütün bağırsak segmentlerinin aynı derecede geniş olması"
+  ],
+  "answer": 2,
+  "explanation": "Segmentler arasındaki kalibre geçişi mekanik engelin yaklaşık yerini işaret eder. Yaygın fonksiyonel dilatasyonda böyle odaksal bir geçiş beklenmez.",
+  "why": [
+   "Kusma tek başına mekanik neden göstermez.",
+   "Özgül değildir ve engelin düzeyini belirlemez.",
+   "Kalibre farkı, lümen içeriğinin ilerleyemediği yeri destekler.",
+   "Odaksal geçiş olmadan yaygın dilatasyon farklı bir mekanizma düşündürebilir."
+  ],
+  "source": [
+   {
+    "file": "29",
+    "page": 17,
+    "note": "Mekanik obstrüksiyonda dilate bağırsak ansları ve gaz dağılımı."
+   },
+   {
+    "file": "29",
+    "page": 48,
+    "note": "Normal direkt batın grafisi perforasyon ve erken obstrüksiyonu dışlamaz."
+   }
+  ],
+  "difficulty": "hard",
+  "bloom": "analyze",
+  "sourceType": "ai"
+ },
+ {
+  "id": "gift-19",
+  "unit": "acute-abdomen",
+  "stem": "Akut şiddetli batın ağrısı var. Ayakta grafide diyafram altında serbest hava görülmüyor. Perforasyon sorusu için bu bulguyu nasıl yorumlarsın?",
+  "choices": [
+   "Normal grafi perforasyonu kesin dışlar",
+   "Normal grafi perforasyonu dışlamaz, BT daha küçük odakları gösterebilir",
+   "Grafide gaz olmaması tanıyı kesinleştirir",
+   "Yalnız plevral efüzyon bir perforasyonu dışlar"
+  ],
+  "answer": 1,
+  "explanation": "Küçük veya lokalize lümen dışı gaz grafide seçilmeyebilir. Şüphe sürüyorsa BT ile lümen dışı gaz ve eşlik eden odaksal değişiklikler araştırılabilir.",
+  "why": [
+   "Direkt grafi küçük veya kapalı perforasyonlara duyarlı olmayabilir.",
+   "Testin duyarlılığı sınırlıdır ve kesitsel inceleme farklı bilgi sağlar.",
+   "Negatif bulgunun perforasyonu kanıtlayan bir anlamı yoktur.",
+   "Plevral sıvı, periton içinde lümen dışı gazın bulunmadığını göstermez."
+  ],
+  "source": [
+   {
+    "file": "29",
+    "page": 10,
+    "note": "Perforasyonda direkt grafi normal olabilir, BT’de lümen dışı gaz araştırılır."
+   },
+   {
+    "file": "29",
+    "page": 12,
+    "note": "Lümen dışı gaz ve perforasyon işaretleri."
+   }
+  ],
+  "difficulty": "hard",
+  "bloom": "analyze",
+  "sourceType": "ai"
+ },
+ {
+  "id": "gift-20",
+  "unit": "pediatric-chest",
+  "stem": "Sezaryenle doğan term bebekte doğumdan hemen sonra takipne var. Grafide hafif hiperinflasyon, belirgin perihiler çizgilenme ve fissürde az miktarda sıvı görülüyor. Hangi mekanizma örüntüyü en iyi açıklar?",
+  "choices": [
+   "Tek taraflı yabancı cisim aspirasyonu",
+   "Primer sürfaktan eksikliğine bağlı düşük hacimli akciğer paterni",
+   "Diyafram defektinden toraksa bağırsak geçişi",
+   "Fetal akciğer sıvısının gecikmiş temizlenmesi"
+  ],
+  "answer": 3,
+  "explanation": "Yenidoğanın geçici takipnesinde fetal akciğer sıvısının temizlenmesi gecikir. Term bebekte perihiler ve fissüral sıvı bulguları ile hafif havalanma artışı birlikte görülebilir.",
+  "why": [
+   "Yaş ve iki taraflı interstisyel sıvı paterni uyumsuzdur.",
+   "Bu patern düşük hacimli ve daha çok prematürelerde görülen RDS ile ilişkilidir.",
+   "Toraksta bağırsak ansı ve mediastinal yer değişimi gibi bulgular beklenir.",
+   "Zamanlama, term doğum ve grafideki sıvı dağılımını birlikte açıklar."
+  ],
+  "source": [
+   {
+    "file": "28",
+    "page": 29,
+    "note": "Geçici takipnede term/sezaryen öyküsü, hafif hiperinflasyon ve interstisyel sıvı."
+   }
+  ],
+  "difficulty": "hard",
+  "bloom": "analyze",
+  "sourceType": "ai"
+ }
+]

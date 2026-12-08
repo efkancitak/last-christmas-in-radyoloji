@@ -1,0 +1,11 @@
+{
+  "name": "last-christmas-in-radyoloji",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build": "node scripts/package.mjs"
+  },
+  "engines": {"node": ">=22"}
+}

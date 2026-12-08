@@ -1,0 +1,66 @@
+{
+  "peds-bilious": {
+    "prompt": "Safralı kusan yenidoğanda çift kabarcık görüldü. Bu kez distal bağırsakta da gaz var. Tam duodenal atrezi yorumun nasıl değişir?",
+    "answer": "Tam atreziyle uyum azalır. Distal gaz, havanın en azından bir miktar ilerlediğini gösterir. Tam tıkanıklığın klasik örüntüsünde distal gaz beklenmez."
+  },
+  "chest-pleura": {
+    "prompt": "Ayakta grafide menisküs oluşturan serbest plevral sıvıyı aynı hastanın sırtüstü filminde arıyorsun. Sıvı dağılımı ve menisküs nasıl değişebilir?",
+    "answer": "Sıvı arkaya doğru tabakalaşabilir ve menisküs silikleşebilir. Pozisyon değiştiğinde sıvı miktarı aynı olsa da grafideki sınırı değişebilir."
+  },
+  "peds-neonatal-lung": {
+    "prompt": "Term yenidoğanda iki olasılığı tartıyorsun. İlk tarifte çizgilenme ve fissür sıvısı vardı. Yeni görüntüde hacim artmış, opasiteler kaba ve asimetrik. Hangi olasılık öne çıkar?",
+    "answer": "Mekonyum aspirasyonu öne çıkar. Hava yolları yer yer tıkanınca bazı bölgeler kollabe olurken komşu bölgelerde hava hapsi gelişebilir."
+  },
+  "acute-obstruction": {
+    "prompt": "İlk görüntüde sadece ince bağırsaklar genişti. Yeni örnekte ince bağırsak ve kolon birlikte geniş, ani kalibre değişikliği de seçilmiyor. Mekanik tıkanma yorumun nasıl değişir?",
+    "answer": "Kuvvetli bir mekanik geçiş noktası gösterilemiyor. Yaygın genişleme işlevsel ileusu akla getirir. Görüntünün ve klinik bağlamın sınırları nedeniyle mekanik neden yine değerlendirilebilir."
+  },
+  "hbp-focal": {
+    "prompt": "Bir karaciğer odağında hem erken hem geç fazda kontrastlanma görülüyor. US’de arkasında akustik güçlenme olsa bile basit kist yorumun nasıl değişir?",
+    "answer": "Basit kist yorumu zayıflar. Posterior güçlenme US’de ses geçişini anlatır. Basit kistin içeriğinde kontrastlanma beklenmez."
+  },
+  "gi-meckel-bleed": {
+    "prompt": "Kanama inceleme sırasında durmuş, ancak Meckel divertikülünde ektopik mide mukozası var. Hangi test o anda odak gösterebilir ve neden?",
+    "answer": "Meckel perteknetat sintigrafisi odak gösterebilir. Mukoza izleyiciyi alabilir. İşaretli eritrositle aktif sızıntının görünmesi için görüntüleme sırasında kanama gerekir."
+  },
+  "gu-renogram": {
+    "prompt": "US’de genişlemiş renal pelvis var. Dinamik incelemede diüretik sonrası pelvis aktivitesi hızla azalıyor. Bu yanıt, mekanik tıkanıklık şüphesini nasıl değiştirir?",
+    "answer": "Fonksiyonel tıkanıklık şüphesi azalır. Anatomik genişleme sürse bile aktivitenin boşalabilmesi drenajın korunduğunu destekler. Eğri teknik koşullar ve böbrek fonksiyonuyla birlikte okunur."
+  },
+  "head-mucosa": {
+    "prompt": "Endoskopide küçük görünen nazofarengeal odağa MRG’de daha geniş bir derin bileşen eşlik ediyor. İki bulgu nasıl bir arada doğru olabilir?",
+    "answer": "Endoskopi yüzeyde görülebilen alanı, MRG ise yüzeyin altındaki yumuşak doku yayılımını gösterir. Mukozal odağın boyutu toplam uzanımı yansıtmayabilir."
+  },
+  "endo-parathyroid": {
+    "prompt": "Sestamibi görüntüsünde tiroid alt kutbuna yakın tutulum var. SPECT/BT aynı tutulumu tiroidin dışında gösterirse tek başına planar görüntüye göre ne öğrenmiş olursun?",
+    "answer": "Tutulumun anatomik adresi netleşir. Tiroid dışı yerleşim, biyokimyasal olarak doğrulanmış hastada odağın paratiroid kaynaklı olabileceğini destekler."
+  },
+  "breast-birads": {
+    "prompt": "Görüntülemede BI-RADS 5 olan lezyonun malign olduğu biyopsiyle gösterildi. Görüntü biçimi aynı kalsa bile takipte değerlendirmenin kategorisi nasıl değişir?",
+    "answer": "Bilinen, biyopsiyle doğrulanmış malignite BI-RADS 6 olarak sınıflanır. 5 yüksek görüntüleme kuşkusunu, 6 ise doku tanısıyla doğrulanmış durumu anlatır."
+  },
+  "us-eko": {
+    "prompt": "Aynı damar eğilerek incelendiğinde renk sinyali zayıflıyor, gri skala lümeni ise değişmiyor. Akım gerçekten azalmadan renk sinyali neden düşebilir?",
+    "answer": "Doppler kayması, akımın ses demeti doğrultusundaki bileşenine bağlıdır. Akım demete daha dik gelirse ölçülen kayma azalabilir."
+  },
+  "kontrast-mekanizma": {
+    "prompt": "Lümeni göstermek için baryum düşünülürken perforasyon şüphesi ortaya çıkıyor. Ajan seçimini yeniden değerlendirmene yol açan fiziksel risk nedir?",
+    "answer": "Baryum hasarlı duvardan lümen dışına kaçabilir. Bu nedenle olası perforasyon, enterik kontrast seçimini değiştirir."
+  },
+  "fdg-metabolizma": {
+    "prompt": "Aynı tümör için çekilen ikinci FDG PET gününde kan glukozu belirgin daha yüksek. Daha düşük tutulum görürsen tedavi yanıtı yorumun neden temkinli olmalı?",
+    "answer": "Glukoz, hücreye girişte FDG ile yarışabilir. Daha düşük tutulum, tümör aktivitesi aynı kalsa bile çekim koşullarından kaynaklanabilir."
+  },
+  "akis-ac-kapat": {
+    "prompt": "Anjiyografide iki farklı dal gösterildi. Birinde darlık akımı sınırlıyor, diğerinde kontrast damar dışına kaçıyor. Bu iki dalda beklenen akım hedefleri nasıl ayrılır?",
+    "answer": "Darlığın olduğu dalda amaç geçişi iyileştirmektir. Kanayan dalda amaç hedeflenen akımı azaltmaktır. Anjiyoplasti ile embolizasyonun hedefleri bu nedenle farklıdır."
+  },
+  "aort-diseksiyon": {
+    "prompt": "BT anjiyografide flebin ayırdığı iki kanaldan biri erken fazda daha az kontrastlanıyor ve sonraki fazda doluyor. Bu zaman farkı hangi kanalı düşündürür?",
+    "answer": "Yalancı lümeni düşündürür. Kaynakta yalancı lümen daha geç kontrastlanan kanal olarak betimlenir. Lümen ayrımını flep ve damar anatomisiyle doğrula."
+  },
+  "sah-kaynak": {
+    "prompt": "İlk kontrastsız kafa BT’si bazal sisternalarda kanı gösterdi. BT anjiyografide şüpheli damar odağı bulunamadığında ilk görüntüdeki kanama bulgusu nasıl yorumlanır?",
+    "answer": "Kanama bulgusu geçerliliğini korur. Kontrastsız BT kanın varlığı ve yerini, anjiyografi ise olası damar kaynağını araştırır. İkinci soru henüz yanıtlanmamıştır."
+  }
+}

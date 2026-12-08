@@ -1,0 +1,1599 @@
+[
+  {
+    "id": "past-c-01",
+    "unit": "pediatric-abdomen",
+    "stem": "Hirschsprung hastalığında kontrastlı kolon incelemesinde beklenen geçiş nasıl görünür?",
+    "choices": [
+      "Duodenum düzeyinde iki geniş hava odacığı",
+      "Bağırsak duvarında intramural gaz",
+      "Dar distal segmentten geniş proksimal kolona geçiş",
+      "Konsantrik bağırsak halkaları"
+    ],
+    "answer": 2,
+    "explanation": "Aganglionik distal bağırsak yeterince gevşeyemez. Dar distal segment ile bunun önünde genişlemiş kolon arasında kalibre değişikliği oluşabilir.",
+    "why": [
+      "Bu patern yüksek bağırsak obstrüksiyonunu düşündürür.",
+      "Pnömatozistir ve farklı bir mekanizmayı gösterir.",
+      "Distal fonksiyonel tıkanıklığın beklenen morfolojik karşılığıdır.",
+      "Üst üste geçmiş bağırsak segmentlerinde görülen hedef işaretidir."
+    ],
+    "source": [
+      {
+        "file": "14",
+        "page": 1,
+        "note": "C grubu teorik sınav, soru 1. Anahtar PDF s. 6."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "keyed"
+  },
+  {
+    "id": "past-c-05",
+    "unit": "endocrine",
+    "stem": "Ele gelen bir tiroid nodülünün solid veya kistik yapısını değerlendirmede ilk yöntem hangisidir?",
+    "choices": [
+      "Boyun direkt grafisi",
+      "Tiroid ultrasonografisi",
+      "Kontrastlı boyun BT",
+      "Boyun MRG"
+    ],
+    "answer": 1,
+    "explanation": "US, nodülün bileşimini ve şüpheli özelliklerini değerlendirir. Örnekleme kararı gerektiğinde aynı yöntem kılavuz olarak kullanılabilir.",
+    "why": [
+      "Nodülün iç bileşimini değerlendiremez.",
+      "Yüzeyel nodülün iç yapısını ve sınırlarını gösterir.",
+      "Tiroid nodülünün ilk karakterizasyonunda rutin seçim değildir.",
+      "Nodül bileşimini değerlendirmek için rutin ilk yöntem değildir."
+    ],
+    "source": [
+      {
+        "file": "14",
+        "page": 1,
+        "note": "C grubu teorik sınav, soru 5. Anahtar PDF s. 6."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "keyed"
+  },
+  {
+    "id": "past-c-08",
+    "unit": "chest",
+    "stem": "Alveol havasının yerini eksüda, sıvı ya da hücresel materyal aldığında oluşan parankimal patern hangisidir?",
+    "choices": [
+      "Konsolidasyon",
+      "Bronşektazi",
+      "Pnömotoraks",
+      "Hiperinflasyon"
+    ],
+    "answer": 0,
+    "explanation": "Alveol boşlukları dolunca ilgili akciğer alanı opaklaşır. Açık kalan hava dolu bronşlar, opasite içinde hava bronkogramı yapabilir.",
+    "why": [
+      "Alveol havasının yerini başka bir madde alır.",
+      "Bronşlarda kalıcı genişleme söz konusudur.",
+      "Hava akciğer parankimi içinde değil plevral aralıktadır.",
+      "Azalmış dansite ve artmış hacim ön plandadır."
+    ],
+    "source": [
+      {
+        "file": "14",
+        "page": 2,
+        "note": "C grubu teorik sınav, soru 8. Anahtar PDF s. 6."
+      }
+    ],
+    "difficulty": "easy",
+    "bloom": "recall",
+    "sourceType": "past-exam",
+    "confidence": "keyed"
+  },
+  {
+    "id": "past-c-10",
+    "unit": "vascular",
+    "stem": "Uzun yolculuktan sonra tek taraflı bacak şişliği gelişiyor. Venöz US’de derin ven trombozunu en doğrudan destekleyen bulgu hangisidir?",
+    "choices": [
+      "Çevre yumuşak dokuda şişlik",
+      "Komşu arterde daralma",
+      "Derin venin kompresyonla kapanmaması",
+      "Prob basısıyla venin tam kapanması"
+    ],
+    "answer": 2,
+    "explanation": "Derin venin uygun prob basısıyla kapanmaması trombüsün temel sonografik bulgusudur. Renkli akım yokluğu tanıyı ayrıca destekleyebilir.",
+    "why": [
+      "Ödem pek çok nedenle oluşur ve trombüsü göstermez.",
+      "Arteriyel bir bulgudur ve ven kompresyonunu açıklamaz.",
+      "Trombüs damar lümeninin basıyla kapanmasına engel olabilir.",
+      "İncelenen segment için beklenen normal yanıttır."
+    ],
+    "source": [
+      {
+        "file": "14",
+        "page": 2,
+        "note": "C grubu teorik sınav, soru 10. Anahtar PDF s. 6."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "keyed"
+  },
+  {
+    "id": "past-c-11",
+    "unit": "breast",
+    "stem": "Primer meme lezyonunu karakterize etmek için kullanılan meme görüntüleme yöntemleri arasında hangisi rutin bir seçenek değildir?",
+    "choices": [
+      "Mamografi",
+      "Doppler ultrasonografi",
+      "Meme MRG",
+      "Standart bilgisayarlı tomografi"
+    ],
+    "answer": 3,
+    "explanation": "Mamografi, US teknikleri ve uygun endikasyonda meme MRG primer meme değerlendirmesinde kullanılır. Standart BT bu amaç için rutin yöntem değildir.",
+    "why": [
+      "Meme dokusu, kitle ve mikrokalsifikasyon değerlendirmesinde kullanılır.",
+      "US’de vasküler özellikler hakkında ek bilgi sağlayabilir.",
+      "Belirli endikasyonlarda kontrastlı inceleme ile kullanılır.",
+      "Başka nedenle çekilen BT memede tesadüfi bulgu gösterebilir, ancak standart meme incelemesi değildir."
+    ],
+    "source": [
+      {
+        "file": "14",
+        "page": 3,
+        "note": "C grubu teorik sınav, soru 11. Anahtar PDF s. 6."
+      }
+    ],
+    "difficulty": "easy",
+    "bloom": "recall",
+    "sourceType": "past-exam",
+    "confidence": "keyed"
+  },
+  {
+    "id": "past-c-12",
+    "unit": "pediatric-abdomen",
+    "stem": "Aralıklı şiddetli karın ağrısı olan küçük bir çocukta US’de bağırsak kökenli konsantrik halkalar görülüyor. Hangi tanı önceliklidir?",
+    "choices": [
+      "Duodenal atrezi",
+      "İnvajinasyon",
+      "Pilora bağlı çıkış darlığı",
+      "Hirschsprung hastalığı"
+    ],
+    "answer": 1,
+    "explanation": "Bir bağırsak segmenti komşu segmentin içine ilerlediğinde, iç içe geçmiş duvarlar transvers kesitte hedef görünümü oluşturur.",
+    "why": [
+      "Proksimal sindirim sistemi obstrüksiyonunda çift kabarcık görünümü beklenebilir.",
+      "İç içe geçen bağırsak katmanları hedef görünümünü açıklar.",
+      "US’de pilor kas kalınlığı ve kanal uzunluğu değerlendirilir.",
+      "İpucu kontrast incelemede distal dar segment ve geçiş zonudur."
+    ],
+    "source": [
+      {
+        "file": "14",
+        "page": 3,
+        "note": "C grubu teorik sınav, soru 12. Anahtar PDF s. 6."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "keyed"
+  },
+  {
+    "id": "past-c-13",
+    "unit": "practical",
+    "stem": "Bir kemik lezyonunu yorumlarken hangi yaklaşım hatalıdır?",
+    "choices": [
+      "Lezyonun kemik içindeki konumunu hesaba katmak",
+      "Permeatif yıkımı agresif patern olarak görmek",
+      "Hastanın yaşını ayırıcı tanıda önemsiz saymak",
+      "Dar, sklerotik geçiş zonunu düşük büyüme hızı lehine yorumlamak"
+    ],
+    "answer": 2,
+    "explanation": "Yaş, kemiğin hangi bölgesinin tutulduğu ve geçiş zonu birlikte değerlendirilir. Tek bir işaret kesin histolojik tanı koydurmaz.",
+    "why": [
+      "Epifiz, metafiz veya diyafiz dağılımı ayırıcı tanıyı daraltabilir.",
+      "Belirsiz ve yaygın kemik yıkımı daha agresif bir süreci düşündürür.",
+      "Birçok kemik lezyonu belirli yaş gruplarında daha sık görülür.",
+      "Sınırlı reaksiyon kemiğin lezyonu çevrelemek için zaman bulduğunu düşündürür."
+    ],
+    "source": [
+      {
+        "file": "14",
+        "page": 3,
+        "note": "C grubu teorik sınav, soru 13. Anahtar PDF s. 6."
+      }
+    ],
+    "difficulty": "hard",
+    "bloom": "analyze",
+    "sourceType": "past-exam",
+    "confidence": "keyed"
+  },
+  {
+    "id": "past-c-14",
+    "unit": "vascular",
+    "stem": "Mitral stenozu olan bir hastada PA grafide hangi bulgu çifti sol atriyum genişlemesini destekler?",
+    "choices": [
+      "Apeksin dışa ve aşağıya uzanması",
+      "Çıkan aort konturunun dışa genişlemesi",
+      "Yalnız sağ atriyal kenarın dışa kayması",
+      "Çift dansite ve karina açısında genişleme"
+    ],
+    "answer": 3,
+    "explanation": "Genişleyen sol atriyum sağ kalp kenarında ikinci bir kontur oluşturabilir ve ana bronşları birbirinden uzaklaştırabilir.",
+    "why": [
+      "Sol ventrikül büyümesiyle ilişkilendirilen bir kontur değişimidir.",
+      "Öncelikle aort konturuna ait bir değişikliktir.",
+      "Sağ atriyal genişlemeyi düşündürebilir.",
+      "Sol atriyumun arkadaki konumu iki bulguyu da açıklar."
+    ],
+    "source": [
+      {
+        "file": "14",
+        "page": 3,
+        "note": "C grubu teorik sınav, soru 14. Anahtar PDF s. 6."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "keyed"
+  },
+  {
+    "id": "past-c-16",
+    "unit": "head-neck",
+    "stem": "Servikal lenfadenopatide enfeksiyon, lenfoma ve metastaz benzer görüntü verebiliyorsa görüntülemenin rolü nasıl tanımlanır?",
+    "choices": [
+      "Görüntüleme hedefi gösterir, örtüşen durumlarda örnekleme gerekebilir",
+      "Direkt grafi çoğu durumda tanıyı tek başına koyar",
+      "Palpe edilmeyen lenf nodu görüntülemede hiçbir zaman saptanmaz",
+      "Boyut tek başına kesin malignite tanısı koydurur"
+    ],
+    "answer": 0,
+    "explanation": "Kesitsel görüntüleme ve US dağılımı, morfolojiyi ve örnekleme hedefini gösterir. Doku tanısı gereken durumda US uygun nodu hedeflemeye yardımcı olabilir.",
+    "why": [
+      "Morfoloji olasılıkları değiştirir, histolojik tanı gerektiğinde doku değerlendirilir.",
+      "Servikal nodların ayrıntılı morfolojisini göstermez.",
+      "US ve kesitsel yöntemler derin veya küçük nodları gösterebilir.",
+      "Büyümüş reaktif nodlar ve küçük metastatik nodlar olabilir."
+    ],
+    "source": [
+      {
+        "file": "14",
+        "page": 4,
+        "note": "C grubu teorik sınav, soru 16. Anahtar PDF s. 6."
+      }
+    ],
+    "difficulty": "hard",
+    "bloom": "analyze",
+    "sourceType": "past-exam",
+    "confidence": "keyed"
+  },
+  {
+    "id": "past-c-17",
+    "unit": "vascular",
+    "stem": "Tanısal koroner BT anjiyografi için sayılan teknik unsurlardan hangisi yanlıştır?",
+    "choices": [
+      "Yüksek uzaysal ve zamansal çözünürlük",
+      "İntravenöz iyotlu kontrast bolusu",
+      "EKG ile senkronize görüntü elde edilmesi",
+      "Gadolinyum bazlı kontrastın zorunlu olması"
+    ],
+    "answer": 3,
+    "explanation": "Koroner BT anjiyografide damar lümeni intravenöz iyotlu kontrastla opaklaştırılır. Kalp hareketini azaltmak için tarama EKG ile ilişkilendirilir.",
+    "why": [
+      "Küçük ve hareketli koroner arterlerin değerlendirilmesini kolaylaştırır.",
+      "BT’de koroner lümenin atenüasyonunu artırır.",
+      "Kalp döngüsünün uygun fazında hareket artefaktını azaltır.",
+      "Gadolinyum MRG ile ilişkilidir, koroner BT’nin standart kontrastı iyotludur."
+    ],
+    "source": [
+      {
+        "file": "14",
+        "page": 4,
+        "note": "C grubu teorik sınav, soru 17. Anahtar PDF s. 6."
+      }
+    ],
+    "difficulty": "hard",
+    "bloom": "analyze",
+    "sourceType": "past-exam",
+    "confidence": "keyed"
+  },
+  {
+    "id": "past-c-18",
+    "unit": "contrast",
+    "stem": "Nefrojenik sistemik fibrozis hangi kontrast grubu ile ilişkilidir?",
+    "choices": [
+      "Belirli gadolinyum bazlı MRG ajanları",
+      "İntravenöz iyotlu BT kontrastı",
+      "Oral baryum sülfat",
+      "Ultrason mikrokabarcıkları"
+    ],
+    "answer": 0,
+    "explanation": "Nefrojenik sistemik fibrozis, özellikle ileri böbrek fonksiyon bozukluğunda belirli gadolinyum bazlı ajanlarla ilişkilendirilir. Ajanlar arasında risk farkı vardır.",
+    "why": [
+      "NSF ile ilişkili kontrast grubudur.",
+      "Alerji benzeri reaksiyon ve böbrek fonksiyonu açısından başka değerlendirmeleri vardır.",
+      "Sindirim kanalı lümenini opaklaştırmak için kullanılır.",
+      "Gadolinyum içermez ve aynı mekanizmaya sahip değildir."
+    ],
+    "source": [
+      {
+        "file": "14",
+        "page": 4,
+        "note": "C grubu teorik sınav, soru 18. Anahtar PDF s. 6."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "keyed"
+  },
+  {
+    "id": "past-c-19",
+    "unit": "modalities",
+    "stem": "Aşağıdaki tetkiklerden hangisi tek başına nükleer tıp görüntülemesi değildir?",
+    "choices": [
+      "Kemik sintigrafisi",
+      "MIBG sintigrafisi",
+      "Standart batın ve pelvis BT",
+      "Pozitron emisyon tomografisi"
+    ],
+    "answer": 2,
+    "explanation": "Klasik BT dışarıdan gönderilen X ışınlarının atenüasyonunu ölçer. Sintigrafi ve PET, hastaya verilen radyofarmasötikten gelen sinyali kaydeder.",
+    "why": [
+      "Kemik tutulumu radyofarmasötik ile değerlendirilir.",
+      "Bir radyoişaretli bileşiğin dağılımı görüntülenir.",
+      "X ışını ile kesitsel anatomi elde edilir.",
+      "Pozitron yayıcı bir radyofarmasötiği görüntüler."
+    ],
+    "source": [
+      {
+        "file": "14",
+        "page": 4,
+        "note": "C grubu teorik sınav, soru 19. Anahtar PDF s. 6."
+      }
+    ],
+    "difficulty": "easy",
+    "bloom": "recall",
+    "sourceType": "past-exam",
+    "confidence": "keyed"
+  },
+  {
+    "id": "past-c-20",
+    "unit": "oncology",
+    "stem": "Aşağıdaki radyofarmasötiklerden hangisi PET incelemesinde kullanılır?",
+    "choices": [
+      "Tc-99m MDP",
+      "F-18 FDG",
+      "Tl-201",
+      "Tc-99m perteknetat"
+    ],
+    "answer": 1,
+    "explanation": "F-18, pozitron yayıcıdır. FDG bir glukoz analoğudur ve dağılımı metabolik değerlendirmeye yardımcı olur.",
+    "why": [
+      "Kemik sintigrafisinde kullanılan bir ajandır.",
+      "F-18 ile işaretli glukoz analoğu bir PET radyofarmasötiğidir.",
+      "Miyokard perfüzyon sintigrafisiyle ilişkilidir.",
+      "Sintigrafik incelemelerde kullanılan bir ajandır."
+    ],
+    "source": [
+      {
+        "file": "14",
+        "page": 4,
+        "note": "C grubu teorik sınav, soru 20. Seçenekler PDF s. 5, anahtar s. 6."
+      }
+    ],
+    "difficulty": "easy",
+    "bloom": "recall",
+    "sourceType": "past-exam",
+    "confidence": "keyed"
+  },
+  {
+    "id": "past-c-22",
+    "unit": "head-neck",
+    "stem": "Dil kökündeki bir skuamöz hücreli karsinomun derin yumuşak doku yayılımını belirlemek için MRG’nin sağlayabileceği avantaj hangisidir?",
+    "choices": [
+      "Tüm servikal nodlarda kesin histolojik sınıflama",
+      "BT’den daha kısa görüntüleme süresi",
+      "Kortikal kemik ayrıntısının BT’ye göre üstün olması",
+      "Mukoza, lenfoid doku ve kas arasında daha iyi kontrast"
+    ],
+    "answer": 3,
+    "explanation": "Dil kökünde mukozal ve lenfoid dokunun kasla sınırı MRG’de daha iyi seçilebilir. Bu doku kontrastı lokal yayılımın haritalanmasına yardım eder.",
+    "why": [
+      "MRG nod morfolojisini gösterse de her nodun histolojisini kesinleştiremez.",
+      "MRG’nin yumuşak doku avantajı çekim süresinden kaynaklanmaz.",
+      "İnce kortikal kemik değişikliklerinde BT güçlüdür.",
+      "Derin tümör sınırlarını ayırt etmedeki temel avantajdır."
+    ],
+    "source": [
+      {
+        "file": "14",
+        "page": 5,
+        "note": "C grubu teorik sınav, soru 22. Anahtar PDF s. 6."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "keyed"
+  },
+  {
+    "id": "past-c-23",
+    "unit": "chest",
+    "stem": "Akciğer grafisinde iki olası açıklama atelektazi ve konsolidasyon. Hangisi atelektazi lehine daha güçlü ipucudur?",
+    "choices": [
+      "Fissür ve hilusun opasiteye doğru yer değiştirmesi",
+      "Parankimal opasite",
+      "Hava bronkogramı",
+      "Homojen dansite artışı"
+    ],
+    "answer": 0,
+    "explanation": "Atelektazi hacim kaybıdır. Fissür, hilus veya mediastenin lezyon yönüne yer değiştirmesi hacim kaybını görünür kılar.",
+    "why": [
+      "Komşu yapıların çekilmesi volüm kaybını destekler.",
+      "Her iki durumda da olabilir.",
+      "Hava dolu bronşları gösterir, tek başına ayrım yaptırmaz.",
+      "Dansite hacimle aynı bilgi değildir."
+    ],
+    "source": [
+      {
+        "file": "14",
+        "page": 5,
+        "note": "C grubu teorik sınav, soru 23. Anahtar PDF s. 6."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "keyed"
+  },
+  {
+    "id": "past-c-24",
+    "unit": "modalities",
+    "stem": "İlk yöntemde radyo frekans darbeleri, ikinci yöntemde X ışını kullanılır. Doğru sıralama hangisidir?",
+    "choices": [
+      "Ultrasonografi → BT",
+      "Doppler US → direkt grafi",
+      "MRG → mamografi",
+      "BT → MRG"
+    ],
+    "answer": 2,
+    "explanation": "MRG manyetik alan ve radyo frekans darbeleriyle, mamografi ise X ışınıyla görüntü oluşturur.",
+    "why": [
+      "US radyo frekans darbesiyle değil ses dalgalarıyla çalışır.",
+      "Doppler, ses dalgalarının frekans değişimini ölçer.",
+      "İlk yöntem radyo frekans darbelerini, ikincisi X ışınını kullanır.",
+      "Fiziksel ilkeler ters sıradadır."
+    ],
+    "source": [
+      {
+        "file": "14",
+        "page": 5,
+        "note": "C grubu teorik sınav, soru 24. Anahtar PDF s. 6."
+      }
+    ],
+    "difficulty": "easy",
+    "bloom": "recall",
+    "sourceType": "past-exam",
+    "confidence": "keyed"
+  },
+  {
+    "id": "past-t-04",
+    "unit": "neuro",
+    "stem": "İntrakraniyal kanama bölmelerinden hangisi yanlış eşleştirilmiştir?",
+    "choices": [
+      "Subaraknoid kanama → dura ile araknoid arası",
+      "Epidural kanama → kemik ile dura arası",
+      "Subdural kanama → dura ile araknoid arası",
+      "Subaraknoid kanama → araknoid ile pia arası"
+    ],
+    "answer": 0,
+    "explanation": "Subaraknoid kanama araknoid ile pia arasındaki BOS alanına yayılır. Dura ile araknoid arasındaki birikim subdural olarak adlandırılır.",
+    "why": [
+      "Bu tarif subdural bölmeye aittir.",
+      "Kranial epidural hematomun anatomik yeridir.",
+      "Subdural bölmenin sınırlarını verir.",
+      "Sulkal ve sisternal BOS boşlukları bu alandadır."
+    ],
+    "source": [
+      {
+        "file": "18",
+        "page": 1,
+        "note": "Teorik soru derlemesi, soru 4. Zar katmanlarına ait seçenekler PDF s. 2."
+      }
+    ],
+    "difficulty": "hard",
+    "bloom": "analyze",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-t-07",
+    "unit": "neuro",
+    "stem": "Hiperprolaktinemi değerlendirmesinde görüntüleme ile hipofiz adenomu araştırılacaksa hangi tetkik hipofize yönelik ayrıntı sağlar?",
+    "choices": [
+      "Sella direkt grafisi",
+      "Ultrasonografi",
+      "Konvansiyonel anjiyografi",
+      "Hipofize yönelik dinamik kontrastlı MRG"
+    ],
+    "answer": 3,
+    "explanation": "İnce kesitli hipofiz MRG’si sella yumuşak dokusunu gösterir. Dinamik kontrastlı sekanslar küçük adenomun normal hipofizden farklı kontrastlanmasını gösterebilir.",
+    "why": [
+      "Küçük bez içi lezyonu gösteremez.",
+      "Kranial kemik erişkin sellası için akustik engeldir.",
+      "Damar lümenini gösterir, hipofiz dokusu için standart inceleme değildir.",
+      "Yüksek yumuşak doku kontrastıyla sella ve hipofizi ayrıntılandırır."
+    ],
+    "source": [
+      {
+        "file": "18",
+        "page": 2,
+        "note": "Teorik soru derlemesi, soru 7. Hipofiz incelemesi."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-t-08",
+    "unit": "gu",
+    "stem": "Akut skrotal ağrıda orşit ile torsiyon ayrımında görüntüleme yapılırken hangi yöntem perfüzyonu doğrudan karşılaştırır?",
+    "choices": [
+      "Renkli Doppler ultrasonografi",
+      "Yalnızca gri skala ultrasonografi",
+      "Direkt skrotum grafisi",
+      "Kontrastsız batın BT"
+    ],
+    "answer": 0,
+    "explanation": "Renkli Doppler US her iki testiste akımı karşılaştırır. İnflamasyon hiperemi yapabilir, torsiyonda ise perfüzyon azalabilir. Bulgular klinik bağlamla birlikte yorumlanır.",
+    "why": [
+      "Testis içi kanlanmayı ve iki taraf arasındaki farkı gösterir.",
+      "Morfolojiyi gösterir ancak renkli akım haritası sağlamaz.",
+      "Testis içi perfüzyonu ölçmez.",
+      "Testis içi kanlanmayı karşılaştırmak için uygun yöntem değildir."
+    ],
+    "source": [
+      {
+        "file": "18",
+        "page": 2,
+        "note": "Teorik soru derlemesi, soru 8. Doppler seçeneği PDF s. 2, son çeldirici s. 3."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-t-11",
+    "unit": "neuro",
+    "stem": "Serebral anjiyografide besleyici arterler ile erken dolan drenaj veni arasında dolaşık bir nidus görülüyor. Bu yapı neyi destekler?",
+    "choices": [
+      "Sakküler anevrizma",
+      "Arteriovenöz malformasyon",
+      "Doğrudan arteriovenöz fistül",
+      "Venöz sinüs trombozu"
+    ],
+    "answer": 1,
+    "explanation": "AVM’de arteriyel ve venöz taraf arasında anormal damar ağı vardır. Doğrudan arteriovenöz fistülde ayırt edici bir nidus beklenmez.",
+    "why": [
+      "Damar duvarında fokal keseleşmedir, nidus tarif etmez.",
+      "Erken venöz doluşa eşlik eden nidus tipik ipucudur.",
+      "Şant yapabilir ancak AVM’deki gibi arada nidus yoktur.",
+      "Şant ve nidustan ziyade venöz dolum kusuru beklenir."
+    ],
+    "source": [
+      {
+        "file": "18",
+        "page": 3,
+        "note": "Teorik soru derlemesi, soru 11. Nidus ve erken venöz doluş."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-t-17",
+    "unit": "gu",
+    "stem": "Ani başlayan tek taraflı testis ağrısında hangi US bulgusu torsiyonu daha doğrudan destekler?",
+    "choices": [
+      "İzole skrotum duvarı kalınlaşması",
+      "Tek başına az miktarda hidrosel",
+      "Ağrılı tarafta karşı tarafa göre intratestiküler akım azalması",
+      "Testis dışında düzgün sınırlı küçük nodül"
+    ],
+    "answer": 2,
+    "explanation": "Spermatik kord döndüğünde damar akımı bozulabilir. Karşı tarafa göre testis parankiminde azalmış akım, eşlik edebilen ödem ve sıvıdan daha doğrudan bir bulgudur.",
+    "why": [
+      "Ödem farklı nedenlerle oluşabilir.",
+      "Reaktif sıvı torsiyona özgü değildir.",
+      "Testis perfüzyonunun bozulduğunu doğrudan gösterir.",
+      "Kord dönmesine bağlı perfüzyon bozukluğunu göstermez."
+    ],
+    "source": [
+      {
+        "file": "18",
+        "page": 5,
+        "note": "Teorik soru derlemesi, soru 17. Ağrılı testiste parankimal akım."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-t-21",
+    "unit": "head-neck",
+    "stem": "Yumuşak damaktan epiglotis düzeyine uzanan farinks bölümü hangisidir?",
+    "choices": [
+      "Nazofarinks",
+      "Orofarinks",
+      "Hipofarinks",
+      "Trakea"
+    ],
+    "answer": 1,
+    "explanation": "Orofarinks, nazofarinksin altında ve hipofarinksin üstünde yer alır. Kraniyal sınırı yumuşak damak düzeyindedir.",
+    "why": [
+      "Yumuşak damak düzeyinin üzerinde yer alır.",
+      "Verilen iki anatomik sınır arasındaki bölümdür.",
+      "Orofarinksin daha kaudalindeki bölümdür.",
+      "Farinksin bir bölümü değildir."
+    ],
+    "source": [
+      {
+        "file": "18",
+        "page": 7,
+        "note": "Teorik soru derlemesinde 22. sorudan hemen önceki farinks anatomisi sorusu."
+      }
+    ],
+    "difficulty": "easy",
+    "bloom": "recall",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-t-22",
+    "unit": "vascular",
+    "stem": "Akciğer grafisindeki klasik tahta pabuç kalp silüeti hangi konjenital kalp hastalığıyla ilişkilidir?",
+    "choices": [
+      "Büyük arter transpozisyonu",
+      "Total anormal pulmoner venöz dönüş",
+      "Fallot tetralojisi",
+      "Trunkus arteriosus"
+    ],
+    "answer": 2,
+    "explanation": "Fallot tetralojisinde sağ ventrikül hipertrofisi apeksi yukarı kaldırır. Pulmoner arter segmentindeki konkavite, klasik silüeti tamamlar.",
+    "why": [
+      "Klasik öğretim eşleşmesi yumurta biçimli kalp ve dar mediastendir.",
+      "Suprakardiyak tipin klasik eşleşmesi kardan adam görünümüdür.",
+      "Kalkık apeks ve konkav pulmoner arter segmenti tahta pabuç konturunu verir.",
+      "Tahta pabuç görünümü bu tanının klasik eşleşmesi değildir."
+    ],
+    "source": [
+      {
+        "file": "18",
+        "page": 7,
+        "note": "Teorik soru derlemesi, soru 22. Tahta pabuç görünümü."
+      }
+    ],
+    "difficulty": "easy",
+    "bloom": "recall",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-t-27",
+    "unit": "vascular",
+    "stem": "Kalbi değerlendiren yöntemlerden hangisi bir görüntü üretmek yerine elektriksel aktiviteyi kaydeder?",
+    "choices": [
+      "Kalp MRG’si",
+      "Koroner BT anjiyografi",
+      "Elektrokardiyografi",
+      "Konvansiyonel anjiyografi"
+    ],
+    "answer": 2,
+    "explanation": "EKG, kalbin elektriksel aktivitesini zaman ekseninde kaydeder. Diğer seçenekler anatomi, duvar hareketi veya damar lümenini görüntüler.",
+    "why": [
+      "Kesitsel görüntü ve hareketli sekanslar oluşturur.",
+      "BT ile damar lümenini görüntüler.",
+      "Vücut yüzeyinden elektriksel sinyal kaydeder.",
+      "Kontrastla damar lümeninin görüntüsünü üretir."
+    ],
+    "source": [
+      {
+        "file": "18",
+        "page": 9,
+        "note": "Teorik soru derlemesi, soru 27. Görüntüleme ve elektriksel kayıt ayrımı."
+      }
+    ],
+    "difficulty": "easy",
+    "bloom": "recall",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-t-34",
+    "unit": "breast",
+    "stem": "Fibroglandüler doku miktarı arttığında mamografide bir kitlenin seçilebilirliği genellikle nasıl değişir?",
+    "choices": [
+      "Yoğun dokuda kitle mutlaka daha iyi görünür",
+      "Yoğun doku kitleyi maskeleyebilir",
+      "Mamografi X ışını yerine radyo dalgası kullanmaya başlar",
+      "Dansite sadece lenf düğümlerini etkiler"
+    ],
+    "answer": 1,
+    "explanation": "Fibroglandüler doku ve birçok kitle mamografide opaktır. Yoğun zeminde benzer dansitedeki kitle maskelenebilir.",
+    "why": [
+      "Benzer X ışını atenüasyonu kitleyi örtmeye eğilimlidir.",
+      "Doku ve lezyonun benzer opaklığı ayırımı zorlaştırabilir.",
+      "Meme dansitesi görüntüleme fiziğini değiştirmez.",
+      "Doku zemini, meme içindeki kitlelerin seçilmesini de etkiler."
+    ],
+    "source": [
+      {
+        "file": "18",
+        "page": 12,
+        "note": "Teorik soru derlemesi, soru 34. Meme dansitesi ile mamografi duyarlılığı."
+      }
+    ],
+    "difficulty": "hard",
+    "bloom": "analyze",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-t-35",
+    "unit": "breast",
+    "stem": "Meme US’de hangisi diğerlerine göre daha çok benign morfoloji lehinedir?",
+    "choices": [
+      "Spiküle kenar",
+      "Düzensiz, belirsiz sınır",
+      "Mimari distorsiyon",
+      "Uzun eksenin cilde paralel olması"
+    ],
+    "answer": 3,
+    "explanation": "Cilde paralel yönelim benign kitlelerde sık görülür, fakat tek başına yeterli değildir. Sınır, şekil ve diğer bulgular birlikte yorumlanır.",
+    "why": [
+      "Çevre dokuya uzanan çizgisel çıkıntılar şüpheyi artırır.",
+      "Keskin olmayan düzensiz sınır şüpheli bir özelliktir.",
+      "Normal doku düzeninde bozulma şüpheli olabilir.",
+      "Çevre düzlemlere paralel büyüme görece daha az şüpheli bir yönelimdir."
+    ],
+    "source": [
+      {
+        "file": "18",
+        "page": 12,
+        "note": "Teorik soru derlemesi, soru 35. Meme US’de cilde paralel yönelim."
+      }
+    ],
+    "difficulty": "hard",
+    "bloom": "analyze",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-t-36",
+    "unit": "breast",
+    "stem": "Yirmili yaşlarda ele gelen lokalize meme kitlesi için ilk hedefli görüntüleme hangisidir?",
+    "choices": [
+      "Hedefli meme ultrasonografisi",
+      "Tüm vücut PET/BT",
+      "Meme sintigrafisi",
+      "Meme MRG"
+    ],
+    "answer": 0,
+    "explanation": "Genç erişkinde hedefli US, kitlenin solid veya kistik olup olmadığını ve morfolojisini değerlendirir.",
+    "why": [
+      "Palpe edilen bölgeyi doğrudan ve radyasyonsuz inceler.",
+      "Lokal kitlenin başlangıç karakterizasyonunda rutin değildir.",
+      "Klinik değerlendirme sonrası rutin ilk yöntem değildir.",
+      "İlk hedefli yaklaşım için rutin başlangıç tetkiki değildir."
+    ],
+    "source": [
+      {
+        "file": "18",
+        "page": 12,
+        "note": "Teorik soru derlemesi, soru 36. Genç erişkinde ele gelen meme kitlesi."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-t-38",
+    "unit": "hepatobiliary",
+    "stem": "Akut kolesistit şüphesinde hangi US bulgusu doğrudan safra kesesi inflamasyonunu destekleyen bir bulgu değildir?",
+    "choices": [
+      "Safra kesesi duvarında kalınlaşma",
+      "Safra kesesi çevresinde sıvı",
+      "Kese distansiyonu",
+      "Karaciğerde yaygın steatoz"
+    ],
+    "answer": 3,
+    "explanation": "Akut kolesistit US’de safra kesesi duvarı ve çevresindeki bulgularla değerlendirilir. Hepatik steatoz karaciğer parankimine ait bir bulgudur.",
+    "why": [
+      "Uygun bağlamda inflamasyonu destekleyebilir ancak tek başına özgül değildir.",
+      "Kese kaynaklı inflamasyonda görülebilir.",
+      "Sistik kanal obstrüksiyonu ve akut inflamasyona eşlik edebilir.",
+      "Kese duvarı veya çevre dokuda inflamasyonu doğrudan göstermez."
+    ],
+    "source": [
+      {
+        "file": "18",
+        "page": 12,
+        "note": "Teorik soru derlemesi, soru 38. Son seçenekler PDF s. 13."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-t-44",
+    "unit": "vascular",
+    "stem": "Kalbin değerlendirilmesinde kullanılan yöntemlerden hangisi nükleer kardiyolojiye ait değildir?",
+    "choices": [
+      "Miyokard perfüzyon sintigrafisi",
+      "Doppler ultrasonografi",
+      "PET ile miyokard metabolizmasının değerlendirilmesi",
+      "Radyonüklidle ventrikül fonksiyonunun değerlendirilmesi"
+    ],
+    "answer": 1,
+    "explanation": "Doppler US, hareketli kan hücrelerinden yansıyan sesin frekans değişimini kullanır. Sintigrafi ve PET radyofarmasötik kullanır.",
+    "why": [
+      "Radyofarmasötiğin miyokarddaki dağılımı değerlendirilir.",
+      "Ses dalgası kullanan bir yöntemdir.",
+      "Pozitron yayıcı radyofarmasötik kullanılır.",
+      "Kalp fonksiyonu radyofarmasötik teknikle değerlendirilebilir."
+    ],
+    "source": [
+      {
+        "file": "18",
+        "page": 13,
+        "note": "Teorik soru derlemesi, soru 44. Doppler seçeneği PDF s. 14."
+      }
+    ],
+    "difficulty": "easy",
+    "bloom": "recall",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-p-01",
+    "unit": "chest",
+    "stem": "Akciğer grafisinde sağda visseral plevra çizgisi seçiliyor ve bu çizginin periferinde damar izi görülmüyor. En olası tanı hangisidir?",
+    "choices": [
+      "Sağ plevral efüzyon",
+      "Sağ pnömotoraks",
+      "Sol atelektazi",
+      "Sağ lobar konsolidasyon"
+    ],
+    "answer": 1,
+    "explanation": "Plevral aralıktaki hava akciğeri göğüs duvarından ayırır. Damar izleri gerçek visseral plevra çizgisinin ötesine geçmez.",
+    "why": [
+      "Plevral sıvı grafide daha çok opasite ve kostofrenik açı küntleşmesi yapar.",
+      "Çizginin periferinde akciğer damar izinin yokluğu temel ipucudur.",
+      "Verilen bulgular sağ tarafta ve plevral aralıkta lokalizedir.",
+      "Alveol dolumu opasite oluşturur, periferde damar izsiz plevral hava paterni yapmaz."
+    ],
+    "source": [
+      {
+        "file": "11",
+        "page": 1,
+        "note": "Pratik sınav soru 1, görseldeki tanı metne uyarlandı ve görüntü bulguları tarif edildi."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-p-03",
+    "unit": "chest",
+    "stem": "Öksürük, ateş ve göğüs ağrısı olan bir hastanın kontrastlı BT’sinde parankim içinde hava-sıvı seviyesi ve kalın, kontrastlanan duvar görülüyor. En olası tanı nedir?",
+    "choices": [
+      "Basit plevral efüzyon",
+      "Atelektazi",
+      "Akciğer apsesi",
+      "İnce duvarlı bül"
+    ],
+    "answer": 2,
+    "explanation": "Akciğer apsesi parankim içinde nekrotik bir kavite oluşturabilir. Hava-sıvı seviyesi, kalın kontrastlanan duvar ve çevre inflamasyonu tanıyı birlikte destekler.",
+    "why": [
+      "Kavite tarif edilen yer parankimdir ve kalın çevresel duvarla uyumlu değildir.",
+      "Hacim kaybı oluşturur, tek başına kalın duvarlı enfekte kavite yapmaz.",
+      "Enfeksiyon bulgularıyla birlikte hava-sıvı seviyeli parankimal kavite açıklanır.",
+      "Kalın kontrastlanan duvar ve çevre inflamasyonu beklenen basit bül özellikleri değildir."
+    ],
+    "source": [
+      {
+        "file": "11",
+        "page": 3,
+        "note": "Pratik sınav soru 3, yazılı görüntü bulguları üzerinden uyarlandı."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-p-04",
+    "unit": "chest",
+    "stem": "Ateş ve öksürüğü olan bir hastada sol alt zonda hava bronkogramları içeren alan opasitesi görülüyor. Klinikle birlikte en olası açıklama hangisidir?",
+    "choices": [
+      "Sol alt zonda pnömonik konsolidasyon",
+      "Sol pnömotoraks",
+      "Pulmoner hiperinflasyon",
+      "Sadece plevral kalınlaşma"
+    ],
+    "answer": 0,
+    "explanation": "Ateş, öksürük ve hava bronkogramlı konsolidasyon birlikte pnömoniyi destekler. Hava dolu bronşlar opak alveoller içinde görünür hâle gelir.",
+    "why": [
+      "Hem klinik tablo hem de alveoler paternle uyumludur.",
+      "Plevral hava ve damar izsiz perifer beklenir.",
+      "Havalanma ve hacim artışı yapar, fokal alveol opasitesini açıklamaz.",
+      "Doku içinde hava bronkogramını açıklamaz."
+    ],
+    "source": [
+      {
+        "file": "11",
+        "page": 4,
+        "note": "Pratik sınav soru 4, yazılı bulgularla uyarlanmış vaka."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-p-07",
+    "unit": "neuro",
+    "stem": "Kontrastsız beyin BT’sinde sağ hemisferde hiperdens parankim içi odak ve komşu lateral ventrikül içinde benzer yoğunluk görülüyor. Hangi yorum en uygundur?",
+    "choices": [
+      "Yalnız subdural hematom",
+      "Kronik enfarkt sekeli",
+      "Yalnız epidural hematom",
+      "Ventriküle uzanan akut intraparenkimal kanama"
+    ],
+    "answer": 3,
+    "explanation": "Akut kan erken dönemde sıklıkla hiperdenstir. Parankim hematomuna bitişik ventrikül içinde benzer yoğunluk ventriküler yayılımı destekler.",
+    "why": [
+      "Tipik lokalizasyonu beyin dışı, hilal biçimli dural komşuluktur.",
+      "Kronik doku kaybı ve düşük dansite beklentisiyle uyuşmaz.",
+      "Kalvaryum iç yüzü komşuluğunda ekstraaksiyal koleksiyondur.",
+      "Hiperdensitenin parankimal yerleşimi ve lateral ventriküle devamı birlikte açıklanır."
+    ],
+    "source": [
+      {
+        "file": "11",
+        "page": 7,
+        "note": "Pratik sınav soru 7, metne uyarlanmış kranial BT bulguları."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-p-08",
+    "unit": "vascular",
+    "stem": "Ani şiddetli göğüs ve sırt ağrısı olan hastanın kontrastlı BT’sinde torasik aort lümenini ikiye ayıran intimal flep görülüyor. En olası tanı nedir?",
+    "choices": [
+      "Pulmoner emboli",
+      "Aort diseksiyonu",
+      "İzole aort kalsifikasyonu",
+      "Sol ventrikül anevrizması"
+    ],
+    "answer": 1,
+    "explanation": "Diseksiyonda kan, aort duvar katmanları arasına ayrışır ve yalancı lümen oluşturur. İntimal flep iki lümeni ayırabilir.",
+    "why": [
+      "Dolum kusuru pulmoner arterde beklenir.",
+      "İntimal flep ve çift lümen tipik anatomik karşılıktır.",
+      "Duvar kalsifikasyonu iki aort lümeni oluşturmaz.",
+      "Anatomik yerleşim aorta değil ventrikül duvarınadır."
+    ],
+    "source": [
+      {
+        "file": "11",
+        "page": 8,
+        "note": "Pratik sınav soru 8, aorttaki flep metinle tarif edildi."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-p-10",
+    "unit": "acute-abdomen",
+    "stem": "Ani şiddetli epigastrik ağrı olan bir hastada grafide diyafram altında, BT’de ise bağırsak lümeni dışında serbest hava görülüyor. Öncelikli patoloji hangisidir?",
+    "choices": [
+      "Komplikasyonsuz hepatik steatoz",
+      "Safra kesesinde basit taş",
+      "İçi boş organ perforasyonu",
+      "İzole renal kolik"
+    ],
+    "answer": 2,
+    "explanation": "Bağırsak lümeni dışındaki hava pnömoperitoneumdur. Yeni girişim öyküsü bulunmayan akut tabloda içi boş organ perforasyonu önemli bir olasılıktır.",
+    "why": [
+      "Karaciğer yağlanması periton boşluğuna gaz çıkışını açıklamaz.",
+      "Lümendeki taş tek başına intraperitoneal serbest hava oluşturmaz.",
+      "Lümen içindeki gazın peritona geçmesini açıklayan mekanizmadır.",
+      "Üreter taşı periton boşluğunda serbest hava oluşturmaz."
+    ],
+    "source": [
+      {
+        "file": "11",
+        "page": 10,
+        "note": "Pratik sınav soru 10, görüntüdeki serbest hava metne uyarlandı."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-y22-37",
+    "unit": "neuro",
+    "stem": "Erken iskemik inmenin parankimdeki difüzyon değişikliğini doğrudan en duyarlı gösteren seçenek hangisidir?",
+    "choices": [
+      "Karotis renkli Doppler US",
+      "Direkt kafa grafisi",
+      "Difüzyon ağırlıklı beyin MRG",
+      "Standart kontrastsız beyin BT"
+    ],
+    "answer": 2,
+    "explanation": "İskemik dokuda su hareketi kısıtlanabilir ve bu değişim DWI ile erken yakalanabilir. Akut inme akışında kontrastsız BT’nin kanamayı hızlı değerlendirme görevi ayrıdır.",
+    "why": [
+      "Boyun damarlarında akım ve darlığı değerlendirir, parankim difüzyonunu göstermez.",
+      "Beyin parankimindeki erken sitotoksik değişimi göstermez.",
+      "Parankimde erken su hareketi kısıtlanmasını gösterebilir.",
+      "Erken iskemi işaretleri silik olabilir; akut kanamayı hızlı değerlendirmede önemlidir."
+    ],
+    "source": [
+      {
+        "file": "04",
+        "page": 3,
+        "note": "02.11.2022 tarihli sınav taraması, soru 37. Erken iskemi bulgusu."
+      },
+      {
+        "file": "23",
+        "page": 3,
+        "note": "Erken iskemi ve difüzyon MRG."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived",
+    "year": 2022
+  },
+  {
+    "id": "past-y22-38",
+    "unit": "neuro",
+    "stem": "Kafa travmasından sonra yeni bilinç bulanıklığı olan erişkinde akut intrakraniyal kanama araştırılıyor. Hızlı başlangıç incelemesi hangisidir?",
+    "choices": [
+      "Karotis Doppler ultrasonografi",
+      "Kontrastsız beyin BT",
+      "Kafa direkt grafisi",
+      "Miyokard perfüzyon sintigrafisi"
+    ],
+    "answer": 1,
+    "explanation": "Kontrastsız beyin BT akut kanı, kitle etkisini ve kemik yaralanmalarını hızlı değerlendirebilir. Akut kan sıklıkla hiperdens görünür.",
+    "why": [
+      "Ekstrakraniyal akımı gösterir, intrakraniyal akut kanamayı taramaz.",
+      "Akut travmatik kan ve kitle etkisini hızla değerlendirmeye uygundur.",
+      "Kemik yapının projeksiyonunu gösterir, beyin kanamasını dışlayamaz.",
+      "Bu yöntem kranial travmayı değerlendirmez."
+    ],
+    "source": [
+      {
+        "file": "04",
+        "page": 3,
+        "note": "02.11.2022 tarihli sınav taraması, soru 38. Kafa travması ve ilk görüntüleme."
+      },
+      {
+        "file": "11",
+        "page": 7,
+        "note": "Pratikte hiperdens akut intrakraniyal kan örneği."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived",
+    "year": 2022
+  },
+  {
+    "id": "past-y22-41",
+    "unit": "endocrine",
+    "stem": "I-131’in fiziksel yarı ömrü ve karakteristik gama fotonu yaklaşık hangi değerlerdedir?",
+    "choices": [
+      "6 saat ve 140 keV",
+      "8 gün ve 140 keV",
+      "73 saat ve 80 keV",
+      "8 gün ve 364 keV"
+    ],
+    "answer": 3,
+    "explanation": "Fiziksel bozunmada I-131’in aktivitesinin yarıya inmesi yaklaşık 8 gün sürer. Başlıca gama emisyonu yaklaşık 364 keV’dur.",
+    "why": [
+      "Bu değerler Tc-99m ile ilişkilendirilir.",
+      "Yarı ömür yakın olsa da gama enerjisi I-131’e uymaz.",
+      "Bu değerler I-131’in temel fizik eşleşmesi değildir.",
+      "I-131 için yaklaşık fiziksel yarı ömür ve başlıca gama enerjisi budur."
+    ],
+    "source": [
+      {
+        "file": "04",
+        "page": 3,
+        "note": "02.11.2022 tarihli sınav taraması, soru 41. I-131 fiziksel yarı ömrü ve gama fotonu."
+      },
+      {
+        "file": "14",
+        "page": 6,
+        "note": "C grubu teorik sınav anahtarında aynı fizik bilgisi."
+      }
+    ],
+    "difficulty": "easy",
+    "bloom": "recall",
+    "sourceType": "past-exam",
+    "confidence": "derived",
+    "year": 2022
+  },
+  {
+    "id": "past-y22-49",
+    "unit": "gu",
+    "stem": "Glomerüler filtrasyon hızını tahmin etmek için ideal bir izleyicinin hangi özelliği istenmez?",
+    "choices": [
+      "Glomerülden serbest filtre edilmesi",
+      "Tübülde geri emilmemesi",
+      "Böbrekte belirgin metabolize edilmesi",
+      "Plazma proteinlerine belirgin bağlanmaması"
+    ],
+    "answer": 2,
+    "explanation": "Glomerüler filtrasyonu temsil eden izleyicinin klirensi filtrasyonla belirlenmelidir. Böbrekte metabolizma, ölçülen klirensin yalnız filtrasyonu yansıtmasını engeller.",
+    "why": [
+      "Filtrasyonla uzaklaşabilmesi gerekir.",
+      "Geri emilim net klirensi azaltarak ölçümü etkiler.",
+      "Klirense filtrasyon dışı bir süreç ekler.",
+      "Serbest fraksiyonun filtrelenmesine katkı sağlar."
+    ],
+    "source": [
+      {
+        "file": "04",
+        "page": 1,
+        "note": "02.11.2022 tarihli sınav taraması, soru 49. Glomerüler filtrasyon ajanı özellikleri."
+      }
+    ],
+    "difficulty": "hard",
+    "bloom": "analyze",
+    "sourceType": "past-exam",
+    "confidence": "derived",
+    "year": 2022
+  },
+  {
+    "id": "past-y24-09",
+    "unit": "breast",
+    "stem": "Mamografide kompresyonun sağladıkları arasında hangisi yer almaz?",
+    "choices": [
+      "Hareket bulanıklığının azalması",
+      "Meme kalınlığının azalması",
+      "Doku üst üste binmesinin azalması",
+      "Tek başına üç boyutlu kesit verisi üretmesi"
+    ],
+    "answer": 3,
+    "explanation": "Kompresyon meme kalınlığını ve hareketi azaltır, doku örtüşmesini sınırlamaya yardım eder. Kesitsel üç boyutlu bilgi tomosentez tekniğinin özelliğidir.",
+    "why": [
+      "Memenin sabitlenmesi hareketi sınırlar.",
+      "Dokuyu daha ince ve benzer kalınlıkta dağıtır.",
+      "Uygun yayılım yapıların ayrımını kolaylaştırabilir.",
+      "Kompresyon görüntü geometrisini iyileştirir, kesitsel veri tomosentezle elde edilir."
+    ],
+    "source": [
+      {
+        "file": "16",
+        "page": 2,
+        "note": "13.03.2024 tarihli sınav taraması, soru 9. Mamografide kompresyonun etki mekanizması."
+      },
+      {
+        "file": "12",
+        "page": 24,
+        "note": "Tomosentez ve üç boyutlu meme değerlendirmesi."
+      }
+    ],
+    "difficulty": "hard",
+    "bloom": "analyze",
+    "sourceType": "past-exam",
+    "confidence": "derived",
+    "year": 2024
+  },
+  {
+    "id": "past-y24-11",
+    "unit": "breast",
+    "stem": "Aşağıdaki kalsifikasyon morfolojilerinden hangisi mamografide şüpheli özellik olarak değerlendirilir?",
+    "choices": [
+      "İnce lineer kalsifikasyonlar",
+      "Tipik kaba patlamış mısır benzeri kalsifikasyon",
+      "Yumurta kabuğu biçimli ince çevresel kalsifikasyon",
+      "Damar duvarı boyunca paralel kalsifikasyonlar"
+    ],
+    "answer": 0,
+    "explanation": "İnce lineer ve özellikle ince dallanan kalsifikasyonlar duktal dağılımla birlikte şüpheyi artırabilir. Morfoloji ve dağılım birlikte değerlendirilir.",
+    "why": [
+      "Duktal yerleşimli şüpheli kalsifikasyon morfolojisi olabilir.",
+      "Kalsifiye fibroadenomla ilişkili klasik benign morfolojidir.",
+      "Tipik ince kenar paterni sıklıkla benign süreçleri düşündürür.",
+      "Tipik vasküler yerleşim ve şekil benign paterndir."
+    ],
+    "source": [
+      {
+        "file": "16",
+        "page": 2,
+        "note": "13.03.2024 tarihli sınav taraması, soru 11. İnce lineer kalsifikasyon morfolojisi."
+      },
+      {
+        "file": "12",
+        "page": 41,
+        "note": "Kalsifikasyonların morfoloji ve dağılımına göre değerlendirilmesi."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived",
+    "year": 2024
+  },
+  {
+    "id": "past-y24-12",
+    "unit": "breast",
+    "stem": "Tanısal meme incelemesi tamamlandıktan sonra verilen BI-RADS 3 ne anlama gelir?",
+    "choices": [
+      "Kesin benign bulgu",
+      "Muhtemelen benign bulgu",
+      "Yetersiz değerlendirme",
+      "Biyopsiyle kanıtlanmış malignite"
+    ],
+    "answer": 1,
+    "explanation": "BI-RADS 3, muhtemelen benign bulguyu ifade eder. Kategori 2 açıkça benign, kategori 0 ise eksik değerlendirme için kullanılır.",
+    "why": [
+      "Kesin benign bulgular kategori 2 altında sınıflanır.",
+      "Kategori 3’ün anlamıdır; genellikle kısa aralıklı takip yaklaşımıyla eşleşir.",
+      "Ek görüntü gereken tamamlanmamış değerlendirme kategori 0’dır.",
+      "Bu durum kategori 6 ile ifade edilir."
+    ],
+    "source": [
+      {
+        "file": "16",
+        "page": 2,
+        "note": "13.03.2024 tarihli sınav taraması, soru 12. BI-RADS 3 anlamı."
+      },
+      {
+        "file": "12",
+        "page": 47,
+        "note": "BI-RADS kategori 3, muhtemelen benign bulgu."
+      }
+    ],
+    "difficulty": "easy",
+    "bloom": "recall",
+    "sourceType": "past-exam",
+    "confidence": "derived",
+    "year": 2024
+  },
+  {
+    "id": "past-y24-14",
+    "unit": "gi",
+    "stem": "Akalazya şüphesinde yutma sırasında özofagus geçişi ve distal özofagustaki daralmanın biçimi hangi görüntüleme ile izlenebilir?",
+    "choices": [
+      "Ayakta direkt batın grafisi",
+      "İntravenöz kontrastlı toraks BT",
+      "Baryumlu özofagus floroskopisi",
+      "Rutin toraks MRG"
+    ],
+    "answer": 2,
+    "explanation": "Baryumlu özofagografi, kontrastın lümen boyunca hareketini ve gastroözofageal bileşkede klasik daralmayı gösterebilir. Motilite tanısı manometriyle değerlendirilir.",
+    "why": [
+      "Yutma ve özofagus geçişini dinamik olarak izlemez.",
+      "Kitle ve duvar anatomisi için katkı sağlayabilir; rutin BT bir yutma çalışması değildir.",
+      "Yutma sırasında kontrastın lümende ilerlemesini gösterir.",
+      "Anatomik yapı gösterebilir, ancak tarif edilen dinamik baryum geçiş incelemesine karşılık gelmez."
+    ],
+    "source": [
+      {
+        "file": "16",
+        "page": 2,
+        "note": "13.03.2024 tarihli sınav taraması, soru 14. Akalazya ve baryumlu floroskopi."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived",
+    "year": 2024
+  },
+  {
+    "id": "past-y24-19",
+    "unit": "intervention",
+    "stem": "Dijital substraksiyon anjiyografide kemik ve diğer sabit arka plan görünümlerini azaltmak için hangi işlem yapılır?",
+    "choices": [
+      "Kontrast verilmeden eski sintigrafi görüntüsü eklenir",
+      "Kontrastlı kare tüm piksel değerleriyle iki kat güçlendirilir",
+      "US’de Doppler kayması kaydedilip BT’ye eklenir",
+      "Kontrastsız maske kontrastlı görüntüden çıkarılır"
+    ],
+    "answer": 3,
+    "explanation": "Kontrast verilmeden önce bir maske alınır. Bu maske kontrastlı kareden çıkarıldığında sabit çevre yapılar azalır ve opak damarlar belirginleşir.",
+    "why": [
+      "Maske aynı geometriden alınan kontrastsız anjiyografi karesidir.",
+      "Genel parlaklık değişimi sabit arka planı seçici olarak çıkarmaz.",
+      "Bu yöntem DSA’nın çıkarma işlemini oluşturmaz.",
+      "Sabit anatomi büyük ölçüde eşleştiği için damar kontrastı öne çıkar."
+    ],
+    "source": [
+      {
+        "file": "16",
+        "page": 3,
+        "note": "13.03.2024 tarihli sınav taraması, soru 19. DSA’da ön çekim ile kontrastlı görüntünün dijital çıkarılması."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived",
+    "year": 2024
+  },
+  {
+    "id": "past-y24-21",
+    "unit": "gu",
+    "stem": "Görüntülemede renal kistik kitlelerin özelliklerine göre kullanılan sınıflama hangisidir?",
+    "choices": [
+      "Bosniak",
+      "BI-RADS",
+      "TI-RADS",
+      "Stanford"
+    ],
+    "answer": 0,
+    "explanation": "Bosniak sınıflaması kistik renal kitlelerde duvar, septa, nodül ve kontrastlanma gibi özellikleri değerlendirir. Risk sınıflaması, klinik kararın bileşenlerinden biridir.",
+    "why": [
+      "Renal kistik kitleler için kullanılan sınıflamadır.",
+      "Meme görüntüleme sonuçlarını sınıflandırır.",
+      "Tiroid nodüllerinin US özellikleri için kullanılır.",
+      "Aort diseksiyonunu çıkan aort tutulumuna göre sınıflandırır."
+    ],
+    "source": [
+      {
+        "file": "16",
+        "page": 3,
+        "note": "13.03.2024 tarihli sınav taraması, soru 21. Renal kistik kitle sınıflaması."
+      },
+      {
+        "file": "06",
+        "page": 49,
+        "note": "Kistik renal kitlelerde Bosniak sınıflaması."
+      }
+    ],
+    "difficulty": "easy",
+    "bloom": "recall",
+    "sourceType": "past-exam",
+    "confidence": "derived",
+    "year": 2024
+  },
+  {
+    "id": "past-y24-24",
+    "unit": "practical",
+    "stem": "Legg–Calvé–Perthes hastalığında avasküler süreç hangi yapıyı tutar?",
+    "choices": [
+      "Distal tibia epifizi",
+      "Fibula başı",
+      "Femur başı epifizi",
+      "Humerus başı"
+    ],
+    "answer": 2,
+    "explanation": "Çocukluk çağındaki Legg–Calvé–Perthes hastalığı femur başındaki proksimal femoral epifizin osteonekrozudur.",
+    "why": [
+      "Klasik Perthes tutulumu kalça eklemi tarafındadır.",
+      "Perthes için tanımlanan epifiz bu değildir.",
+      "Kalça eklemiyle ilişkili proksimal femoral epifiz tutulur.",
+      "Proksimal humerus değil, proksimal femur tutulur."
+    ],
+    "source": [
+      {
+        "file": "16",
+        "page": 4,
+        "note": "13.03.2024 tarihli sınav taraması, soru 24. Legg–Calvé–Perthes hastalığının anatomik yeri."
+      }
+    ],
+    "difficulty": "easy",
+    "bloom": "recall",
+    "sourceType": "past-exam",
+    "confidence": "derived",
+    "year": 2024
+  },
+  {
+    "id": "past-y24-30",
+    "unit": "pediatric-chest",
+    "stem": "Bebek akciğer grafisinde mediastinal kitleyi taklit edebilen, yaşa bağlı olarak belirgin normal yapı hangisidir?",
+    "choices": [
+      "Trakea",
+      "Timus",
+      "Tiroid",
+      "Sol böbrek"
+    ],
+    "answer": 1,
+    "explanation": "Timus bebeklerde belirgin olabilir. Düzgün ya da dalgalı konturu ve komşu yapılara belirgin bası yapmaması normal timusu destekleyebilir.",
+    "why": [
+      "Hava yolu çoğunlukla hava sütunu olarak seçilir.",
+      "İnfantta normal anterior mediastinal yumuşak doku belirgin olabilir.",
+      "Normal bebek grafisinde bu klasik anterior mediastinal gölgenin temel nedeni değildir.",
+      "Abdominal bir yapıdır, anterior mediasten gölgesini oluşturmaz."
+    ],
+    "source": [
+      {
+        "file": "16",
+        "page": 1,
+        "note": "13.03.2024 tarihli sınav taraması, soru 30. Bebek grafisinde timus yanılgısı."
+      },
+      {
+        "file": "28",
+        "page": 6,
+        "note": "Normal timusun mediastinal kitleyi taklit etmesi."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived",
+    "year": 2024
+  },
+  {
+    "id": "past-d-05",
+    "unit": "practical",
+    "stem": "Çocuklarda yaş ağaç kırığında aşağıdaki korteks bulgularından hangisi beklenir?",
+    "choices": [
+      "Her iki korteksin tam kat ayrılması",
+      "Sadece eklem kıkırdağında hasar",
+      "Sadece kortikal kabarıklık, karşı tarafta da kırık hattı yok",
+      "Bir kortekste kırılma ve karşı kortekste bükülme"
+    ],
+    "answer": 3,
+    "explanation": "Çocuk kemiğinin esnekliği, bir tarafta korteks kırılırken karşı tarafın bükülmesine izin verir. Bu yüzden yaş ağaç kırığı inkomplettir.",
+    "why": [
+      "Bu bulgu komplet kırığı destekler.",
+      "Yaş ağaç kırığında esas bulgu uzun kemik korteksindedir.",
+      "Kompresyonel torus kırığı farklı bir paterndir.",
+      "İnkomplet kırığın temel mekanik görünümüdür."
+    ],
+    "source": [
+      {
+        "file": "15",
+        "page": 5,
+        "note": "D grubu derlemesinde yaş ağaç kırığının korteks özelliklerini sorgulayan madde."
+      }
+    ],
+    "difficulty": "hard",
+    "bloom": "analyze",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-d-07",
+    "unit": "hepatobiliary",
+    "stem": "Taş öyküsü, sağ üst kadran ağrısı ve lökositozu olan hastada safra kesesi inflamasyonunu araştırmak için ilk hedefli inceleme hangisidir?",
+    "choices": [
+      "Çift kontrastlı kolon grafisi",
+      "Sağ üst kadran ultrasonografisi",
+      "MR kolanjiyopankreatografi",
+      "Kontrastlı batın BT"
+    ],
+    "answer": 1,
+    "explanation": "US, taş varlığını, kese duvarını, çevresindeki sıvıyı ve odağa basıyla ağrıyı aynı incelemede değerlendirebilir.",
+    "why": [
+      "Kolon lümenine yönelik olduğu için kese duvarı ve taş sorusunu karşılamaz.",
+      "Safra kesesi ve çevresini hedefleyen uygun başlangıç yöntemidir.",
+      "Safra yolları ve koledok sorularında değerlidir; bu ilk safra kesesi değerlendirmesinde US öne çıkar.",
+      "Komplikasyon veya alternatif tanı gerektiğinde katkı sağlayabilir; bu senaryoda başlangıçta hedefli US uygundur."
+    ],
+    "source": [
+      {
+        "file": "15",
+        "page": 5,
+        "note": "D grubu derlemesi, sağ üst kadran ağrısı ve taş öyküsü sorusu."
+      },
+      {
+        "file": "21",
+        "page": 44,
+        "note": "Akut kolesistit olgusunda safra kesesi US bulguları."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-o-01",
+    "unit": "practical",
+    "stem": "Nefes darlığı olan hastanın PA akciğer grafisinde kardiyotorasik oranı hesaplamak için hangi ölçümler kullanılır?",
+    "choices": [
+      "Kalp alanı ÷ akciğer alanı",
+      "Maksimum kalp genişliği ÷ toraksın iç yatay genişliği",
+      "Sol ventrikül yüksekliği ÷ sternum uzunluğu",
+      "Toraks içi genişlik ÷ aort topuzu genişliği"
+    ],
+    "answer": 1,
+    "explanation": "Kardiyotorasik oran maksimum yatay kalp gölgesi genişliğinin toraksın iç yatay genişliğine oranıdır. Ölçümde görüntünün PA ve teknik açıdan yeterli oluşu önem taşır.",
+    "why": [
+      "Standart kardiyotorasik oran bir alan hesabı değildir.",
+      "PA grafide kardiyotorasik oranın temel formülüdür.",
+      "Bu iki uzunluk kardiyotorasik oran tanımında yer almaz.",
+      "Kalp silüetinin maksimum genişliği yerine farklı bir yapı ölçülmüş olur."
+    ],
+    "source": [
+      {
+        "file": "27",
+        "page": 1,
+        "note": "C grubu sözlü sınav, nefes darlığı vakasının kalp boyutu sorusu. Alt madde metinden uyarlandı."
+      },
+      {
+        "file": "09",
+        "page": 19,
+        "note": "PA grafide ölçüm ve AP çekimde büyütme etkisi."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  },
+  {
+    "id": "past-o-02",
+    "unit": "acute-abdomen",
+    "stem": "Ayakta batın grafisinde genişlemiş bağırsak ansları içerisinde birden çok hava-sıvı seviyesi görülüyor. Bu örüntü hangi olasılığı öncelikle destekler?",
+    "choices": [
+      "Safra kesesinde izole taş",
+      "İzole normal plevral sıvı",
+      "Bağırsak obstrüksiyonu ile uyumlu gaz paterni",
+      "Diyafram altında kesin serbest hava"
+    ],
+    "answer": 2,
+    "explanation": "Gaz ve sıvı bağırsak içinde biriktiğinde seviyeler oluşabilir. Genişlemiş anslarla birlikte bu bulgular obstrüksiyonu destekler, nedeni tek başına belirlemez.",
+    "why": [
+      "Bağırsak ansları içindeki çoklu seviyeleri doğrudan açıklamaz.",
+      "Akciğer ve plevraya ait bir bulgu tarif edilmemiştir.",
+      "Ans distansiyonu ve tekrarlayan seviyeler aynı lümen içi birikimle açıklanabilir.",
+      "Ans içi seviyeler lümen dışı serbest gazla aynı bulgu değildir."
+    ],
+    "source": [
+      {
+        "file": "27",
+        "page": 2,
+        "note": "C grubu sözlü sınav, ayakta batın grafisi metne uyarlandı."
+      },
+      {
+        "file": "29",
+        "page": 17,
+        "note": "Mekanik obstrüksiyonda genişlemiş ans ve grafi bulguları."
+      }
+    ],
+    "difficulty": "medium",
+    "bloom": "apply",
+    "sourceType": "past-exam",
+    "confidence": "derived"
+  }
+]
