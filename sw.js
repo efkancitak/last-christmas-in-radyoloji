@@ -1,10 +1,10 @@
 const current = 'radyoloji-v2-development';
 const urls = [
-  './', './index.html', './style.css', './manifest.webmanifest',
+  './', './index.html', './style.css?intro=6', './manifest.webmanifest',
   './assets/mark.svg', './assets/christmas-intro.mp3',
   './assets/fonts/figtree-latin-wght-normal.woff2', './assets/fonts/figtree-latin-ext-wght-normal.woff2',
   './assets/fonts/young-serif-latin-400-normal.woff2', './assets/fonts/young-serif-latin-ext-400-normal.woff2',
-  './src/app.js', './src/model.js', './src/pages.js', './src/practice.js', './src/view.js', './src/visual.js', './src/intro.js', './src/xray.js', './src/snow.js',
+  './src/app.js?intro=6', './src/model.js', './src/pages.js', './src/practice.js', './src/view.js', './src/visual.js', './src/intro.js?intro=6', './src/xray.js', './src/snow.js',
   './content/sources.json', './content/lessons-a.json', './content/lessons-b.json',
   './content/past.json', './content/exam-style.json', './content/gift.json', './content/card-options.json', './content/predict.json'
 ];

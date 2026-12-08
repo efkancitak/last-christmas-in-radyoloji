@@ -1,6 +1,6 @@
 import {dateKey, gradeCard, interleave, logAnswer, openMistakes, readProgress, reviewCards, saveProgress, shuffled, validateProgress} from './model.js';
 import {action, esc, icon, link, shell} from './view.js';
-import {intro, introDuration, prepareIntroAudio} from './intro.js';
+import {intro, introDuration, prepareIntroAudio} from './intro.js?intro=6';
 import {banks, cardsPage, cramPage, errorsPage, mapPage, notFound, planPage, quizPage, sourcesPage, today, unitPage} from './pages.js';
 import {changeWindow} from './visual.js';
 import {studyView} from './practice.js';
