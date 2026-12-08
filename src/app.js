@@ -10,7 +10,7 @@ const app = document.querySelector('#app');
 const dialog = document.querySelector('#dialog');
 const systemTheme = matchMedia('(prefers-color-scheme: light)');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-const introVersion = 3;
+const introVersion = 4;
 let state = readProgress();
 let data;
 let flow;
@@ -299,16 +299,23 @@ function pickCard(index) {
 
 /* ---------- Açılış ---------- */
 
-function closeIntro() {
-  const modal = document.querySelector('#intro');
-  if (!modal) return;
+function stopIntro(modal) {
   clearTimeout(introTimer);
+  modal.querySelector('audio').pause();
   stopIntroSnow();
+}
+
+function removeIntro(modal) {
+  if (modal.open) modal.close();
+  modal.remove();
+}
+
+function closeIntro() {
+  const modal = document.querySelector('#intro[open]:not(.is-leaving)');
+  if (!modal) return;
+  stopIntro(modal);
   modal.classList.add('is-leaving');
-  setTimeout(() => {
-    if (modal.open) modal.close();
-    modal.remove();
-  }, reducedMotion.matches ? 0 : 420);
+  setTimeout(() => removeIntro(modal), reducedMotion.matches ? 0 : 420);
   state.intro = true;
   state.introVersion = introVersion;
   persist();
@@ -323,6 +330,30 @@ function showIntro() {
   modal.showModal();
   stopIntroSnow = startSnow(modal.querySelector('.xr-snow'));
   introTimer = setTimeout(closeIntro, reducedMotion.matches ? 2600 : introDuration);
+  const audio = modal.querySelector('audio');
+  const active = () => modal.open && !modal.classList.contains('is-leaving');
+  audio.play().then(() => {
+    if (!active() || !reducedMotion.matches || !Number.isFinite(audio.duration)) return;
+    modal.classList.add('is-listening');
+    clearTimeout(introTimer);
+    introTimer = setTimeout(closeIntro, Math.max(2600, audio.duration * 1000 + 250));
+  }).catch(error => {
+    if (error.name === 'NotAllowedError' && active()) modal.querySelector('[data-action="play-intro-audio"]').hidden = false;
+  });
+}
+
+function restartIntroWithAudio() {
+  const modal = document.querySelector('#intro[open]:not(.is-leaving)');
+  if (!modal) return;
+  stopIntro(modal);
+  removeIntro(modal);
+  showIntro();
+}
+
+function replayIntro() {
+  dialog.close();
+  go('yilbasi');
+  showIntro();
 }
 
 /* ---------- Diyaloglar ---------- */
@@ -344,7 +375,7 @@ function settings() {
     </form>
     <div class="dialog-section">
       <h3>Diğer sayfalar</h3>
-      <div class="dialog-links">${link('plan','Sınav planı','text-link','calendar')}${link('cram','Son tekrar föyü','text-link','print')}${link('sources','Kaynaklar','text-link','file')}${link('yilbasi','Yılbaşı açılışını oynat','text-link','star')}</div>
+      <div class="dialog-links">${link('plan','Sınav planı','text-link','calendar')}${link('cram','Son tekrar föyü','text-link','print')}${link('sources','Kaynaklar','text-link','file')}${action('replay-intro','Yılbaşı açılışını oynat','text-link','star')}</div>
     </div>
     <div class="dialog-section">
       <h3>İlerleme</h3>
@@ -410,6 +441,8 @@ const actions = {
   'concept-check':el => start('Konu kontrolü', 'check', [stepQuestion(data.byQuestion['check-' + el.dataset.value])], location.hash.slice(1)),
   'unit-check':el => start('Ünite testi', 'quiz', data.byUnit[el.dataset.value].concepts.map(item => stepQuestion(data.byQuestion['check-' + item.id])), location.hash.slice(1)),
   'close-intro':closeIntro,
+  'play-intro-audio':restartIntroWithAudio,
+  'replay-intro':replayIntro,
   'end-flow':finish,
   'advance':advance,
   'pick':el => pickQuestion(Number(el.dataset.value)),
@@ -493,7 +526,15 @@ document.addEventListener('keydown', event => {
 
 dialog.addEventListener('close', () => restoreFocus?.isConnected && restoreFocus.focus());
 window.addEventListener('hashchange', () => {
-  if (currentRoute()[0] !== 'session' && flow && !flow.closed) flow = null;
+  const [route] = currentRoute();
+  if (route !== 'yilbasi') {
+    const modal = document.querySelector('#intro[open]:not(.is-leaving)');
+    if (modal) {
+      stopIntro(modal);
+      removeIntro(modal);
+    }
+  }
+  if (route !== 'session' && flow && !flow.closed) flow = null;
   render();
 });
 systemTheme.addEventListener('change', () => { if (state.theme === 'system') render(false); });

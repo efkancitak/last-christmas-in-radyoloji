@@ -526,8 +526,9 @@ details > summary {cursor:pointer}
 @keyframes title-in {0% {opacity:0;transform:translateZ(-1600px);filter:blur(14px)} 35% {opacity:1} 100% {opacity:1;transform:translateZ(0);filter:blur(0)}}
 @keyframes title-out {to {opacity:0;transform:translateZ(620px);filter:blur(5px)}}
 .xr-title p {position:relative;font-size:clamp(.95rem,2.2vw,1.15rem);color:#e3eef3cc;opacity:0;animation:fade-in .8s 8.6s forwards,fade-out .6s 9.95s forwards}
-.xr-skip {position:absolute;z-index:5;top:max(1rem,env(safe-area-inset-top));right:max(1rem,env(safe-area-inset-right));min-height:2.75rem;padding:.35rem 1.05rem;border:1px solid #d6e9f255;border-radius:999px;color:#eef6f9;background:#0d1a20cc;font-size:.94rem}
-.xr-skip:hover {background:#1d3038}
+.xr-intro-controls {position:absolute;z-index:5;top:max(1rem,env(safe-area-inset-top));right:max(1rem,env(safe-area-inset-right));display:flex;gap:.5rem}
+.xr-intro-button {min-height:2.75rem;padding:.35rem 1.05rem;border:1px solid #d6e9f255;border-radius:999px;color:#eef6f9;background:#0d1a20cc;font-size:.94rem}
+.xr-intro-button:hover {background:#1d3038}
 @media (max-aspect-ratio:3/4) {
   .xr-film {width:min(90vw,58vh)}
 }
@@ -593,6 +594,7 @@ details > summary {cursor:pointer}
   *,*::before,*::after {animation-duration:.001ms!important;animation-delay:0ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
   .flip-inner {transition:none}
   .xr-intro {animation:intro-out .3s 2.6s forwards!important}
+  .xr-intro.is-listening {animation:none!important}
   .xr-title h1,.xr-title p,.xr-title::before,.xr-film {animation:none!important;opacity:1;transform:none;filter:none}
 }
 @media print {

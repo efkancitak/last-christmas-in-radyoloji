@@ -20,6 +20,10 @@ export function intro() {
       <h1 id="intro-title" tabindex="-1" autofocus>Mutlu yıllar <span aria-hidden="true">♥ ♥</span></h1>
       <p>Last Christmas in Radyoloji</p>
     </div>
-    <button type="button" class="xr-skip" data-action="close-intro">Geç</button>
+    <audio src="./assets/christmas-intro.mp3" preload="auto"></audio>
+    <div class="xr-intro-controls">
+      <button type="button" class="xr-intro-button" data-action="play-intro-audio" hidden>Sesli izle</button>
+      <button type="button" class="xr-intro-button" data-action="close-intro">Geç</button>
+    </div>
   </dialog>`;
 }
