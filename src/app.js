@@ -428,7 +428,6 @@ const actions = {
   },
   'concept-check':el => start('Konu kontrolü', 'check', [stepQuestion(data.byQuestion['check-' + el.dataset.value])], location.hash.slice(1)),
   'unit-check':el => start('Ünite testi', 'quiz', data.byUnit[el.dataset.value].concepts.map(item => stepQuestion(data.byQuestion['check-' + item.id])), location.hash.slice(1)),
-  'close-intro':closeIntro,
   'replay-intro':replayIntro,
   'end-flow':finish,
   'advance':advance,

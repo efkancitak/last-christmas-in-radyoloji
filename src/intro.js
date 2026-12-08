@@ -23,8 +23,7 @@ export function intro() {
     </div>
     <div class="xr-intro-controls">
       <p class="xr-intro-status" data-intro-status role="status"></p>
-      <button type="button" class="xr-intro-button" data-intro-start hidden>Sesli başlat</button>
-      <button type="button" class="xr-intro-button" data-action="close-intro">Geç</button>
+      <button type="button" class="xr-intro-button" data-intro-start hidden>Başla</button>
     </div>
   </dialog>`;
 }
