@@ -10,7 +10,6 @@ const app = document.querySelector('#app');
 const dialog = document.querySelector('#dialog');
 const systemTheme = matchMedia('(prefers-color-scheme: light)');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-const introVersion = 5;
 let state = readProgress();
 let data;
 let flow;
@@ -60,8 +59,10 @@ async function boot() {
     byUnit:Object.fromEntries(units.map(item => [item.id, item])),
     byQuestion:Object.fromEntries([...bank, ...checks, ...cards.map(card => card.retry)].map(item => [item.id, item]))
   };
-  render(false);
-  if (state.introVersion !== introVersion && /^(today)?$/.test(currentRoute()[0])) showIntro();
+  if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
+    history.replaceState(history.state, '', '#yilbasi');
+  }
+  render(false, true);
 }
 
 function persist() {
@@ -95,12 +96,13 @@ function go(path) {
   else location.hash = path;
 }
 
-function render(focus = true) {
+function render(focus = true, entry = false) {
   if (!data) return;
   clearInterval(ticker);
   stopSnow();
   let [route, first, second] = currentRoute();
   const playIntro = route === 'yilbasi';
+  const homeEntry = entry && (!route || route === 'today');
   route = playIntro ? 'today' : route || 'today';
   if (route === 'session' && !flow) route = 'today';
   const unit = first && Object.hasOwn(data.byUnit, first) ? data.byUnit[first] : undefined;
@@ -139,7 +141,7 @@ function render(focus = true) {
     (document.querySelector('#step-title') ?? document.querySelector('#main'))?.focus({preventScroll:true});
     window.scrollTo(0, 0);
   }
-  if (playIntro) showIntro();
+  if (playIntro || homeEntry) showIntro();
   if (route === 'session' && flow?.deadline && flow.index < flow.steps.length) {
     refreshTimer();
     ticker = setInterval(refreshTimer, 500);
@@ -313,15 +315,19 @@ function removeIntro(modal) {
   modal.remove();
 }
 
+function discardIntro() {
+  const modal = document.querySelector('#intro[open]:not(.is-leaving)');
+  if (!modal) return;
+  stopIntro();
+  removeIntro(modal);
+}
+
 function closeIntro() {
   const modal = document.querySelector('#intro[open]:not(.is-leaving)');
   if (!modal) return;
   stopIntro();
   modal.classList.add('is-leaving');
   setTimeout(() => removeIntro(modal), reducedMotion.matches ? 0 : 420);
-  state.intro = true;
-  state.introVersion = introVersion;
-  persist();
   if (currentRoute()[0] === 'yilbasi') go('today');
 }
 
@@ -513,15 +519,13 @@ document.addEventListener('keydown', event => {
 dialog.addEventListener('close', () => restoreFocus?.isConnected && restoreFocus.focus());
 window.addEventListener('hashchange', () => {
   const [route] = currentRoute();
-  if (route !== 'yilbasi') {
-    const modal = document.querySelector('#intro[open]:not(.is-leaving)');
-    if (modal) {
-      stopIntro();
-      removeIntro(modal);
-    }
-  }
+  if (route !== 'yilbasi') discardIntro();
   if (route !== 'session' && flow && !flow.closed) flow = null;
   render();
+});
+window.addEventListener('pagehide', discardIntro);
+window.addEventListener('pageshow', event => {
+  if (event.persisted && data && ['', 'today', 'yilbasi'].includes(currentRoute()[0])) showIntro();
 });
 systemTheme.addEventListener('change', () => { if (state.theme === 'system') render(false); });
 
