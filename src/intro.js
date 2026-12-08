@@ -2,7 +2,7 @@ import {xrayTree} from './xray.js';
 
 // Zaman çizelgesi (saniye): tarama 0.7–2.3, renklenme 2.35–3.35,
 // ışıklar alttan yukarı, yıldız 6.55, yazı 7.35, çıkış 10.1
-export const introDuration = 10800;
+const introDuration = 10800;
 const firstLightAt = 3.4;
 
 export function intro() {
@@ -21,6 +21,7 @@ export function intro() {
       <h1 id="intro-title" tabindex="-1" autofocus>Mutlu yıllar <span aria-hidden="true">♥ ♥</span></h1>
       <p>Last Christmas in Radyoloji</p>
     </div>
+    <audio src="./assets/christmas-intro-mobile.m4a" preload="auto"></audio>
     <div class="xr-intro-controls">
       <p class="xr-intro-status" data-intro-status role="status"></p>
       <button type="button" class="xr-intro-button" data-intro-start hidden>Başla</button>
@@ -28,53 +29,61 @@ export function intro() {
   </dialog>`;
 }
 
-export function prepareIntroAudio(modal, startVisuals) {
+export function prepareIntroAudio(modal, startVisuals, finish) {
+  const audio = modal.querySelector('audio');
   const button = modal.querySelector('[data-intro-start]');
   const status = modal.querySelector('[data-intro-status]');
-  const AudioEngine = window.AudioContext ?? window.webkitAudioContext;
-  if (!AudioEngine) {
-    status.textContent = 'Bu tarayıcı açılış sesini desteklemiyor.';
-    return () => {};
-  }
-
-  const context = new AudioEngine();
-  const controller = new AbortController();
-  let recording;
   let started = false;
+  let stopped = false;
 
-  async function start() {
-    if (started || controller.signal.aborted) return;
-    status.textContent = '';
-    try {
-      recording ??= fetch('./assets/christmas-intro.mp3', {signal:controller.signal})
-        .then(response => {
-          if (!response.ok) throw new Error('Intro audio unavailable');
-          return response.arrayBuffer();
-        })
-        .then(bytes => context.decodeAudioData(bytes))
-        .catch(error => { recording = undefined; throw error; });
-      const [, clip] = await Promise.all([context.resume(), recording]);
-      if (started || controller.signal.aborted) return;
-
-      const source = context.createBufferSource();
-      source.buffer = clip;
-      source.connect(context.destination);
-      source.start(context.currentTime + firstLightAt);
-      started = true;
-      button.hidden = true;
-      startVisuals();
-    } catch {
-      if (started || controller.signal.aborted) return;
-      button.hidden = false;
-      status.textContent = 'Açılış sesi başlatılamadı. Tekrar dene.';
-    }
+  function showRetry() {
+    button.hidden = false;
+    status.textContent = 'Açılış sesi yüklenemedi. Tekrar dene.';
   }
 
-  button.hidden = context.state === 'running';
+  function start() {
+    if (stopped || audio.ended) return;
+    status.textContent = '';
+    if (audio.error) audio.load();
+    audio.play().catch(error => {
+      if (stopped || started) return;
+      if (error.name === 'NotAllowedError') button.hidden = false;
+      else showRetry();
+    });
+  }
+
+  audio.addEventListener('playing', () => {
+    if (stopped) return;
+    button.hidden = true;
+    status.textContent = '';
+    modal.classList.remove('is-buffering');
+    if (started) return;
+    started = true;
+    // The recording contains a 3.4-second lead-in matching firstLightAt.
+    startVisuals();
+  });
+  audio.addEventListener('waiting', () => {
+    if (started && !stopped) modal.classList.add('is-buffering');
+  });
+  audio.addEventListener('pause', () => {
+    if (!started || stopped || audio.ended) return;
+    modal.classList.add('is-buffering');
+    button.hidden = false;
+  });
+  audio.addEventListener('ended', () => {
+    if (!stopped) finish(Math.max(0, introDuration - audio.duration * 1000));
+  }, {once:true});
+  audio.addEventListener('error', () => {
+    if (stopped) return;
+    if (started) finish(0);
+    else showRetry();
+  });
+
+  button.hidden = false;
   button.addEventListener('click', start);
   start();
   return () => {
-    controller.abort();
-    context.close().catch(() => {});
+    stopped = true;
+    audio.pause();
   };
 }

@@ -489,7 +489,7 @@ details > summary {cursor:pointer}
 .xr-intro[open] {display:grid;place-items:center}
 .xr-intro::backdrop {background:#020405}
 .xr-intro.is-leaving {animation:intro-out .4s ease-in forwards}
-.xr-intro.is-waiting:not(.is-leaving),.xr-intro.is-waiting *,.xr-intro.is-waiting *::before {animation-play-state:paused!important}
+.xr-intro:is(.is-waiting,.is-buffering):not(.is-leaving),.xr-intro:is(.is-waiting,.is-buffering) *,.xr-intro:is(.is-waiting,.is-buffering) *::before {animation-play-state:paused!important}
 .xr-intro.is-waiting {background:radial-gradient(ellipse at center,#14222b,#020405 72%)}
 @keyframes intro-out {to {opacity:0;visibility:hidden}}
 @keyframes fade-in {to {opacity:1}}

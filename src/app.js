@@ -1,6 +1,6 @@
 import {dateKey, gradeCard, interleave, logAnswer, openMistakes, readProgress, reviewCards, saveProgress, shuffled, validateProgress} from './model.js';
 import {action, esc, icon, link, shell} from './view.js';
-import {intro, introDuration, prepareIntroAudio} from './intro.js?intro=6';
+import {intro, prepareIntroAudio} from './intro.js?intro=8';
 import {banks, cardsPage, cramPage, errorsPage, mapPage, notFound, planPage, quizPage, sourcesPage, today, unitPage} from './pages.js';
 import {changeWindow} from './visual.js';
 import {studyView} from './practice.js';
@@ -340,7 +340,9 @@ function showIntro() {
   stopIntroAudio = prepareIntroAudio(modal, () => {
     modal.classList.remove('is-waiting');
     stopIntroSnow = startSnow(modal.querySelector('.xr-snow'));
-    introTimer = setTimeout(closeIntro, introDuration);
+  }, delay => {
+    clearTimeout(introTimer);
+    introTimer = setTimeout(closeIntro, delay);
   });
 }
 
