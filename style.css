@@ -489,6 +489,8 @@ details > summary {cursor:pointer}
 .xr-intro[open] {display:grid;place-items:center}
 .xr-intro::backdrop {background:#020405}
 .xr-intro.is-leaving {animation:intro-out .4s ease-in forwards}
+.xr-intro.is-waiting:not(.is-leaving),.xr-intro.is-waiting *,.xr-intro.is-waiting *::before {animation-play-state:paused!important}
+.xr-intro.is-waiting {background:radial-gradient(ellipse at center,#14222b,#020405 72%)}
 @keyframes intro-out {to {opacity:0;visibility:hidden}}
 @keyframes fade-in {to {opacity:1}}
 @keyframes fade-out {to {opacity:0}}
@@ -527,6 +529,8 @@ details > summary {cursor:pointer}
 @keyframes title-out {to {opacity:0;transform:translateZ(620px);filter:blur(5px)}}
 .xr-title p {position:relative;font-size:clamp(.95rem,2.2vw,1.15rem);color:#e3eef3cc;opacity:0;animation:fade-in .8s 8.6s forwards,fade-out .6s 9.95s forwards}
 .xr-intro-controls {position:absolute;z-index:5;top:max(1rem,env(safe-area-inset-top));right:max(1rem,env(safe-area-inset-right));display:flex;gap:.5rem}
+.xr-intro-status {color:#eef6f9;font-size:.9rem;align-self:center}
+.xr-intro-status:empty {display:none}
 .xr-intro-button {min-height:2.75rem;padding:.35rem 1.05rem;border:1px solid #d6e9f255;border-radius:999px;color:#eef6f9;background:#0d1a20cc;font-size:.94rem}
 .xr-intro-button:hover {background:#1d3038}
 @media (max-aspect-ratio:3/4) {
@@ -593,8 +597,8 @@ details > summary {cursor:pointer}
 @media (prefers-reduced-motion:reduce) {
   *,*::before,*::after {animation-duration:.001ms!important;animation-delay:0ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
   .flip-inner {transition:none}
-  .xr-intro {animation:intro-out .3s 2.6s forwards!important}
-  .xr-intro.is-listening {animation:none!important}
+  .xr-intro {animation:none!important}
+  .xr-intro .t-lights {animation:fade-in .001ms var(--first-light-at) steps(1,end) forwards!important;animation-delay:var(--first-light-at)!important}
   .xr-title h1,.xr-title p,.xr-title::before,.xr-film {animation:none!important;opacity:1;transform:none;filter:none}
 }
 @media print {

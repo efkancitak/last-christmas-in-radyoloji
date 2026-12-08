@@ -1,6 +1,6 @@
 import {dateKey, gradeCard, interleave, logAnswer, openMistakes, readProgress, reviewCards, saveProgress, shuffled, validateProgress} from './model.js';
 import {action, esc, icon, link, shell} from './view.js';
-import {intro, introDuration} from './intro.js';
+import {intro, introDuration, prepareIntroAudio} from './intro.js';
 import {banks, cardsPage, cramPage, errorsPage, mapPage, notFound, planPage, quizPage, sourcesPage, today, unitPage} from './pages.js';
 import {changeWindow} from './visual.js';
 import {studyView} from './practice.js';
@@ -10,7 +10,7 @@ const app = document.querySelector('#app');
 const dialog = document.querySelector('#dialog');
 const systemTheme = matchMedia('(prefers-color-scheme: light)');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-const introVersion = 4;
+const introVersion = 5;
 let state = readProgress();
 let data;
 let flow;
@@ -19,6 +19,7 @@ let introTimer;
 let restoreFocus;
 let stopSnow = () => {};
 let stopIntroSnow = () => {};
+let stopIntroAudio = () => {};
 let storageAlerted = false;
 
 function seededRandom(text) {
@@ -299,10 +300,12 @@ function pickCard(index) {
 
 /* ---------- Açılış ---------- */
 
-function stopIntro(modal) {
+function stopIntro() {
   clearTimeout(introTimer);
-  modal.querySelector('audio').pause();
+  stopIntroAudio();
   stopIntroSnow();
+  stopIntroAudio = () => {};
+  stopIntroSnow = () => {};
 }
 
 function removeIntro(modal) {
@@ -313,7 +316,7 @@ function removeIntro(modal) {
 function closeIntro() {
   const modal = document.querySelector('#intro[open]:not(.is-leaving)');
   if (!modal) return;
-  stopIntro(modal);
+  stopIntro();
   modal.classList.add('is-leaving');
   setTimeout(() => removeIntro(modal), reducedMotion.matches ? 0 : 420);
   state.intro = true;
@@ -328,26 +331,11 @@ function showIntro() {
   const modal = document.querySelector('#intro');
   modal.addEventListener('cancel', event => { event.preventDefault(); closeIntro(); });
   modal.showModal();
-  stopIntroSnow = startSnow(modal.querySelector('.xr-snow'));
-  introTimer = setTimeout(closeIntro, reducedMotion.matches ? 2600 : introDuration);
-  const audio = modal.querySelector('audio');
-  const active = () => modal.open && !modal.classList.contains('is-leaving');
-  audio.play().then(() => {
-    if (!active() || !reducedMotion.matches || !Number.isFinite(audio.duration)) return;
-    modal.classList.add('is-listening');
-    clearTimeout(introTimer);
-    introTimer = setTimeout(closeIntro, Math.max(2600, audio.duration * 1000 + 250));
-  }).catch(error => {
-    if (error.name === 'NotAllowedError' && active()) modal.querySelector('[data-action="play-intro-audio"]').hidden = false;
+  stopIntroAudio = prepareIntroAudio(modal, () => {
+    modal.classList.remove('is-waiting');
+    stopIntroSnow = startSnow(modal.querySelector('.xr-snow'));
+    introTimer = setTimeout(closeIntro, introDuration);
   });
-}
-
-function restartIntroWithAudio() {
-  const modal = document.querySelector('#intro[open]:not(.is-leaving)');
-  if (!modal) return;
-  stopIntro(modal);
-  removeIntro(modal);
-  showIntro();
 }
 
 function replayIntro() {
@@ -441,7 +429,6 @@ const actions = {
   'concept-check':el => start('Konu kontrolü', 'check', [stepQuestion(data.byQuestion['check-' + el.dataset.value])], location.hash.slice(1)),
   'unit-check':el => start('Ünite testi', 'quiz', data.byUnit[el.dataset.value].concepts.map(item => stepQuestion(data.byQuestion['check-' + item.id])), location.hash.slice(1)),
   'close-intro':closeIntro,
-  'play-intro-audio':restartIntroWithAudio,
   'replay-intro':replayIntro,
   'end-flow':finish,
   'advance':advance,
@@ -530,7 +517,7 @@ window.addEventListener('hashchange', () => {
   if (route !== 'yilbasi') {
     const modal = document.querySelector('#intro[open]:not(.is-leaving)');
     if (modal) {
-      stopIntro(modal);
+      stopIntro();
       removeIntro(modal);
     }
   }
